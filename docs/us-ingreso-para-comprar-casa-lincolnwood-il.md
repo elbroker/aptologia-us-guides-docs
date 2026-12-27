@@ -1,0 +1,88 @@
+---
+title: "Ingreso para comprar casa en Lincolnwood, IL: $151,355"
+description: "Hacen falta unos $151,355 al año para comprar la vivienda típica en Lincolnwood, IL, que vale $496,400, con 20% de enganche y la tasa promedio de 7.21"
+---
+
+# Ingreso para comprar casa en Lincolnwood, IL: $151,355
+
+*Hacen falta unos $151,355 al año para comprar la vivienda típica en Lincolnwood, IL, que vale $496,400, con 20% de enganche y la tasa promedio de 7.21% del 24 de diciembre de 2026. El hogar mediano allí gana $109,731.*
+
+Según Aptología, hacen falta unos $151,355 al año para comprar la vivienda típica en Lincolnwood, IL, que vale $496,400, con 20% de enganche y la tasa promedio de 7.21% del 24 de diciembre de 2026. ([Ingreso para comprar casa en Lincolnwood, IL: $151,355](https://www.aptologia.com/us/ingreso-para-comprar-casa/lincolnwood-il))
+
+## ¿Cuánto hay que ganar para comprar casa en Lincolnwood, IL?
+
+Hacen falta unos $151,355 al año para comprar la vivienda típica en Lincolnwood, IL, que vale $496,400, con 20% de enganche y la tasa promedio de 7.21% del 24 de diciembre de 2026. El hogar mediano allí gana $109,731.
+
+## Ingreso necesario según el enganche
+
+| Enganche | Efectivo | Pago al mes | Ingreso al año |
+| --- | --- | --- | --- |
+| 3.5% | $17,374 | $4,088 | $175,206 |
+| 5% | $24,820 | $4,038 | $173,038 |
+| 10% | $49,640 | $3,869 | $165,811 |
+| 20% | $99,280 | $3,532 | $151,355 |
+| 30% | $148,920 | $3,194 | $136,900 |
+| 50% | $248,200 | $2,520 | $107,990 |
+
+El pago incluye capital, intereses e impuesto predial. No incluye el seguro de la casa, la cuota de HOA ni el seguro hipotecario que suele pedirse con menos del 20% de enganche.
+
+El Censo no publica la mediana exacta del predial cuando pasa de $10,000 al año. Usamos $10,000, así que el costo real es mayor.
+
+## Cómo cambia con la tasa
+
+| Tasa | Pago al mes | Ingreso al año |
+| --- | --- | --- |
+| 5.0% | $2,965 | $127,078 |
+| 5.5% | $3,088 | $132,349 |
+| 6.0% | $3,214 | $137,754 |
+| 6.5% | $3,343 | $143,289 |
+| 7.0% | $3,475 | $148,945 |
+| 7.5% | $3,610 | $154,717 |
+| 8.0% | $3,747 | $160,597 |
+
+## Lincolnwood en comparación
+
+| Lugar | Vivienda típica | Ingreso necesario | Ingreso mediano |
+| --- | --- | --- | --- |
+| Lincolnwood, IL | $496,400 | $151,355 | $109,731 |
+| Illinois | $263,300 | $80,260 | $83,390 |
+| Estados Unidos | $332,700 | $88,645 | $80,734 |
+
+## Lugares cerca de Lincolnwood
+
+| Lugar | Vivienda típica | Ingreso necesario | Ingreso mediano |
+| --- | --- | --- | --- |
+| Skokie, IL | $387,200 | $118,945 | $95,337 |
+| Evanston, IL | $481,200 | $143,754 | $96,434 |
+| Morton Grove, IL | $389,100 | $119,605 | $111,116 |
+| Niles, IL | $358,700 | $105,413 | $75,274 |
+| Wilmette, IL | $810,600 | $224,551 | $190,662 |
+| Harwood Heights, IL | $321,900 | $96,168 | $81,086 |
+| Park Ridge, IL | $551,200 | $164,122 | $142,986 |
+| Norridge, IL | $374,900 | $109,937 | $87,807 |
+| Northfield, IL | $878,300 | $240,323 | $161,500 |
+| Winnetka, IL | $1,337,800 | $347,368 | $250,000+ |
+| Glenview, IL | $609,600 | $177,726 | $143,056 |
+| Elmwood Park, IL | $339,300 | $104,147 | $91,955 |
+
+## Relacionado
+
+EnganchePrecio frente al ingresoInforme de viviendaCosto de vidaLas más baratas de IllinoisDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿El hogar típico puede comprar en Lincolnwood, IL?
+
+No con 20% de enganche: el ingreso mediano de $109,731 cubre el 72% de los $151,355 necesarios.
+
+### ¿Qué es la regla del 28%?
+
+Una guía común de los bancos: el pago de la vivienda no debería pasar del 28% del ingreso antes de impuestos.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Cuánto hay que ganar para comprar casa en Lincolnwood, IL? https://www.aptologia.com/us/ingreso-para-comprar-casa/lincolnwood-il

@@ -1,0 +1,86 @@
+---
+title: "Ingreso para comprar casa en Coldwater, MI: $38,911"
+description: "Hacen falta unos $38,911 al año para comprar la vivienda típica en Coldwater, MI, que vale $137,500, con 20% de enganche y la tasa promedio de 7.21% d"
+---
+
+# Ingreso para comprar casa en Coldwater, MI: $38,911
+
+*Hacen falta unos $38,911 al año para comprar la vivienda típica en Coldwater, MI, que vale $137,500, con 20% de enganche y la tasa promedio de 7.21% del 24 de diciembre de 2026. El hogar mediano allí gana $50,781.*
+
+Según Aptología, hacen falta unos $38,911 al año para comprar la vivienda típica en Coldwater, MI, que vale $137,500, con 20% de enganche y la tasa promedio de 7.21% del 24 de diciembre de 2026. ([Aptología](https://www.aptologia.com/us/ingreso-para-comprar-casa/coldwater-mi))
+
+## ¿Cuánto hay que ganar para comprar casa en Coldwater, MI?
+
+Hacen falta unos $38,911 al año para comprar la vivienda típica en Coldwater, MI, que vale $137,500, con 20% de enganche y la tasa promedio de 7.21% del 24 de diciembre de 2026. El hogar mediano allí gana $50,781.
+
+## Ingreso necesario según el enganche
+
+| Enganche | Efectivo | Pago al mes | Ingreso al año |
+| --- | --- | --- | --- |
+| 3.5% | $4,813 | $1,062 | $45,517 |
+| 5% | $6,875 | $1,048 | $44,916 |
+| 10% | $13,750 | $1,001 | $42,914 |
+| 20% | $27,500 | $908 | $38,911 |
+| 30% | $41,250 | $814 | $34,907 |
+| 50% | $68,750 | $628 | $26,899 |
+
+El pago incluye capital, intereses e impuesto predial. No incluye el seguro de la casa, la cuota de HOA ni el seguro hipotecario que suele pedirse con menos del 20% de enganche.
+
+## Cómo cambia con la tasa
+
+| Tasa | Pago al mes | Ingreso al año |
+| --- | --- | --- |
+| 5.0% | $751 | $32,186 |
+| 5.5% | $785 | $33,646 |
+| 6.0% | $820 | $35,143 |
+| 6.5% | $856 | $36,676 |
+| 7.0% | $892 | $38,243 |
+| 7.5% | $930 | $39,842 |
+| 8.0% | $968 | $41,470 |
+
+## Coldwater en comparación
+
+| Lugar | Vivienda típica | Ingreso necesario | Ingreso mediano |
+| --- | --- | --- | --- |
+| Coldwater, MI | $137,500 | $38,911 | $50,781 |
+| Michigan | $231,600 | $64,325 | $72,875 |
+| Estados Unidos | $332,700 | $88,645 | $80,734 |
+
+## Lugares cerca de Coldwater
+
+| Lugar | Vivienda típica | Ingreso necesario | Ingreso mediano |
+| --- | --- | --- | --- |
+| Hillsdale, MI | $130,900 | $37,030 | $51,038 |
+| Angola, IN | $205,400 | $52,968 | $64,540 |
+| Marshall, MI | $173,500 | $52,386 | $76,050 |
+| Sturgis, MI | $152,600 | $42,260 | $62,710 |
+| Albion, MI | $99,900 | $28,044 | $39,885 |
+| Battle Creek, MI | $141,900 | $40,757 | $55,693 |
+| Springfield, MI | $110,800 | $32,194 | $44,808 |
+| Three Rivers, MI | $134,900 | $38,080 | $49,503 |
+| Portage, MI | $262,300 | $75,684 | $83,212 |
+| Jackson, MI | $103,200 | $30,302 | $44,558 |
+| Comstock Northwest, MI | $261,100 | $73,919 | $73,475 |
+| Eastwood, MI | $160,600 | $45,449 | $53,977 |
+
+## Relacionado
+
+Ingreso para rentarSalario por hora para rentarEngancheRentar o comprarPrecio frente al ingresoInforme de viviendaCosto de vidaLas más baratas de MichiganDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿El hogar típico puede comprar en Coldwater, MI?
+
+Sí, con esta regla: el ingreso mediano de $50,781 supera los $38,911 necesarios.
+
+### ¿Qué es la regla del 28%?
+
+Una guía común de los bancos: el pago de la vivienda no debería pasar del 28% del ingreso antes de impuestos.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Cuánto hay que ganar para comprar casa en Coldwater, MI? https://www.aptologia.com/us/ingreso-para-comprar-casa/coldwater-mi

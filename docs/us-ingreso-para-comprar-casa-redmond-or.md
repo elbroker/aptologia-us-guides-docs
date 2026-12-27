@@ -1,0 +1,86 @@
+---
+title: "Ingreso para comprar casa en Redmond, OR: $119,219"
+description: "Hacen falta unos $119,219 al año para comprar la vivienda típica en Redmond, OR, que vale $462,500, con 20% de enganche y la tasa promedio de 7.21% de"
+---
+
+# Ingreso para comprar casa en Redmond, OR: $119,219
+
+*Hacen falta unos $119,219 al año para comprar la vivienda típica en Redmond, OR, que vale $462,500, con 20% de enganche y la tasa promedio de 7.21% del 24 de diciembre de 2026. El hogar mediano allí gana $84,164.*
+
+Según Aptología, hacen falta unos $119,219 al año para comprar la vivienda típica en Redmond, OR, que vale $462,500, con 20% de enganche y la tasa promedio de 7.21% del 24 de diciembre de 2026. ([Ingreso para comprar casa en Redmond, OR: $119,219](https://www.aptologia.com/us/ingreso-para-comprar-casa/redmond-or))
+
+## ¿Cuánto hay que ganar para comprar casa en Redmond, OR?
+
+Hacen falta unos $119,219 al año para comprar la vivienda típica en Redmond, OR, que vale $462,500, con 20% de enganche y la tasa promedio de 7.21% del 24 de diciembre de 2026. El hogar mediano allí gana $84,164.
+
+## Ingreso necesario según el enganche
+
+| Enganche | Efectivo | Pago al mes | Ingreso al año |
+| --- | --- | --- | --- |
+| 3.5% | $16,188 | $3,300 | $141,441 |
+| 5% | $23,125 | $3,253 | $139,421 |
+| 10% | $46,250 | $3,096 | $132,687 |
+| 20% | $92,500 | $2,782 | $119,219 |
+| 30% | $138,750 | $2,468 | $105,751 |
+| 50% | $231,250 | $1,839 | $78,815 |
+
+El pago incluye capital, intereses e impuesto predial. No incluye el seguro de la casa, la cuota de HOA ni el seguro hipotecario que suele pedirse con menos del 20% de enganche.
+
+## Cómo cambia con la tasa
+
+| Tasa | Pago al mes | Ingreso al año |
+| --- | --- | --- |
+| 5.0% | $2,254 | $96,600 |
+| 5.5% | $2,369 | $101,510 |
+| 6.0% | $2,486 | $106,547 |
+| 6.5% | $2,606 | $111,703 |
+| 7.0% | $2,729 | $116,973 |
+| 7.5% | $2,855 | $122,350 |
+| 8.0% | $2,983 | $127,829 |
+
+## Redmond en comparación
+
+| Lugar | Vivienda típica | Ingreso necesario | Ingreso mediano |
+| --- | --- | --- | --- |
+| Redmond, OR | $462,500 | $119,219 | $84,164 |
+| Oregón | $477,600 | $125,104 | $83,011 |
+| Estados Unidos | $332,700 | $88,645 | $80,734 |
+
+## Lugares cerca de Redmond
+
+| Lugar | Vivienda típica | Ingreso necesario | Ingreso mediano |
+| --- | --- | --- | --- |
+| Crooked River Ranch, OR | $462,300 | $117,947 | $85,561 |
+| Bend, OR | $718,400 | $182,222 | $96,394 |
+| Prineville, OR | $425,900 | $108,810 | $72,980 |
+| Deschutes River Woods, OR | $559,500 | $139,752 | $91,960 |
+| Madras, OR | $330,900 | $86,218 | $64,659 |
+| Sweet Home, OR | $273,300 | $72,786 | $56,927 |
+| Lebanon, OR | $336,800 | $89,582 | $63,176 |
+| Stayton, OR | $409,700 | $107,122 | $78,268 |
+| Springfield, OR | $358,700 | $95,080 | $68,761 |
+| Estacada, OR | $509,800 | $133,506 | $94,435 |
+| The Dalles, OR | $360,800 | $94,873 | $62,614 |
+| Molalla, OR | $447,100 | $116,360 | $89,318 |
+
+## Relacionado
+
+Ingreso para rentarSalario por hora para rentarEngancheRentar o comprarPrecio frente al ingresoInforme de viviendaCosto de vidaLas más baratas de OregónDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿El hogar típico puede comprar en Redmond, OR?
+
+No con 20% de enganche: el ingreso mediano de $84,164 cubre el 71% de los $119,219 necesarios.
+
+### ¿Qué es la regla del 28%?
+
+Una guía común de los bancos: el pago de la vivienda no debería pasar del 28% del ingreso antes de impuestos.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Cuánto hay que ganar para comprar casa en Redmond, OR? https://www.aptologia.com/us/ingreso-para-comprar-casa/redmond-or

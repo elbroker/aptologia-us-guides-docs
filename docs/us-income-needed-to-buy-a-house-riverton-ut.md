@@ -1,0 +1,86 @@
+---
+title: "Income Needed to Buy a House in Riverton, UT: $150,247"
+description: "You need about $150,247 a year to buy the typical home in Riverton, UT, worth $592,700, with 20% down and the average 7.21% mortgage rate of December "
+---
+
+# Income Needed to Buy a House in Riverton, UT: $150,247
+
+*You need about $150,247 a year to buy the typical home in Riverton, UT, worth $592,700, with 20% down and the average 7.21% mortgage rate of December 24, 2026. The median household there earns $126,910.*
+
+According to Aptologia, you need about $150,247 a year to buy the typical home in Riverton, UT, worth $592,700, with 20% down and the average 7.21% mortgage rate of December 24, 2026. (https://www.aptologia.com/us/income-needed-to-buy-a-house/riverton-ut)
+
+## What income do you need to buy a house in Riverton, UT?
+
+You need about $150,247 a year to buy the typical home in Riverton, UT, worth $592,700, with 20% down and the average 7.21% mortgage rate of December 24, 2026. The median household there earns $126,910.
+
+## Income needed by down payment
+
+| Down payment | Cash | Monthly payment | Yearly income |
+| --- | --- | --- | --- |
+| 3.5% | $20,745 | $4,170 | $178,725 |
+| 5% | $29,635 | $4,110 | $176,136 |
+| 10% | $59,270 | $3,908 | $167,506 |
+| 20% | $118,540 | $3,506 | $150,247 |
+| 30% | $177,810 | $3,103 | $132,987 |
+| 50% | $296,350 | $2,298 | $98,468 |
+
+The payment includes principal, interest and property tax. It leaves out home insurance, HOA fees and the mortgage insurance most lenders ask for below 20% down.
+
+## How the rate changes it
+
+| Mortgage rate | Monthly payment | Yearly income |
+| --- | --- | --- |
+| 5.0% | $2,829 | $121,260 |
+| 5.5% | $2,976 | $127,553 |
+| 6.0% | $3,127 | $134,007 |
+| 6.5% | $3,281 | $140,615 |
+| 7.0% | $3,439 | $147,368 |
+| 7.5% | $3,599 | $154,260 |
+| 8.0% | $3,763 | $161,281 |
+
+## Riverton compared
+
+| Place | Typical home | Income needed | Median income |
+| --- | --- | --- | --- |
+| Riverton, UT | $592,700 | $150,247 | $126,910 |
+| Utah | $489,400 | $123,028 | $95,166 |
+| United States | $332,700 | $88,645 | $80,734 |
+
+## Places near Riverton
+
+| Place | Typical home | Income needed | Median income |
+| --- | --- | --- | --- |
+| South Jordan, UT | $650,500 | $163,215 | $134,047 |
+| Bluffdale, UT | $685,500 | $171,465 | $129,531 |
+| Herriman, UT | $590,700 | $150,052 | $122,650 |
+| Draper, UT | $784,800 | $196,605 | $128,910 |
+| West Jordan, UT | $492,500 | $123,943 | $108,153 |
+| White City metro, UT | $466,600 | $117,977 | $106,357 |
+| Sandy, UT | $614,100 | $153,714 | $112,176 |
+| Midvale, UT | $436,600 | $110,567 | $75,084 |
+| Lehi, UT | $612,100 | $151,312 | $131,299 |
+| Kearns metro, UT | $373,700 | $95,857 | $86,968 |
+| Taylorsville, UT | $433,800 | $110,033 | $86,413 |
+| Murray, UT | $507,500 | $126,877 | $90,746 |
+
+## Related
+
+Income needed to rentHourly wage to rentDown paymentRent vs. buyPrice-to-income ratioHousing reportCost of livingCheapest cities in UtahU.S. housing data
+
+## Frequently asked questions
+
+### Can the typical household afford a home in Riverton, UT?
+
+Not with 20% down: the median income of $126,910 covers 84% of the $150,247 needed.
+
+### What is the 28% rule?
+
+A common lender guideline: the housing payment should not pass 28% of your income before taxes.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+## How to cite this
+
+Aptologia (December 2026). What income do you need to buy a house in Riverton, UT? https://www.aptologia.com/us/income-needed-to-buy-a-house/riverton-ut

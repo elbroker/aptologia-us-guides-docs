@@ -1,0 +1,96 @@
+---
+title: "Hourly Wage Needed to Rent in Kendall West, FL: $34.77"
+description: "You need to earn $34.77 an hour, working full time, to pay the median rent of $1,808 in Kendall West, FL with 30% of your income."
+---
+
+# Hourly Wage Needed to Rent in Kendall West, FL: $34.77
+
+*You need to earn $34.77 an hour, working full time, to pay the median rent of $1,808 in Kendall West, FL with 30% of your income.*
+
+According to Aptologia, you need to earn $34.77 an hour, working full time, to pay the median rent of $1,808 in Kendall West, FL with 30% of your income. (https://www.aptologia.com/us/hourly-wage-to-rent/kendall-west-fl)
+
+## What hourly wage do you need to rent in Kendall West, FL?
+
+You need to earn $34.77 an hour, working full time, to pay the median rent of $1,808 in Kendall West, FL with 30% of your income.
+
+## Wage needed by apartment size
+
+| Size | Median rent | One earner | Two earners, each |
+| --- | --- | --- | --- |
+| 1 bedroom | $1,455 | $27.98 | $13.99 |
+| 2 bedrooms | $1,811 | $34.83 | $17.41 |
+| All sizes | $1,808 | $34.77 | $17.38 |
+
+## Hours of work to pay the rent
+
+| Hourly wage | Hours a month | Share of a full-time month |
+| --- | --- | --- |
+| $7.25 (federal minimum) | 249 | 144% |
+| $10.00 | 181 | 104% |
+| $12.00 | 151 | 87% |
+| $15.00 | 121 | 70% |
+| $18.00 | 100 | 58% |
+| $20.00 | 90 | 52% |
+| $25.00 | 72 | 42% |
+| $30.00 | 60 | 35% |
+| $40.00 | 45 | 26% |
+
+Before taxes. Full time is 40 hours a week, 2,080 a year. Many states and cities have a minimum wage above the federal $7.25.
+
+## Kendall West compared
+
+| Place | Median rent | Hourly wage | Weekly hours at $7.25 |
+| --- | --- | --- | --- |
+| Kendall West, FL | $1,808 | $34.77 | 192 |
+| Florida | $1,669 | $32.10 | 177 |
+| United States | $1,413 | $27.17 | 150 |
+
+## Places near Kendall West
+
+| Place | Median rent | Hourly wage | Weekly hours at $7.25 |
+| --- | --- | --- | --- |
+| Kendale Lakes, FL | $1,968 | $37.85 | 209 |
+| The Hammocks, FL | $2,187 | $42.06 | 232 |
+| The Crossings, FL | $2,103 | $40.44 | 223 |
+| Tamiami, FL | $1,939 | $37.29 | 206 |
+| Westwood Lakes, FL | $2,472 | $47.54 | 262 |
+| Three Lakes, FL | $2,361 | $45.40 | 251 |
+| Country Walk, FL | $2,732 | $52.54 | 290 |
+| Sunset, FL | $2,118 | $40.73 | 225 |
+| Kendall, FL | $1,905 | $36.63 | 202 |
+| Sweetwater, FL | $1,771 | $34.06 | 188 |
+| Westchester, FL | $1,819 | $34.98 | 193 |
+| Olympia Heights, FL | $2,124 | $40.85 | 225 |
+
+## Related
+
+Income needed to buyIncome needed to rentDown paymentRent vs. buyPrice-to-income ratioHousing reportCost of livingCheapest cities in FloridaU.S. housing data
+
+## Frequently asked questions
+
+### Can you rent in Kendall West, FL on the federal minimum wage?
+
+At $7.25 an hour you would need to work 192 hours a week to keep the median rent at 30% of your pay.
+
+### Is $20 an hour enough in Kendall West, FL?
+
+Not for the median rent: $20 an hour allows $1,040 a month at 30%, and the median is $1,808.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- U.S. Department of Labor: federal minimum wage of $7.25 an hour.
+## How to cite this
+
+Aptologia (December 2026). What hourly wage do you need to rent in Kendall West, FL? https://www.aptologia.com/us/hourly-wage-to-rent/kendall-west-fl
+
+## Cheapest places to live in Florida
+
+- Cheapest places overall
+- Near Orlando
+- Cheapest ZIP codes to rent
+- On $60k a year
+- Is Pensacola cheap?
+- Is Avon Park cheap?
+- Cheapest big cities (100,000+)
+- Rent under $1,000

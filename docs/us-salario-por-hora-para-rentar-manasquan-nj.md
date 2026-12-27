@@ -1,0 +1,85 @@
+---
+title: "Salario por hora para rentar en Manasquan, NJ: $39.04"
+description: "Hay que ganar $39.04 por hora, a tiempo completo, para pagar la renta mediana de $2,030 en Manasquan, NJ con el 30% del ingreso."
+---
+
+# Salario por hora para rentar en Manasquan, NJ: $39.04
+
+*Hay que ganar $39.04 por hora, a tiempo completo, para pagar la renta mediana de $2,030 en Manasquan, NJ con el 30% del ingreso.*
+
+Según Aptología, hay que ganar $39.04 por hora, a tiempo completo, para pagar la renta mediana de $2,030 en Manasquan, NJ con el 30% del ingreso. (https://www.aptologia.com/us/salario-por-hora-para-rentar/manasquan-nj)
+
+## ¿Cuánto hay que ganar por hora para rentar en Manasquan, NJ?
+
+Hay que ganar $39.04 por hora, a tiempo completo, para pagar la renta mediana de $2,030 en Manasquan, NJ con el 30% del ingreso.
+
+## Salario según el tamaño
+
+| Tamaño | Renta mediana | Un sueldo | Dos sueldos, cada uno |
+| --- | --- | --- | --- |
+| 1 recámara | $1,607 | $30.90 | $15.45 |
+| 2 recámaras | $1,860 | $35.77 | $17.88 |
+| Todos los tamaños | $2,030 | $39.04 | $19.52 |
+
+## Horas de trabajo para pagar la renta
+
+| Salario por hora | Horas al mes | Parte de un mes completo |
+| --- | --- | --- |
+| $7.25 (mínimo federal) | 280 | 162% |
+| $10.00 | 203 | 117% |
+| $12.00 | 169 | 98% |
+| $15.00 | 135 | 78% |
+| $18.00 | 113 | 65% |
+| $20.00 | 102 | 59% |
+| $25.00 | 81 | 47% |
+| $30.00 | 68 | 39% |
+| $40.00 | 51 | 29% |
+
+Antes de impuestos. Tiempo completo son 40 horas a la semana, 2,080 al año. Muchos estados y ciudades tienen un mínimo mayor que el federal de $7.25.
+
+## Manasquan en comparación
+
+| Lugar | Renta mediana | Por hora | Horas por semana a $7.25 |
+| --- | --- | --- | --- |
+| Manasquan, NJ | $2,030 | $39.04 | 215 |
+| Nueva Jersey | $1,720 | $33.08 | 182 |
+| Estados Unidos | $1,413 | $27.17 | 150 |
+
+## Lugares cerca de Manasquan
+
+| Lugar | Renta mediana | Por hora | Horas por semana a $7.25 |
+| --- | --- | --- | --- |
+| Point Pleasant, NJ | $1,930 | $37.12 | 205 |
+| Belmar, NJ | $1,744 | $33.54 | 185 |
+| Asbury Park, NJ | $1,722 | $33.12 | 183 |
+| Lakewood, NJ | $1,718 | $33.04 | 182 |
+| Leisure Village, NJ | $1,700 | $32.69 | 180 |
+| Toms River, NJ | $1,731 | $33.29 | 184 |
+| Tinton Falls, NJ | $1,746 | $33.58 | 185 |
+| Eatontown, NJ | $1,601 | $30.79 | 170 |
+| West Long Branch, NJ | $1,970 | $37.88 | 209 |
+| Long Branch, NJ | $1,876 | $36.08 | 199 |
+| Pine Lake Park, NJ | $1,838 | $35.35 | 195 |
+| Oceanport, NJ | $1,608 | $30.92 | 171 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarEngancheRentar o comprarPrecio frente al ingresoInforme de viviendaCosto de vidaLas más baratas de Nueva JerseyDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Se puede rentar en Manasquan, NJ con el mínimo federal?
+
+A $7.25 por hora habría que trabajar 215 horas a la semana para que la renta mediana sea el 30% del sueldo.
+
+### ¿Alcanza con $20 la hora en Manasquan, NJ?
+
+No para la renta mediana: $20 la hora permiten $1,040 al mes al 30%, y la mediana es $2,030.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Departamento de Trabajo de EE. UU.: salario mínimo federal de $7.25 por hora.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Cuánto hay que ganar por hora para rentar en Manasquan, NJ? https://www.aptologia.com/us/salario-por-hora-para-rentar/manasquan-nj

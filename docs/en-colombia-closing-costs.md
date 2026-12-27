@@ -1,0 +1,325 @@
+---
+title: "Closing costs in Colombia 2026: table"
+description: "Buying a COP 300 million home costs COP 7,082,781 (~US$2,084) in notary and registry fees at the official 2026 rates: 2.4% of the price. The seller pa"
+---
+
+# Closing costs in Colombia 2026: table
+
+*Buying a COP 300 million home costs COP 7,082,781 (~US$2,084) in notary and registry fees at the official 2026 rates: 2.4% of the price. The seller pays COP 3,621,921 (~US$1,066), mostly withholding tax.*
+
+According to Aptologia, buying a COP 300 million home costs COP 7,082,781 (~US$2,084) in notary and registry fees at the official 2026 rates: 2.4% of the price. ([Aptologia](https://www.aptologia.com/en/colombia/closing-costs))
+
+## Closing costs in Colombia 2026: table by home price
+
+Buying a COP 300 million home costs COP 7,082,781 (~US$2,084) in notary and registry fees at the official 2026 rates: 2.4% of the price. The seller pays COP 3,621,921 (~US$1,066), mostly withholding tax.
+
+| Price | Notary | Registry | Buyer pays | Seller pays |
+| --- | --- | --- | --- | --- |
+| COP 30 million | COP 265,141 | COP 578,766 | COP 711,337 | COP 432,571 |
+| COP 35 million | COP 282,991 | COP 675,227 | COP 816,723 | COP 491,496 |
+| COP 40 million | COP 300,841 | COP 771,688 | COP 922,109 | COP 550,421 |
+| COP 45 million | COP 318,691 | COP 868,149 | COP 1,027,495 | COP 609,346 |
+| COP 50 million | COP 336,541 | COP 964,610 | COP 1,132,881 | COP 668,271 |
+| COP 55 million | COP 354,391 | COP 1,061,071 | COP 1,238,267 | COP 727,196 |
+| COP 60 million | COP 372,241 | COP 1,157,532 | COP 1,343,653 | COP 786,121 |
+| COP 65 million | COP 390,091 | COP 1,253,993 | COP 1,449,039 | COP 845,046 |
+| COP 70 million | COP 407,941 | COP 1,350,454 | COP 1,554,425 | COP 903,971 |
+| COP 75 million | COP 425,791 | COP 1,446,915 | COP 1,659,811 | COP 962,896 |
+| COP 80 million | COP 443,641 | COP 1,543,376 | COP 1,765,197 | COP 1,021,821 |
+| COP 85 million | COP 461,491 | COP 1,639,837 | COP 1,870,583 | COP 1,080,746 |
+| COP 90 million | COP 479,341 | COP 1,736,298 | COP 1,975,969 | COP 1,139,671 |
+| COP 95 million | COP 497,191 | COP 1,832,759 | COP 2,081,355 | COP 1,198,596 |
+| COP 100 million | COP 515,041 | COP 1,929,220 | COP 2,186,741 | COP 1,257,521 |
+| COP 105 million | COP 547,691 | COP 2,025,681 | COP 2,299,527 | COP 1,323,846 |
+| COP 110 million | COP 565,541 | COP 2,122,142 | COP 2,404,913 | COP 1,382,771 |
+| COP 115 million | COP 583,391 | COP 2,218,603 | COP 2,510,299 | COP 1,441,696 |
+| COP 120 million | COP 601,241 | COP 2,315,064 | COP 2,615,685 | COP 1,500,621 |
+| COP 125 million | COP 619,091 | COP 2,411,525 | COP 2,721,071 | COP 1,559,546 |
+| COP 130 million | COP 636,941 | COP 2,507,986 | COP 2,826,457 | COP 1,618,471 |
+| COP 135 million | COP 654,791 | COP 2,604,447 | COP 2,931,843 | COP 1,677,396 |
+| COP 140 million | COP 672,641 | COP 2,700,908 | COP 3,037,229 | COP 1,736,321 |
+| COP 145 million | COP 690,491 | COP 2,797,369 | COP 3,142,615 | COP 1,795,246 |
+| COP 150 million | COP 708,341 | COP 2,893,830 | COP 3,248,001 | COP 1,854,171 |
+| COP 155 million | COP 726,191 | COP 2,990,291 | COP 3,353,387 | COP 1,913,096 |
+| COP 160 million | COP 744,041 | COP 3,086,752 | COP 3,458,773 | COP 1,972,021 |
+| COP 165 million | COP 761,891 | COP 3,183,213 | COP 3,564,159 | COP 2,030,946 |
+| COP 170 million | COP 779,741 | COP 3,279,674 | COP 3,669,545 | COP 2,089,871 |
+| COP 175 million | COP 797,591 | COP 3,376,135 | COP 3,774,931 | COP 2,148,796 |
+| COP 180 million | COP 815,441 | COP 3,472,596 | COP 3,880,317 | COP 2,207,721 |
+| COP 185 million | COP 833,291 | COP 3,569,057 | COP 3,985,703 | COP 2,266,646 |
+| COP 190 million | COP 851,141 | COP 3,665,518 | COP 4,091,089 | COP 2,325,571 |
+| COP 195 million | COP 868,991 | COP 4,199,559 | COP 4,634,055 | COP 2,384,496 |
+| COP 200 million | COP 886,841 | COP 4,307,240 | COP 4,750,661 | COP 2,443,421 |
+| COP 205 million | COP 904,691 | COP 4,414,921 | COP 4,867,267 | COP 2,502,346 |
+| COP 210 million | COP 922,541 | COP 4,522,602 | COP 4,983,873 | COP 2,561,271 |
+| COP 215 million | COP 940,391 | COP 4,630,283 | COP 5,100,479 | COP 2,620,196 |
+| COP 220 million | COP 958,241 | COP 4,737,964 | COP 5,217,085 | COP 2,679,121 |
+| COP 225 million | COP 976,091 | COP 4,845,645 | COP 5,333,691 | COP 2,738,046 |
+| COP 230 million | COP 993,941 | COP 4,953,326 | COP 5,450,297 | COP 2,796,971 |
+| COP 235 million | COP 1,011,791 | COP 5,061,007 | COP 5,566,903 | COP 2,855,896 |
+| COP 240 million | COP 1,029,641 | COP 5,168,688 | COP 5,683,509 | COP 2,914,821 |
+| COP 245 million | COP 1,047,491 | COP 5,276,369 | COP 5,800,115 | COP 2,973,746 |
+| COP 250 million | COP 1,065,341 | COP 5,384,050 | COP 5,916,721 | COP 3,032,671 |
+| COP 255 million | COP 1,083,191 | COP 5,491,731 | COP 6,033,327 | COP 3,091,596 |
+| COP 260 million | COP 1,101,041 | COP 5,599,412 | COP 6,149,933 | COP 3,150,521 |
+| COP 265 million | COP 1,118,891 | COP 5,707,093 | COP 6,266,539 | COP 3,209,446 |
+| COP 270 million | COP 1,136,741 | COP 5,814,774 | COP 6,383,145 | COP 3,268,371 |
+| COP 275 million | COP 1,154,591 | COP 5,922,455 | COP 6,499,751 | COP 3,327,296 |
+| COP 280 million | COP 1,172,441 | COP 6,030,136 | COP 6,616,357 | COP 3,386,221 |
+| COP 285 million | COP 1,190,291 | COP 6,137,817 | COP 6,732,963 | COP 3,445,146 |
+| COP 290 million | COP 1,208,141 | COP 6,245,498 | COP 6,849,569 | COP 3,504,071 |
+| COP 295 million | COP 1,225,991 | COP 6,353,179 | COP 6,966,175 | COP 3,562,996 |
+| COP 300 million | COP 1,243,841 | COP 6,460,860 | COP 7,082,781 | COP 3,621,921 |
+| COP 305 million | COP 1,270,691 | COP 6,568,541 | COP 7,203,887 | COP 3,685,346 |
+| COP 310 million | COP 1,288,541 | COP 6,676,222 | COP 7,320,493 | COP 3,744,271 |
+| COP 315 million | COP 1,306,391 | COP 6,783,903 | COP 7,437,099 | COP 3,803,196 |
+| COP 320 million | COP 1,324,241 | COP 6,891,584 | COP 7,553,705 | COP 3,862,121 |
+| COP 325 million | COP 1,342,091 | COP 6,999,265 | COP 7,670,311 | COP 3,921,046 |
+| COP 330 million | COP 1,359,941 | COP 7,106,946 | COP 7,786,917 | COP 3,979,971 |
+| COP 335 million | COP 1,377,791 | COP 7,655,420 | COP 8,344,316 | COP 4,038,896 |
+| COP 340 million | COP 1,395,641 | COP 7,769,680 | COP 8,467,501 | COP 4,097,821 |
+| COP 345 million | COP 1,413,491 | COP 7,883,940 | COP 8,590,686 | COP 4,156,746 |
+| COP 350 million | COP 1,431,341 | COP 7,998,200 | COP 8,713,871 | COP 4,215,671 |
+| COP 355 million | COP 1,449,191 | COP 8,112,460 | COP 8,837,056 | COP 4,274,596 |
+| COP 360 million | COP 1,467,041 | COP 8,226,720 | COP 8,960,241 | COP 4,333,521 |
+| COP 365 million | COP 1,484,891 | COP 8,340,980 | COP 9,083,426 | COP 4,392,446 |
+| COP 370 million | COP 1,502,741 | COP 8,455,240 | COP 9,206,611 | COP 4,451,371 |
+| COP 375 million | COP 1,520,591 | COP 8,569,500 | COP 9,329,796 | COP 4,510,296 |
+| COP 380 million | COP 1,538,441 | COP 8,683,760 | COP 9,452,981 | COP 4,569,221 |
+| COP 385 million | COP 1,556,291 | COP 8,798,020 | COP 9,576,166 | COP 4,628,146 |
+| COP 390 million | COP 1,574,141 | COP 8,912,280 | COP 9,699,351 | COP 4,687,071 |
+| COP 395 million | COP 1,591,991 | COP 9,026,540 | COP 9,822,536 | COP 4,745,996 |
+| COP 400 million | COP 1,609,841 | COP 9,140,800 | COP 9,945,721 | COP 4,804,921 |
+| COP 405 million | COP 1,627,691 | COP 9,255,060 | COP 10,068,906 | COP 4,863,846 |
+| COP 410 million | COP 1,645,541 | COP 9,369,320 | COP 10,192,091 | COP 4,922,771 |
+| COP 415 million | COP 1,663,391 | COP 9,483,580 | COP 10,315,276 | COP 4,981,696 |
+| COP 420 million | COP 1,681,241 | COP 9,597,840 | COP 10,438,461 | COP 5,040,621 |
+| COP 425 million | COP 1,699,091 | COP 9,712,100 | COP 10,561,646 | COP 5,099,546 |
+| COP 430 million | COP 1,716,941 | COP 9,826,360 | COP 10,684,831 | COP 5,158,471 |
+| COP 435 million | COP 1,734,791 | COP 9,940,620 | COP 10,808,016 | COP 5,217,396 |
+| COP 440 million | COP 1,752,641 | COP 10,054,880 | COP 10,931,201 | COP 5,276,321 |
+| COP 445 million | COP 1,770,491 | COP 10,169,140 | COP 11,054,386 | COP 5,335,246 |
+| COP 450 million | COP 1,788,341 | COP 10,283,400 | COP 11,177,571 | COP 5,394,171 |
+| COP 455 million | COP 1,806,191 | COP 10,397,660 | COP 11,300,756 | COP 5,453,096 |
+| COP 460 million | COP 1,824,041 | COP 10,511,920 | COP 11,423,941 | COP 5,512,021 |
+| COP 465 million | COP 1,841,891 | COP 10,626,180 | COP 11,547,126 | COP 5,570,946 |
+| COP 470 million | COP 1,859,741 | COP 10,740,440 | COP 11,670,311 | COP 5,629,871 |
+| COP 475 million | COP 1,877,591 | COP 10,854,700 | COP 11,793,496 | COP 5,688,796 |
+| COP 480 million | COP 1,895,441 | COP 10,968,960 | COP 11,916,681 | COP 5,747,721 |
+| COP 485 million | COP 1,913,291 | COP 11,083,220 | COP 12,039,866 | COP 5,806,646 |
+| COP 490 million | COP 1,931,141 | COP 11,197,480 | COP 12,163,051 | COP 5,865,571 |
+| COP 495 million | COP 1,948,991 | COP 11,680,317 | COP 12,654,813 | COP 5,924,496 |
+| COP 500 million | COP 1,966,841 | COP 11,798,300 | COP 12,781,721 | COP 5,983,421 |
+| COP 510 million | COP 2,021,741 | COP 12,034,266 | COP 13,045,137 | COP 6,110,871 |
+| COP 520 million | COP 2,057,441 | COP 12,270,232 | COP 13,298,953 | COP 6,228,721 |
+| COP 530 million | COP 2,093,141 | COP 12,506,198 | COP 13,552,769 | COP 6,346,571 |
+| COP 540 million | COP 2,128,841 | COP 12,742,164 | COP 13,806,585 | COP 6,464,421 |
+| COP 550 million | COP 2,164,541 | COP 12,978,130 | COP 14,060,401 | COP 6,582,271 |
+| COP 560 million | COP 2,200,241 | COP 13,214,096 | COP 14,314,217 | COP 6,700,121 |
+| COP 570 million | COP 2,235,941 | COP 13,450,062 | COP 14,568,033 | COP 6,817,971 |
+| COP 580 million | COP 2,271,641 | COP 13,686,028 | COP 14,821,849 | COP 6,935,821 |
+| COP 590 million | COP 2,307,341 | COP 13,921,994 | COP 15,075,665 | COP 7,053,671 |
+| COP 600 million | COP 2,343,041 | COP 14,157,960 | COP 15,329,481 | COP 7,171,521 |
+| COP 610 million | COP 2,378,741 | COP 14,393,926 | COP 15,583,297 | COP 7,289,371 |
+| COP 620 million | COP 2,414,441 | COP 14,629,892 | COP 15,837,113 | COP 7,407,221 |
+| COP 630 million | COP 2,450,141 | COP 14,865,858 | COP 16,090,929 | COP 7,525,071 |
+| COP 640 million | COP 2,485,841 | COP 15,101,824 | COP 16,344,745 | COP 7,642,921 |
+| COP 650 million | COP 2,521,541 | COP 15,337,790 | COP 16,598,561 | COP 7,760,771 |
+| COP 660 million | COP 2,557,241 | COP 15,573,756 | COP 16,852,377 | COP 7,878,621 |
+| COP 670 million | COP 2,592,941 | COP 15,809,722 | COP 17,106,193 | COP 7,996,471 |
+| COP 680 million | COP 2,628,641 | COP 16,045,688 | COP 17,360,009 | COP 8,114,321 |
+| COP 690 million | COP 2,664,341 | COP 16,281,654 | COP 17,613,825 | COP 8,232,171 |
+| COP 700 million | COP 2,700,041 | COP 16,517,620 | COP 17,867,641 | COP 8,350,021 |
+| COP 710 million | COP 2,735,741 | COP 16,753,586 | COP 18,121,457 | COP 8,467,871 |
+| COP 720 million | COP 2,771,441 | COP 16,989,552 | COP 18,375,273 | COP 8,585,721 |
+| COP 730 million | COP 2,807,141 | COP 17,225,518 | COP 18,629,089 | COP 8,703,571 |
+| COP 740 million | COP 2,842,841 | COP 17,461,484 | COP 18,882,905 | COP 8,821,421 |
+| COP 750 million | COP 2,878,541 | COP 17,697,450 | COP 19,136,721 | COP 8,939,271 |
+| COP 760 million | COP 2,914,241 | COP 17,933,416 | COP 19,390,537 | COP 9,057,121 |
+| COP 770 million | COP 2,949,941 | COP 18,169,382 | COP 19,644,353 | COP 9,174,971 |
+| COP 780 million | COP 2,985,641 | COP 18,405,348 | COP 19,898,169 | COP 9,292,821 |
+| COP 790 million | COP 3,021,341 | COP 18,641,314 | COP 20,151,985 | COP 9,410,671 |
+| COP 800 million | COP 3,057,041 | COP 18,877,280 | COP 20,405,801 | COP 9,528,521 |
+| COP 810 million | COP 3,092,741 | COP 19,113,246 | COP 20,659,617 | COP 9,646,371 |
+| COP 820 million | COP 3,128,441 | COP 19,349,212 | COP 20,913,433 | COP 9,764,221 |
+| COP 830 million | COP 3,164,141 | COP 19,585,178 | COP 21,167,249 | COP 9,882,071 |
+| COP 840 million | COP 3,199,841 | COP 19,821,144 | COP 21,421,065 | COP 9,999,921 |
+| COP 850 million | COP 3,235,541 | COP 20,057,110 | COP 21,674,881 | COP 10,117,771 |
+| COP 860 million | COP 3,271,241 | COP 20,293,076 | COP 21,928,697 | COP 10,235,621 |
+| COP 870 million | COP 3,306,941 | COP 20,529,042 | COP 22,182,513 | COP 10,353,471 |
+| COP 880 million | COP 3,342,641 | COP 20,765,008 | COP 22,436,329 | COP 10,471,321 |
+| COP 890 million | COP 3,378,341 | COP 21,000,974 | COP 22,690,145 | COP 10,589,171 |
+| COP 900 million | COP 3,414,041 | COP 21,236,940 | COP 22,943,961 | COP 10,707,021 |
+| COP 910 million | COP 3,449,741 | COP 21,472,906 | COP 23,197,777 | COP 10,824,871 |
+| COP 920 million | COP 3,485,441 | COP 21,708,872 | COP 23,451,593 | COP 10,942,721 |
+| COP 930 million | COP 3,521,141 | COP 21,944,838 | COP 23,705,409 | COP 11,060,571 |
+| COP 940 million | COP 3,556,841 | COP 22,180,804 | COP 23,959,225 | COP 11,178,421 |
+| COP 950 million | COP 3,592,541 | COP 22,416,770 | COP 24,213,041 | COP 11,296,271 |
+| COP 960 million | COP 3,628,241 | COP 22,652,736 | COP 24,466,857 | COP 11,414,121 |
+| COP 970 million | COP 3,663,941 | COP 22,888,702 | COP 24,720,673 | COP 11,531,971 |
+| COP 980 million | COP 3,699,641 | COP 23,124,668 | COP 24,974,489 | COP 11,649,821 |
+| COP 990 million | COP 3,735,341 | COP 23,360,634 | COP 25,228,305 | COP 11,767,671 |
+| COP 1,000 million | COP 3,771,041 | COP 23,596,600 | COP 25,482,121 | COP 11,885,521 |
+| COP 1,050 million | COP 3,962,441 | COP 24,776,430 | COP 26,757,651 | COP 12,481,221 |
+| COP 1,100 million | COP 4,140,941 | COP 25,956,260 | COP 28,026,731 | COP 13,070,471 |
+| COP 1,150 million | COP 4,319,441 | COP 27,136,090 | COP 29,295,811 | COP 13,659,721 |
+| COP 1,200 million | COP 4,497,941 | COP 28,315,920 | COP 30,564,891 | COP 14,248,971 |
+| COP 1,250 million | COP 4,676,441 | COP 29,495,750 | COP 31,833,971 | COP 14,838,221 |
+| COP 1,300 million | COP 4,854,941 | COP 30,675,580 | COP 33,103,051 | COP 15,427,471 |
+| COP 1,350 million | COP 5,033,441 | COP 31,855,410 | COP 34,372,131 | COP 16,016,721 |
+| COP 1,400 million | COP 5,211,941 | COP 33,035,240 | COP 35,641,211 | COP 16,605,971 |
+| COP 1,450 million | COP 5,390,441 | COP 34,215,070 | COP 36,910,291 | COP 17,195,221 |
+| COP 1,500 million | COP 5,568,941 | COP 35,394,900 | COP 38,179,371 | COP 17,784,471 |
+| COP 1,550 million | COP 5,759,041 | COP 36,574,730 | COP 39,454,251 | COP 18,379,521 |
+| COP 1,600 million | COP 5,937,541 | COP 37,754,560 | COP 40,723,331 | COP 18,968,771 |
+| COP 1,650 million | COP 6,116,041 | COP 38,934,390 | COP 41,992,411 | COP 19,558,021 |
+| COP 1,700 million | COP 6,294,541 | COP 40,114,220 | COP 43,261,491 | COP 20,147,271 |
+| COP 1,750 million | COP 6,473,041 | COP 41,294,050 | COP 44,530,571 | COP 20,736,521 |
+| COP 1,800 million | COP 6,651,541 | COP 42,473,880 | COP 45,799,651 | COP 21,325,771 |
+| COP 1,850 million | COP 6,830,041 | COP 43,653,710 | COP 47,068,731 | COP 21,915,021 |
+| COP 1,900 million | COP 7,008,541 | COP 44,833,540 | COP 48,337,811 | COP 22,504,271 |
+| COP 1,950 million | COP 7,187,041 | COP 46,013,370 | COP 49,606,891 | COP 23,093,521 |
+| COP 2,000 million | COP 7,365,541 | COP 47,193,200 | COP 50,875,971 | COP 23,682,771 |
+| COP 2,050 million | COP 7,544,041 | COP 48,373,030 | COP 52,145,051 | COP 24,272,021 |
+| COP 2,100 million | COP 7,722,541 | COP 49,552,860 | COP 53,414,131 | COP 24,861,271 |
+| COP 2,150 million | COP 7,901,041 | COP 50,732,690 | COP 54,683,211 | COP 25,450,521 |
+| COP 2,200 million | COP 8,079,541 | COP 51,912,520 | COP 55,952,291 | COP 26,039,771 |
+| COP 2,250 million | COP 8,258,041 | COP 53,092,350 | COP 57,221,371 | COP 26,629,021 |
+| COP 2,300 million | COP 8,436,541 | COP 54,272,180 | COP 58,490,451 | COP 27,218,271 |
+| COP 2,350 million | COP 8,615,041 | COP 55,452,010 | COP 59,759,531 | COP 27,807,521 |
+| COP 2,400 million | COP 8,793,541 | COP 56,631,840 | COP 61,028,611 | COP 28,396,771 |
+| COP 2,450 million | COP 8,972,041 | COP 57,811,670 | COP 62,297,691 | COP 28,986,021 |
+| COP 2,500 million | COP 9,150,541 | COP 58,991,500 | COP 63,566,771 | COP 29,575,271 |
+| COP 2,550 million | COP 9,329,041 | COP 60,171,330 | COP 64,835,851 | COP 30,164,521 |
+| COP 2,600 million | COP 9,507,541 | COP 61,351,160 | COP 66,104,931 | COP 30,753,771 |
+| COP 2,650 million | COP 9,686,041 | COP 62,530,990 | COP 67,374,011 | COP 31,343,021 |
+| COP 2,700 million | COP 9,864,541 | COP 63,710,820 | COP 68,643,091 | COP 31,932,271 |
+| COP 2,750 million | COP 10,043,041 | COP 64,890,650 | COP 69,912,171 | COP 32,521,521 |
+| COP 2,800 million | COP 10,221,541 | COP 66,070,480 | COP 71,181,251 | COP 33,110,771 |
+| COP 2,850 million | COP 10,400,041 | COP 67,250,310 | COP 72,450,331 | COP 33,700,021 |
+| COP 2,900 million | COP 10,578,541 | COP 68,430,140 | COP 73,719,411 | COP 34,289,271 |
+| COP 2,950 million | COP 10,757,041 | COP 69,609,970 | COP 74,988,491 | COP 34,878,521 |
+| COP 3,000 million | COP 10,935,541 | COP 70,789,800 | COP 76,257,571 | COP 35,467,771 |
+
+The registration tax is set at 1%, the maximum; some departments charge less, down to 0.5%.
+
+## By city
+
+| City | Median asking price | Buyer pays |
+| --- | --- | --- |
+| Bogotá | COP 680,000,000 | COP 17,360,009 |
+| Medellín | COP 790,000,000 | COP 20,151,985 |
+| Cali | COP 432,000,000 | COP 10,734,105 |
+| Cartagena | COP 760,000,000 | COP 19,390,537 |
+| Envigado | COP 810,000,000 | COP 20,659,617 |
+| Barranquilla | COP 450,000,000 | COP 11,177,571 |
+| Sabaneta | COP 535,000,000 | COP 13,679,677 |
+| Pereira | COP 440,000,000 | COP 10,931,201 |
+| Santa Marta | COP 570,000,000 | COP 14,568,033 |
+| Rionegro | COP 515,000,000 | COP 13,172,045 |
+| Armenia | COP 370,000,000 | COP 9,206,611 |
+| Bello | COP 340,000,000 | COP 8,467,501 |
+| Manizales | COP 420,000,000 | COP 10,438,461 |
+| Itagüí | COP 460,000,000 | COP 11,423,941 |
+| Bucaramanga | COP 430,000,000 | COP 10,684,831 |
+| Dosquebradas | COP 260,000,000 | COP 6,149,933 |
+| La Estrella | COP 415,000,000 | COP 10,315,276 |
+| El Retiro | COP 737,000,000 | COP 18,806,760 |
+| Ibagué | COP 320,000,000 | COP 7,553,705 |
+| Cajicá | COP 381,000,000 | COP 9,477,618 |
+| Soacha | COP 155,000,000 | COP 3,353,387 |
+| Chía | COP 340,000,000 | COP 8,467,501 |
+| Zipaquirá | COP 270,000,000 | COP 6,383,145 |
+| La Ceja | COP 410,000,000 | COP 10,192,091 |
+| Puerto Colombia | COP 500,000,000 | COP 12,781,721 |
+| Cúcuta | COP 270,000,000 | COP 6,383,145 |
+| Madrid | COP 210,000,000 | COP 4,983,873 |
+| Montería | COP 360,000,000 | COP 8,960,241 |
+| Jamundí | COP 210,000,000 | COP 4,983,873 |
+| Floridablanca | COP 440,000,000 | COP 10,931,201 |
+| Mosquera | COP 298,000,000 | COP 7,036,138 |
+| Villavicencio | COP 250,000,000 | COP 5,916,721 |
+| Ricaurte | COP 250,000,000 | COP 5,916,721 |
+| Marinilla | COP 350,000,000 | COP 8,713,871 |
+| Tocancipá | COP 213,900,000 | COP 5,074,825 |
+| Carmen de Viboral | COP 321,000,000 | COP 7,577,026 |
+| Yumbo | COP 210,000,000 | COP 4,983,873 |
+| Santa Rosa de Cabal | COP 220,000,000 | COP 5,217,085 |
+| Neiva | COP 370,000,000 | COP 9,206,611 |
+| Girón | COP 205,000,000 | COP 4,867,267 |
+| Piedecuesta | COP 210,000,000 | COP 4,983,873 |
+| Girardot | COP 240,000,000 | COP 5,683,509 |
+| Popayán | COP 310,000,000 | COP 7,320,493 |
+| Copacabana | COP 300,000,000 | COP 7,082,781 |
+| Fusagasuga | COP 330,000,000 | COP 7,786,917 |
+| Tunja | COP 320,000,000 | COP 7,553,705 |
+| Soledad | COP 148,750,000 | COP 3,221,654 |
+| Villamaria | COP 270,000,000 | COP 6,383,145 |
+| Palmira | COP 280,000,000 | COP 6,616,357 |
+| Los Patios | COP 300,000,000 | COP 7,082,781 |
+| San Jeronimo | COP 400,000,000 | COP 9,945,721 |
+| Yopal | COP 265,000,000 | COP 6,266,539 |
+| Pasto | COP 560,000,000 | COP 14,314,217 |
+| Funza | COP 285,000,000 | COP 6,732,963 |
+| Villeta | COP 300,000,000 | COP 7,082,781 |
+| El Carmen de Viboral | COP 340,000,000 | COP 8,467,501 |
+| Guatape | COP 450,000,000 | COP 11,177,571 |
+| Covenas | COP 950,000,000 | COP 24,213,041 |
+| La Calera | COP 420,000,000 | COP 10,438,461 |
+| Sincelejo | COP 364,000,000 | COP 9,058,789 |
+| Santa Fe de Antioquia | COP 460,000,000 | COP 11,423,941 |
+| Circasia | COP 600,000,000 | COP 15,329,481 |
+| La Tebaida | COP 320,302,500 | COP 7,560,759 |
+| Calarca | COP 360,000,000 | COP 8,960,241 |
+| San Gil | COP 215,000,000 | COP 5,100,479 |
+| Montenegro | COP 250,000,000 | COP 5,916,721 |
+| Atlántico | COP 490,000,000 | COP 12,163,051 |
+| Juan de Acosta | COP 790,000,000 | COP 20,151,985 |
+| Cota | COP 400,000,000 | COP 9,945,721 |
+| Guarne | COP 395,000,000 | COP 9,822,536 |
+| Candelaria | COP 150,000,000 | COP 3,248,001 |
+| Barbosa | COP 260,000,000 | COP 6,149,933 |
+| Tuluá | COP 245,000,000 | COP 5,800,115 |
+| Villa del Rosario | COP 145,000,000 | COP 3,142,615 |
+| Sopetran | COP 350,000,000 | COP 8,713,871 |
+| Anapoima | COP 396,960,000 | COP 9,870,824 |
+| Salento | COP 590,000,000 | COP 15,075,665 |
+| Barrancabermeja | COP 235,000,000 | COP 5,566,903 |
+| Cartago | COP 280,000,000 | COP 6,616,357 |
+| Valledupar | COP 290,000,000 | COP 6,849,569 |
+| La Union | COP 260,000,000 | COP 6,149,933 |
+| La Vega | COP 430,000,000 | COP 10,684,831 |
+| Tubara | COP 545,000,000 | COP 13,933,493 |
+| Girardota | COP 380,000,000 | COP 9,452,981 |
+| Flandes | COP 195,000,000 | COP 4,634,055 |
+| Chinacota | COP 595,000,000 | COP 15,202,573 |
+| Apartadó | COP 330,226,048 | COP 7,792,188 |
+| Socorro | COP 215,000,000 | COP 5,100,479 |
+| Barichara | COP 970,000,000 | COP 24,720,673 |
+| Filandia | COP 700,000,000 | COP 17,867,641 |
+| Paipa | COP 293,000,000 | COP 6,919,532 |
+| Sopó | COP 450,000,000 | COP 11,177,571 |
+| Sitionuevo | COP 360,000,000 | COP 8,960,241 |
+| Villa de Leyva | COP 1,400,000,000 | COP 35,641,211 |
+
+What the seller keepsAgent commissionRent increaseMore housing dataEn español
+
+## Frequently asked questions
+
+### Who pays what?
+
+The notary is split in half, the buyer pays the registry, and the seller pays the withholding tax. The parties can agree otherwise.
+
+## Sources
+
+- Superintendencia de Notariado y Registro, resolutions RES-2026-000964-6 (notary fees) and RES-2026-001726-6 (registry fees).
+- Law 223 of 1995, article 230: departmental registration tax, 0.5% to 1%.
+- Tax Statute, article 398: 1% withholding for individual sellers.
+- Aptologia: median of apartments listed for sale, as of December 25, 2026. These are asking prices, not closing prices.
+A guide for budgeting; the notary, the registry office and your accountant set the final amounts.
+
+US dollar figures use the market rate of 2026-12-25.
+
+## How to cite this
+
+Aptologia (December 2026). Closing costs in Colombia 2026: table by home price. https://www.aptologia.com/en/colombia/closing-costs

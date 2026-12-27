@@ -1,0 +1,83 @@
+---
+title: "Salario por hora para rentar en Dry Run, OH: $44.23"
+description: "Hay que ganar $44.23 por hora, a tiempo completo, para pagar la renta mediana de $2,300 en Dry Run, OH con el 30% del ingreso."
+---
+
+# Salario por hora para rentar en Dry Run, OH: $44.23
+
+*Hay que ganar $44.23 por hora, a tiempo completo, para pagar la renta mediana de $2,300 en Dry Run, OH con el 30% del ingreso.*
+
+Según Aptología, hay que ganar $44.23 por hora, a tiempo completo, para pagar la renta mediana de $2,300 en Dry Run, OH con el 30% del ingreso. ([Aptología](https://www.aptologia.com/us/salario-por-hora-para-rentar/dry-run-oh))
+
+## ¿Cuánto hay que ganar por hora para rentar en Dry Run, OH?
+
+Hay que ganar $44.23 por hora, a tiempo completo, para pagar la renta mediana de $2,300 en Dry Run, OH con el 30% del ingreso.
+
+## Salario según el tamaño
+
+| Tamaño | Renta mediana | Un sueldo | Dos sueldos, cada uno |
+| --- | --- | --- | --- |
+| Todos los tamaños | $2,300 | $44.23 | $22.12 |
+
+## Horas de trabajo para pagar la renta
+
+| Salario por hora | Horas al mes | Parte de un mes completo |
+| --- | --- | --- |
+| $7.25 (mínimo federal) | 317 | 183% |
+| $10.00 | 230 | 133% |
+| $12.00 | 192 | 111% |
+| $15.00 | 153 | 88% |
+| $18.00 | 128 | 74% |
+| $20.00 | 115 | 66% |
+| $25.00 | 92 | 53% |
+| $30.00 | 77 | 44% |
+| $40.00 | 58 | 33% |
+
+Antes de impuestos. Tiempo completo son 40 horas a la semana, 2,080 al año. Muchos estados y ciudades tienen un mínimo mayor que el federal de $7.25.
+
+## Dry Run en comparación
+
+| Lugar | Renta mediana | Por hora | Horas por semana a $7.25 |
+| --- | --- | --- | --- |
+| Dry Run, OH | $2,300 | $44.23 | 244 |
+| Ohio | $1,034 | $19.88 | 110 |
+| Estados Unidos | $1,413 | $27.17 | 150 |
+
+## Lugares cerca de Dry Run
+
+| Lugar | Renta mediana | Por hora | Horas por semana a $7.25 |
+| --- | --- | --- | --- |
+| Forestville, OH | $1,613 | $31.02 | 171 |
+| Withamsville, OH | $1,156 | $22.23 | 123 |
+| Milford, OH | $940 | $18.08 | 100 |
+| The Village of Indian Hill, OH | $2,684 | $51.62 | 285 |
+| Madeira, OH | $1,777 | $34.17 | 189 |
+| Dayton, KY | $1,137 | $21.87 | 121 |
+| Fort Thomas, KY | $1,126 | $21.65 | 119 |
+| Amelia, OH | $957 | $18.40 | 102 |
+| Norwood, OH | $981 | $18.87 | 104 |
+| Cold Spring, KY | $1,191 | $22.90 | 126 |
+| Deer Park, OH | $890 | $17.12 | 94 |
+| Bellevue, KY | $1,265 | $24.33 | 134 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarEngancheRentar o comprarPrecio frente al ingresoInforme de viviendaCosto de vidaLas más baratas de OhioDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Se puede rentar en Dry Run, OH con el mínimo federal?
+
+A $7.25 por hora habría que trabajar 244 horas a la semana para que la renta mediana sea el 30% del sueldo.
+
+### ¿Alcanza con $20 la hora en Dry Run, OH?
+
+No para la renta mediana: $20 la hora permiten $1,040 al mes al 30%, y la mediana es $2,300.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Departamento de Trabajo de EE. UU.: salario mínimo federal de $7.25 por hora.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Cuánto hay que ganar por hora para rentar en Dry Run, OH? https://www.aptologia.com/us/salario-por-hora-para-rentar/dry-run-oh

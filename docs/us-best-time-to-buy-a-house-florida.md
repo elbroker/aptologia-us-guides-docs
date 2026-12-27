@@ -1,0 +1,53 @@
+---
+title: "Best Time to Buy a House in Florida: January"
+description: "January is the cheapest month to buy in Florida, using prices for the South Atlantic: sale prices run 0.6% below their yearly trend. June is the most "
+---
+
+# Best Time to Buy a House in Florida: January
+
+*January is the cheapest month to buy in Florida, using prices for the South Atlantic: sale prices run 0.6% below their yearly trend. June is the most expensive, 2.0% above.*
+
+According to Aptologia, january is the cheapest month to buy in Florida, using prices for the South Atlantic: sale prices run 0.6% below their yearly trend. ([Aptologia](https://www.aptologia.com/us/best-time-to-buy-a-house/florida))
+
+## What is the best time to buy a house in Florida?
+
+January is the cheapest month to buy in Florida, using prices for the South Atlantic: sale prices run 0.6% below their yearly trend. June is the most expensive, 2.0% above.
+
+On a typical Florida home of $359,000, the gap between the two months is about $9,119.
+
+| Month | Sale prices against the yearly trend | On a $359,000 home |
+| --- | --- | --- |
+| January | −0.6% | −$2,082 |
+| February | +0.1% | +$431 |
+| March | +0.8% | +$2,980 |
+| April | +1.4% | +$5,062 |
+| May | +1.9% | +$7,001 |
+| June | +2.0% | +$7,036 |
+| July | +1.8% | +$6,534 |
+| August | +1.3% | +$4,811 |
+| September | +1.0% | +$3,482 |
+| October | +0.6% | +$2,154 |
+| November | +0.3% | +$1,185 |
+| December | −0.1% | −$467 |
+
+The month is when the sale closes. The price is usually agreed one or two months earlier.
+
+Monthly prices are published by region, so Florida uses the figures for the South Atlantic.
+
+A lower price in winter can come with fewer homes for sale.
+
+## By state
+
+AlabamaAlaskaArizonaArkansasCaliforniaColoradoConnecticutDelawareGeorgiaHawaiiIdahoIllinoisIndianaIowaKansasKentuckyLouisianaMaineMarylandMassachusettsMichiganMinnesotaMississippiMissouriMontanaNebraskaNevadaNew HampshireNew JerseyNew MexicoNew YorkNorth CarolinaNorth DakotaOhioOklahomaOregonPennsylvaniaRhode IslandSouth CarolinaSouth DakotaTennesseeTexasUtahVermontVirginiaWashingtonWashington, D.C.West VirginiaWisconsinWyoming
+
+## Related
+
+Best time to rentBest time to sellWhole countryForecast 2027Download the data (CSV)
+
+## Sources
+
+- Federal Housing Finance Agency (FHFA), monthly purchase-only index, with and without seasonal adjustment, average of 2015–2025.
+- U.S. Census Bureau, American Community Survey 2020–2024: home value.
+## How to cite this
+
+Aptologia (December 2026). What is the best time to buy a house in Florida? https://www.aptologia.com/us/best-time-to-buy-a-house/florida

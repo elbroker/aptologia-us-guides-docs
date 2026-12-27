@@ -1,0 +1,85 @@
+---
+title: "Down Payment on a House in West Fargo, ND: $11,267 to $64,380"
+description: "A 20% down payment on the typical home in West Fargo, ND is $64,380. With the 3.5% minimum of an FHA loan it is $11,267. The typical home is worth $32"
+---
+
+# Down Payment on a House in West Fargo, ND: $11,267 to $64,380
+
+*A 20% down payment on the typical home in West Fargo, ND is $64,380. With the 3.5% minimum of an FHA loan it is $11,267. The typical home is worth $321,900.*
+
+According to Aptologia, A 20% down payment on the typical home in West Fargo, ND is $64,380. (https://www.aptologia.com/us/down-payment/west-fargo-nd)
+
+## How much is a down payment on a house in West Fargo, ND?
+
+A 20% down payment on the typical home in West Fargo, ND is $64,380. With the 3.5% minimum of an FHA loan it is $11,267. The typical home is worth $321,900.
+
+## Down payment and years to save it
+
+| Down payment | Cash | Loan | Years saving 10% |
+| --- | --- | --- | --- |
+| 3% | $9,657 | $312,243 | 1.1 |
+| 3.5% | $11,267 | $310,634 | 1.2 |
+| 5% | $16,095 | $305,805 | 1.8 |
+| 10% | $32,190 | $289,710 | 3.6 |
+| 15% | $48,285 | $273,615 | 5.3 |
+| 20% | $64,380 | $257,520 | 7.1 |
+| 25% | $80,475 | $241,425 | 8.9 |
+
+Years needed if a household with the median income ($90,665) saves 10% of it before taxes, without interest. Closing costs are separate.
+
+## What each down payment does to the monthly payment
+
+| Down payment | Principal and interest | Interest over 30 years |
+| --- | --- | --- |
+| 3.5% | $2,111 | $449,199 |
+| 10% | $1,968 | $418,942 |
+| 20% | $1,750 | $372,393 |
+| 30% | $1,531 | $325,844 |
+
+## West Fargo compared
+
+| Place | Typical home | 3.5% | 20% |
+| --- | --- | --- | --- |
+| West Fargo, ND | $321,900 | $11,267 | $64,380 |
+| North Dakota | $249,900 | $8,747 | $49,980 |
+| United States | $332,700 | $11,645 | $66,540 |
+
+## Places near West Fargo
+
+| Place | Typical home | 3.5% | 20% |
+| --- | --- | --- | --- |
+| Fargo, ND | $281,900 | $9,867 | $56,380 |
+| Moorhead, MN | $249,000 | $8,715 | $49,800 |
+| Wahpeton, ND | $171,300 | $5,996 | $34,260 |
+| Detroit Lakes, MN | $265,800 | $9,303 | $53,160 |
+| Valley City, ND | $162,200 | $5,677 | $32,440 |
+| Fergus Falls, MN | $194,000 | $6,790 | $38,800 |
+| Crookston, MN | $185,600 | $6,496 | $37,120 |
+| Grand Forks, ND | $249,900 | $8,747 | $49,980 |
+| East Grand Forks, MN | $255,600 | $8,946 | $51,120 |
+| Jamestown, ND | $199,800 | $6,993 | $39,960 |
+| Thief River Falls, MN | $175,400 | $6,139 | $35,080 |
+| Alexandria, MN | $275,300 | $9,636 | $55,060 |
+
+## Related
+
+Income needed to buyIncome needed to rentHourly wage to rentRent vs. buyPrice-to-income ratioHousing reportCost of livingCheapest cities in North DakotaU.S. housing data
+
+## Frequently asked questions
+
+### Do I need 20% down?
+
+No. FHA loans accept 3.5% with a credit score of 580 or more, and some conventional loans accept 3%. Below 20% most loans add mortgage insurance.
+
+### How long does it take to save 20% in West Fargo, ND?
+
+About 7.1 years if the median household saves 10% of its income.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+- U.S. Department of Housing and Urban Development (HUD): FHA minimum down payment of 3.5%.
+## How to cite this
+
+Aptologia (December 2026). How much is a down payment on a house in West Fargo, ND? https://www.aptologia.com/us/down-payment/west-fargo-nd

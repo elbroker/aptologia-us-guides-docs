@@ -1,0 +1,86 @@
+---
+title: "Income Needed to Buy a House in Hackettstown, NJ: $117,317"
+description: "You need about $117,317 a year to buy the typical home in Hackettstown, NJ, worth $361,600, with 20% down and the average 7.21% mortgage rate of Decem"
+---
+
+# Income Needed to Buy a House in Hackettstown, NJ: $117,317
+
+*You need about $117,317 a year to buy the typical home in Hackettstown, NJ, worth $361,600, with 20% down and the average 7.21% mortgage rate of December 24, 2026. The median household there earns $93,083.*
+
+According to Aptologia, you need about $117,317 a year to buy the typical home in Hackettstown, NJ, worth $361,600, with 20% down and the average 7.21% mortgage rate of December 24, 2026. ([Aptologia](https://www.aptologia.com/us/income-needed-to-buy-a-house/hackettstown-nj))
+
+## What income do you need to buy a house in Hackettstown, NJ?
+
+You need about $117,317 a year to buy the typical home in Hackettstown, NJ, worth $361,600, with 20% down and the average 7.21% mortgage rate of December 24, 2026. The median household there earns $93,083.
+
+## Income needed by down payment
+
+| Down payment | Cash | Monthly payment | Yearly income |
+| --- | --- | --- | --- |
+| 3.5% | $12,656 | $3,143 | $134,691 |
+| 5% | $18,080 | $3,106 | $133,111 |
+| 10% | $36,160 | $2,983 | $127,847 |
+| 20% | $72,320 | $2,737 | $117,317 |
+| 30% | $108,480 | $2,492 | $106,787 |
+| 50% | $180,800 | $2,000 | $85,727 |
+
+The payment includes principal, interest and property tax. It leaves out home insurance, HOA fees and the mortgage insurance most lenders ask for below 20% down.
+
+## How the rate changes it
+
+| Mortgage rate | Monthly payment | Yearly income |
+| --- | --- | --- |
+| 5.0% | $2,325 | $99,632 |
+| 5.5% | $2,414 | $103,471 |
+| 6.0% | $2,506 | $107,409 |
+| 6.5% | $2,600 | $111,441 |
+| 7.0% | $2,696 | $115,561 |
+| 7.5% | $2,795 | $119,765 |
+| 8.0% | $2,894 | $124,049 |
+
+## Hackettstown compared
+
+| Place | Typical home | Income needed | Median income |
+| --- | --- | --- | --- |
+| Hackettstown, NJ | $361,600 | $117,317 | $93,083 |
+| New Jersey | $454,400 | $140,107 | $103,556 |
+| United States | $332,700 | $88,645 | $80,734 |
+
+## Places near Hackettstown
+
+| Place | Typical home | Income needed | Median income |
+| --- | --- | --- | --- |
+| Budd Lake, NJ | $456,100 | $141,967 | $114,154 |
+| Flanders, NJ | $552,900 | $164,518 | $147,367 |
+| Ledgewood, NJ | $460,900 | $143,085 | $135,912 |
+| Succasunna, NJ | $529,100 | $158,973 | $161,712 |
+| Washington, NJ | $263,300 | $89,278 | $81,336 |
+| Mount Arlington, NJ | $422,900 | $128,811 | $92,264 |
+| Hopatcong, NJ | $340,700 | $106,326 | $115,758 |
+| Wharton, NJ | $380,700 | $121,888 | $85,767 |
+| Lake Hopatcong, NJ | $424,200 | $131,507 | $117,625 |
+| Lake Mohawk, NJ | $441,700 | $138,613 | $149,135 |
+| Dover, NJ | $366,700 | $110,580 | $73,737 |
+| Newton, NJ | $302,700 | $103,328 | $76,221 |
+
+## Related
+
+Income needed to rentHourly wage to rentDown paymentRent vs. buyPrice-to-income ratioHousing reportCost of livingCheapest cities in New JerseyU.S. housing data
+
+## Frequently asked questions
+
+### Can the typical household afford a home in Hackettstown, NJ?
+
+Not with 20% down: the median income of $93,083 covers 79% of the $117,317 needed.
+
+### What is the 28% rule?
+
+A common lender guideline: the housing payment should not pass 28% of your income before taxes.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+## How to cite this
+
+Aptologia (December 2026). What income do you need to buy a house in Hackettstown, NJ? https://www.aptologia.com/us/income-needed-to-buy-a-house/hackettstown-nj

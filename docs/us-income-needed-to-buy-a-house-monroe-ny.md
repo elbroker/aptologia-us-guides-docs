@@ -1,0 +1,88 @@
+---
+title: "Income Needed to Buy a House in Monroe, NY: $135,374"
+description: "You need about $135,374 a year to buy the typical home in Monroe, NY, worth $427,800, with 20% down and the average 7.21% mortgage rate of December 24"
+---
+
+# Income Needed to Buy a House in Monroe, NY: $135,374
+
+*You need about $135,374 a year to buy the typical home in Monroe, NY, worth $427,800, with 20% down and the average 7.21% mortgage rate of December 24, 2026. The median household there earns $109,851.*
+
+According to Aptologia, you need about $135,374 a year to buy the typical home in Monroe, NY, worth $427,800, with 20% down and the average 7.21% mortgage rate of December 24, 2026. (https://www.aptologia.com/us/income-needed-to-buy-a-house/monroe-ny)
+
+## What income do you need to buy a house in Monroe, NY?
+
+You need about $135,374 a year to buy the typical home in Monroe, NY, worth $427,800, with 20% down and the average 7.21% mortgage rate of December 24, 2026. The median household there earns $109,851.
+
+## Income needed by down payment
+
+| Down payment | Cash | Monthly payment | Yearly income |
+| --- | --- | --- | --- |
+| 3.5% | $14,973 | $3,638 | $155,929 |
+| 5% | $21,390 | $3,595 | $154,061 |
+| 10% | $42,780 | $3,449 | $147,832 |
+| 20% | $85,560 | $3,159 | $135,374 |
+| 30% | $128,340 | $2,868 | $122,917 |
+| 50% | $213,900 | $2,287 | $98,002 |
+
+The payment includes principal, interest and property tax. It leaves out home insurance, HOA fees and the mortgage insurance most lenders ask for below 20% down.
+
+The Census does not publish exact property tax medians above $10,000 a year. We used $10,000, so the real cost is higher.
+
+## How the rate changes it
+
+| Mortgage rate | Monthly payment | Yearly income |
+| --- | --- | --- |
+| 5.0% | $2,671 | $114,452 |
+| 5.5% | $2,777 | $118,994 |
+| 6.0% | $2,885 | $123,653 |
+| 6.5% | $2,997 | $128,422 |
+| 7.0% | $3,110 | $133,297 |
+| 7.5% | $3,226 | $138,271 |
+| 8.0% | $3,345 | $143,339 |
+
+## Monroe compared
+
+| Place | Typical home | Income needed | Median income |
+| --- | --- | --- | --- |
+| Monroe, NY | $427,800 | $135,374 | $109,851 |
+| New York | $423,800 | $122,235 | $85,974 |
+| United States | $332,700 | $88,645 | $80,734 |
+
+## Places near Monroe
+
+| Place | Typical home | Income needed | Median income |
+| --- | --- | --- | --- |
+| Kiryas Joel, NY | $758,800 | $189,852 | $50,032 |
+| Woodbury, NY | $452,200 | $141,059 | $121,221 |
+| Washingtonville, NY | $355,700 | $118,578 | $95,313 |
+| Goshen, NY | $396,300 | $126,640 | $104,643 |
+| Warwick, NY | $438,100 | $136,360 | $89,609 |
+| Stony Point, NY | $506,500 | $153,708 | $125,667 |
+| Firthcliffe, NY | $407,400 | $126,418 | $101,250 |
+| Mount Ivy, NY | $278,100 | $90,811 | $83,778 |
+| Wesley Hills, NY | $909,800 | $247,661 | $209,345 |
+| West Haverstraw, NY | $377,200 | $123,587 | $86,301 |
+| New Windsor, NY | $345,200 | $105,446 | $81,340 |
+| Mechanicstown, NY | $344,200 | $100,742 | $81,250 |
+
+## Related
+
+Income needed to rentHourly wage to rentDown paymentRent vs. buyPrice-to-income ratioHousing reportCost of livingCheapest cities in New YorkU.S. housing data
+
+## Frequently asked questions
+
+### Can the typical household afford a home in Monroe, NY?
+
+Not with 20% down: the median income of $109,851 covers 81% of the $135,374 needed.
+
+### What is the 28% rule?
+
+A common lender guideline: the housing payment should not pass 28% of your income before taxes.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+## How to cite this
+
+Aptologia (December 2026). What income do you need to buy a house in Monroe, NY? https://www.aptologia.com/us/income-needed-to-buy-a-house/monroe-ny

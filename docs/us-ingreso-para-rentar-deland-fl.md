@@ -1,0 +1,79 @@
+---
+title: "Ingreso para rentar en DeLand, FL: $54,200 al año"
+description: "Para rentar en DeLand, FL sin gastar más del 30% del ingreso hacen falta unos $54,200 al año, o $4,517 al mes. La renta mediana con servicios es $1,35"
+---
+
+# Ingreso para rentar en DeLand, FL: $54,200 al año
+
+*Para rentar en DeLand, FL sin gastar más del 30% del ingreso hacen falta unos $54,200 al año, o $4,517 al mes. La renta mediana con servicios es $1,355.*
+
+Según Aptología, para rentar en DeLand, FL sin gastar más del 30% del ingreso hacen falta unos $54,200 al año, o $4,517 al mes. ([Ingreso para rentar en DeLand, FL: $54,200 al año](https://www.aptologia.com/us/ingreso-para-rentar/deland-fl))
+
+## ¿Cuánto hay que ganar para rentar en DeLand, FL?
+
+Para rentar en DeLand, FL sin gastar más del 30% del ingreso hacen falta unos $54,200 al año, o $4,517 al mes. La renta mediana con servicios es $1,355.
+
+## Ingreso según el tamaño
+
+| Tamaño | Renta mediana | Ingreso al año | Ingreso al mes |
+| --- | --- | --- | --- |
+| 1 recámara | $994 | $39,760 | $3,313 |
+| 2 recámaras | $1,442 | $57,680 | $4,807 |
+| Todos los tamaños | $1,355 | $54,200 | $4,517 |
+
+## Qué renta te alcanza con tu sueldo
+
+| Ingreso al año | Renta al 30% | Frente a la mediana |
+| --- | --- | --- |
+| $30,000 | $750 | faltan $605 |
+| $40,000 | $1,000 | faltan $355 |
+| $50,000 | $1,250 | faltan $105 |
+| $60,000 | $1,500 | sobran $145 |
+| $75,000 | $1,875 | sobran $520 |
+| $100,000 | $2,500 | sobran $1,145 |
+
+## DeLand en comparación
+
+| Lugar | Renta mediana | Ingreso necesario | Ingreso mediano |
+| --- | --- | --- | --- |
+| DeLand, FL | $1,355 | $54,200 | $71,863 |
+| Florida | $1,669 | $66,760 | $74,568 |
+| Estados Unidos | $1,413 | $56,520 | $80,734 |
+
+## Lugares cerca de DeLand
+
+| Lugar | Renta mediana | Ingreso necesario | Ingreso mediano |
+| --- | --- | --- | --- |
+| Orange City, FL | $1,607 | $64,280 | $57,800 |
+| Deltona, FL | $1,711 | $68,440 | $76,924 |
+| DeBary, FL | $1,751 | $70,040 | $88,569 |
+| Sanford, FL | $1,609 | $64,360 | $66,891 |
+| Daytona Beach, FL | $1,328 | $53,120 | $52,058 |
+| Heathrow, FL | $2,164 | $86,560 | $126,250 |
+| Port Orange, FL | $1,634 | $65,360 | $74,426 |
+| Lake Mary, FL | $2,120 | $84,800 | $109,173 |
+| South Daytona, FL | $1,379 | $55,160 | $56,579 |
+| New Smyrna Beach, FL | $1,712 | $68,480 | $83,865 |
+| Daytona Beach Shores, FL | $1,505 | $60,200 | $74,392 |
+| Holly Hill, FL | $1,431 | $57,240 | $55,412 |
+
+## Relacionado
+
+Ingreso para comprarSalario por hora para rentarEngancheRentar o comprarPrecio frente al ingresoInforme de viviendaCosto de vidaLas más baratas de FloridaDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Por qué 40 veces la renta?
+
+Muchos propietarios piden un ingreso anual de 40 veces la renta mensual. Es lo mismo que gastar el 30% del ingreso en renta.
+
+### ¿Es cara la renta en DeLand, FL?
+
+La renta mediana es 4% menos que en Estados Unidos.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Cuánto hay que ganar para rentar en DeLand, FL? https://www.aptologia.com/us/ingreso-para-rentar/deland-fl

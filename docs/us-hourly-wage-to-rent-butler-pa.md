@@ -1,0 +1,85 @@
+---
+title: "Hourly Wage Needed to Rent in Butler, PA: $15.73"
+description: "You need to earn $15.73 an hour, working full time, to pay the median rent of $818 in Butler, PA with 30% of your income."
+---
+
+# Hourly Wage Needed to Rent in Butler, PA: $15.73
+
+*You need to earn $15.73 an hour, working full time, to pay the median rent of $818 in Butler, PA with 30% of your income.*
+
+According to Aptologia, you need to earn $15.73 an hour, working full time, to pay the median rent of $818 in Butler, PA with 30% of your income. ([Aptologia](https://www.aptologia.com/us/hourly-wage-to-rent/butler-pa))
+
+## What hourly wage do you need to rent in Butler, PA?
+
+You need to earn $15.73 an hour, working full time, to pay the median rent of $818 in Butler, PA with 30% of your income.
+
+## Wage needed by apartment size
+
+| Size | Median rent | One earner | Two earners, each |
+| --- | --- | --- | --- |
+| 1 bedroom | $631 | $12.13 | $6.07 |
+| 2 bedrooms | $852 | $16.38 | $8.19 |
+| All sizes | $818 | $15.73 | $7.87 |
+
+## Hours of work to pay the rent
+
+| Hourly wage | Hours a month | Share of a full-time month |
+| --- | --- | --- |
+| $7.25 (federal minimum) | 113 | 65% |
+| $10.00 | 82 | 47% |
+| $12.00 | 68 | 39% |
+| $15.00 | 55 | 31% |
+| $18.00 | 45 | 26% |
+| $20.00 | 41 | 24% |
+| $25.00 | 33 | 19% |
+| $30.00 | 27 | 16% |
+| $40.00 | 20 | 12% |
+
+Before taxes. Full time is 40 hours a week, 2,080 a year. Many states and cities have a minimum wage above the federal $7.25.
+
+## Butler compared
+
+| Place | Median rent | Hourly wage | Weekly hours at $7.25 |
+| --- | --- | --- | --- |
+| Butler, PA | $818 | $15.73 | 87 |
+| Pennsylvania | $1,209 | $23.25 | 128 |
+| United States | $1,413 | $27.17 | 150 |
+
+## Places near Butler
+
+| Place | Median rent | Hourly wage | Weekly hours at $7.25 |
+| --- | --- | --- | --- |
+| Homeacre-Lyndora, PA | $928 | $17.85 | 98 |
+| Shanor-Northvue, PA | $1,189 | $22.87 | 126 |
+| Natrona Heights, PA | $935 | $17.98 | 99 |
+| Ellwood City, PA | $865 | $16.63 | 92 |
+| Allison Park, PA | $1,222 | $23.50 | 130 |
+| Franklin Park, PA | $2,330 | $44.81 | 247 |
+| Economy, PA | $1,009 | $19.40 | 107 |
+| Lower Burrell, PA | $911 | $17.52 | 97 |
+| New Kensington, PA | $751 | $14.44 | 80 |
+| Glenshaw, PA | $1,007 | $19.37 | 107 |
+| New Brighton, PA | $749 | $14.40 | 79 |
+| Grove City, PA | $906 | $17.42 | 96 |
+
+## Related
+
+Income needed to buyIncome needed to rentDown paymentRent vs. buyPrice-to-income ratioHousing reportCost of livingCheapest cities in PennsylvaniaU.S. housing data
+
+## Frequently asked questions
+
+### Can you rent in Butler, PA on the federal minimum wage?
+
+At $7.25 an hour you would need to work 87 hours a week to keep the median rent at 30% of your pay.
+
+### Is $20 an hour enough in Butler, PA?
+
+Yes for the median rent: $20 an hour allows $1,040 a month at 30%.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- U.S. Department of Labor: federal minimum wage of $7.25 an hour.
+## How to cite this
+
+Aptologia (December 2026). What hourly wage do you need to rent in Butler, PA? https://www.aptologia.com/us/hourly-wage-to-rent/butler-pa

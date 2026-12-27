@@ -1,0 +1,122 @@
+---
+title: "Cuánta casa puedo comprar en Texas (tasa 7.21%)"
+description: "Con el ingreso típico de Texas, $78,476, y $28,000 ahorrados, puedes comprar una casa de cerca de $251,528. La típica de ahí vale $283,800."
+---
+
+# Cuánta casa puedo comprar en Texas (tasa 7.21%)
+
+*Con el ingreso típico de Texas, $78,476, y $28,000 ahorrados, puedes comprar una casa de cerca de $251,528. La típica de ahí vale $283,800.*
+
+Según Aptología, con el ingreso típico de Texas, $78,476, y $28,000 ahorrados, puedes comprar una casa de cerca de $251,528. ([Aptología](https://www.aptologia.com/us/cuanta-casa-puedo-comprar/texas))
+
+## ¿Cuánta casa puedo comprar en Texas?
+
+Con el ingreso típico de Texas, $78,476, y $28,000 ahorrados, puedes comprar una casa de cerca de $251,528. La típica de ahí vale $283,800.
+
+La regla usada es 28% del ingreso para la casa y 36% con todas las deudas. El seguro no está incluido, así que deja un margen.
+
+## Ejemplos para Texas
+
+| Caso | Precio de casa que puedes pagar | Presupuesto al mes | Monto del préstamo |
+| --- | --- | --- | --- |
+| Ingreso de $50,000 | $168,848 | $1,167 | $140,848 |
+| Ingreso de $75,000 | $241,435 | $1,750 | $213,435 |
+| Ingreso de $100,000 | $314,022 | $2,333 | $286,022 |
+| Ingreso de $150,000 | $459,197 | $3,500 | $431,197 |
+| Ingreso de $200,000 | $604,371 | $4,667 | $576,371 |
+
+## Cifras de Texas que usa
+
+|  | Texas | EE. UU. |
+| --- | --- | --- |
+| Valor típico de la casa | $283,800 | $332,700 |
+| Ingreso típico del hogar | $78,476 | $80,734 |
+| Renta típica | $1,403 | $1,413 |
+| Impuesto predial | 1.49% | 0.94% |
+
+## Resultado por ciudad en Texas
+
+| Ciudad | Casa típica | Precio de casa que puedes pagar |
+| --- | --- | --- |
+| Houston, TX | $277,800 | $211,419 |
+| San Antonio, TX | $235,700 | $203,689 |
+| Dallas, TX | $320,700 | $229,660 |
+| Austin, TX | $555,300 | $320,946 |
+| Fort Worth, TX | $303,000 | $250,498 |
+| El Paso, TX | $184,500 | $178,507 |
+| Arlington, TX | $304,700 | $242,116 |
+| Corpus Christi, TX | $210,400 | $210,810 |
+| Plano, TX | $465,900 | $367,569 |
+| Lubbock, TX | $212,400 | $192,962 |
+| Laredo, TX | $193,500 | $194,969 |
+| Irving, TX | $315,600 | $264,100 |
+
+## Comparado con otros estados
+
+Texas es el número 32 de 51, de mayor a menor, con las cifras típicas de cada estado.
+
+| # | Estado | Precio de casa que puedes pagar |
+| --- | --- | --- |
+| 1 | Washington, D.C. | $421,331 |
+| 2 | Hawái | $415,001 |
+| 3 | California | $380,708 |
+| 4 | Massachusetts | $365,095 |
+| 5 | Colorado | $360,621 |
+| 6 | Washington | $357,508 |
+| 7 | Maryland | $355,719 |
+| 8 | Utah | $353,277 |
+| 9 | Virginia | $328,538 |
+| 10 | Nueva Jersey | $318,259 |
+| 11 | Nuevo Hampshire | $315,788 |
+| 12 | Alaska | $311,266 |
+| 13 | Delaware | $307,859 |
+| 14 | Oregón | $302,968 |
+| 15 | Minnesota | $301,170 |
+| 16 | Connecticut | $299,446 |
+| 17 | Rhode Island | $297,368 |
+| 18 | Arizona | $296,167 |
+| 19 | Nevada | $295,705 |
+| 20 | Idaho | $291,644 |
+| 21 | Nueva York | $283,372 |
+| 22 | Wyoming | $273,476 |
+| 23 | Georgia | $270,126 |
+| 24 | Florida | $267,169 |
+| 25 | Montana | $263,714 |
+| 26 | Vermont | $260,130 |
+| 27 | Dakota del Norte | $257,037 |
+| 28 | Carolina del Norte | $256,799 |
+| 29 | Maine | $254,768 |
+| 30 | Tennessee | $252,510 |
+| 31 | Pensilvania | $252,500 |
+| 32 | Texas | $251,528 |
+| 33 | Dakota del Sur | $251,179 |
+| 34 | Illinois | $250,592 |
+| 35 | Wisconsin | $249,617 |
+| 36 | Carolina del Sur | $249,383 |
+| 37 | Indiana | $246,714 |
+| 38 | Nebraska | $242,336 |
+| 39 | Misuri | $240,703 |
+| 40 | Kansas | $239,218 |
+| 41 | Iowa | $238,158 |
+| 42 | Michigan | $236,934 |
+| 43 | Alabama | $230,055 |
+| 44 | Ohio | $229,312 |
+| 45 | Nuevo México | $225,614 |
+| 46 | Oklahoma | $221,606 |
+| 47 | Kentucky | $219,637 |
+| 48 | Luisiana | $216,066 |
+| 49 | Arkansas | $213,310 |
+| 50 | Virginia Occidental | $207,228 |
+| 51 | Misisipi | $193,735 |
+
+## Relacionado
+
+¿Cuánta casa puedo comprar?Calculadora del pago de la casaCalculadora de costos de cierreCalculadora de engancheCalculadora de préstamo FHACalculadora de refinanciamientoCalculadora: ¿rentar o comprar?Calculadora de venta de casaCalculadora de amortizaciónCalculadora de refinanciamiento con retiro de efectivoCalculadora de propiedad de rentaCalculadora de renta prorrateadaCalculadora de hipotecaCalculadora de predialCalculadora de sueldo netoTodas las calculadoras
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., encuesta ACS 2020–2024: ingreso, renta, valor de la vivienda y predial.
+- Freddie Mac, PMMS: promedio a 30 años al 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Cuánta casa puedo comprar en Texas? https://www.aptologia.com/us/cuanta-casa-puedo-comprar/texas

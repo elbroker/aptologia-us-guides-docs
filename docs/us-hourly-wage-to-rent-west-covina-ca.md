@@ -1,0 +1,85 @@
+---
+title: "Hourly Wage Needed to Rent in West Covina, CA: $43.17"
+description: "You need to earn $43.17 an hour, working full time, to pay the median rent of $2,245 in West Covina, CA with 30% of your income."
+---
+
+# Hourly Wage Needed to Rent in West Covina, CA: $43.17
+
+*You need to earn $43.17 an hour, working full time, to pay the median rent of $2,245 in West Covina, CA with 30% of your income.*
+
+According to Aptologia, you need to earn $43.17 an hour, working full time, to pay the median rent of $2,245 in West Covina, CA with 30% of your income. (https://www.aptologia.com/us/hourly-wage-to-rent/west-covina-ca)
+
+## What hourly wage do you need to rent in West Covina, CA?
+
+You need to earn $43.17 an hour, working full time, to pay the median rent of $2,245 in West Covina, CA with 30% of your income.
+
+## Wage needed by apartment size
+
+| Size | Median rent | One earner | Two earners, each |
+| --- | --- | --- | --- |
+| 1 bedroom | $1,727 | $33.21 | $16.61 |
+| 2 bedrooms | $2,296 | $44.15 | $22.08 |
+| All sizes | $2,245 | $43.17 | $21.59 |
+
+## Hours of work to pay the rent
+
+| Hourly wage | Hours a month | Share of a full-time month |
+| --- | --- | --- |
+| $7.25 (federal minimum) | 310 | 179% |
+| $10.00 | 225 | 130% |
+| $12.00 | 187 | 108% |
+| $15.00 | 150 | 86% |
+| $18.00 | 125 | 72% |
+| $20.00 | 112 | 65% |
+| $25.00 | 90 | 52% |
+| $30.00 | 75 | 43% |
+| $40.00 | 56 | 32% |
+
+Before taxes. Full time is 40 hours a week, 2,080 a year. Many states and cities have a minimum wage above the federal $7.25.
+
+## West Covina compared
+
+| Place | Median rent | Hourly wage | Weekly hours at $7.25 |
+| --- | --- | --- | --- |
+| West Covina, CA | $2,245 | $43.17 | 238 |
+| California | $2,036 | $39.15 | 216 |
+| United States | $1,413 | $27.17 | 150 |
+
+## Places near West Covina
+
+| Place | Median rent | Hourly wage | Weekly hours at $7.25 |
+| --- | --- | --- | --- |
+| Valinda, CA | $1,829 | $35.17 | 194 |
+| Covina, CA | $1,931 | $37.13 | 205 |
+| Vincent, CA | $2,064 | $39.69 | 219 |
+| La Puente, CA | $1,849 | $35.56 | 196 |
+| Walnut, CA | $3,202 | $61.58 | 340 |
+| South San Jose Hills, CA | $1,884 | $36.23 | 200 |
+| West Puente Valley, CA | $2,342 | $45.04 | 248 |
+| Citrus, CA | $2,344 | $45.08 | 249 |
+| Baldwin Park, CA | $1,867 | $35.90 | 198 |
+| Charter Oak, CA | $1,900 | $36.54 | 202 |
+| Avocado Heights, CA | $1,989 | $38.25 | 211 |
+| Hacienda Heights, CA | $2,300 | $44.23 | 244 |
+
+## Related
+
+Income needed to buyIncome needed to rentDown paymentRent vs. buyPrice-to-income ratioHousing reportCost of livingOn an $80,000 salaryCheapest cities in CaliforniaU.S. housing data
+
+## Frequently asked questions
+
+### Can you rent in West Covina, CA on the federal minimum wage?
+
+At $7.25 an hour you would need to work 238 hours a week to keep the median rent at 30% of your pay.
+
+### Is $20 an hour enough in West Covina, CA?
+
+Not for the median rent: $20 an hour allows $1,040 a month at 30%, and the median is $2,245.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- U.S. Department of Labor: federal minimum wage of $7.25 an hour.
+## How to cite this
+
+Aptologia (December 2026). What hourly wage do you need to rent in West Covina, CA? https://www.aptologia.com/us/hourly-wage-to-rent/west-covina-ca

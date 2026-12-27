@@ -1,0 +1,85 @@
+---
+title: "Salario por hora para rentar en Hillsboro, OR: $38.04"
+description: "Hay que ganar $38.04 por hora, a tiempo completo, para pagar la renta mediana de $1,978 en Hillsboro, OR con el 30% del ingreso."
+---
+
+# Salario por hora para rentar en Hillsboro, OR: $38.04
+
+*Hay que ganar $38.04 por hora, a tiempo completo, para pagar la renta mediana de $1,978 en Hillsboro, OR con el 30% del ingreso.*
+
+Según Aptología, hay que ganar $38.04 por hora, a tiempo completo, para pagar la renta mediana de $1,978 en Hillsboro, OR con el 30% del ingreso. (https://www.aptologia.com/us/salario-por-hora-para-rentar/hillsboro-or)
+
+## ¿Cuánto hay que ganar por hora para rentar en Hillsboro, OR?
+
+Hay que ganar $38.04 por hora, a tiempo completo, para pagar la renta mediana de $1,978 en Hillsboro, OR con el 30% del ingreso.
+
+## Salario según el tamaño
+
+| Tamaño | Renta mediana | Un sueldo | Dos sueldos, cada uno |
+| --- | --- | --- | --- |
+| 1 recámara | $1,723 | $33.13 | $16.57 |
+| 2 recámaras | $1,947 | $37.44 | $18.72 |
+| Todos los tamaños | $1,978 | $38.04 | $19.02 |
+
+## Horas de trabajo para pagar la renta
+
+| Salario por hora | Horas al mes | Parte de un mes completo |
+| --- | --- | --- |
+| $7.25 (mínimo federal) | 273 | 157% |
+| $10.00 | 198 | 114% |
+| $12.00 | 165 | 95% |
+| $15.00 | 132 | 76% |
+| $18.00 | 110 | 63% |
+| $20.00 | 99 | 57% |
+| $25.00 | 79 | 46% |
+| $30.00 | 66 | 38% |
+| $40.00 | 49 | 29% |
+
+Antes de impuestos. Tiempo completo son 40 horas a la semana, 2,080 al año. Muchos estados y ciudades tienen un mínimo mayor que el federal de $7.25.
+
+## Hillsboro en comparación
+
+| Lugar | Renta mediana | Por hora | Horas por semana a $7.25 |
+| --- | --- | --- | --- |
+| Hillsboro, OR | $1,978 | $38.04 | 210 |
+| Oregón | $1,525 | $29.33 | 162 |
+| Estados Unidos | $1,413 | $27.17 | 150 |
+
+## Lugares cerca de Hillsboro
+
+| Lugar | Renta mediana | Por hora | Horas por semana a $7.25 |
+| --- | --- | --- | --- |
+| Rockcreek, OR | $1,689 | $32.48 | 179 |
+| Aloha, OR | $1,896 | $36.46 | 201 |
+| Oak Hills, OR | $1,935 | $37.21 | 205 |
+| Bethany, OR | $2,245 | $43.17 | 238 |
+| Cornelius, OR | $1,573 | $30.25 | 167 |
+| Marlene Village, OR | $1,853 | $35.63 | 197 |
+| Cedar Hills, OR | $1,706 | $32.81 | 181 |
+| Beaverton, OR | $1,826 | $35.12 | 194 |
+| Cedar Mill, OR | $1,882 | $36.19 | 200 |
+| Forest Grove, OR | $1,460 | $28.08 | 155 |
+| West Haven-Sylvan, OR | $1,849 | $35.56 | 196 |
+| West Slope, OR | $1,716 | $33.00 | 182 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarEngancheRentar o comprarPrecio frente al ingresoInforme de viviendaCosto de vidaCon un sueldo de $80,000Las más baratas de OregónDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Se puede rentar en Hillsboro, OR con el mínimo federal?
+
+A $7.25 por hora habría que trabajar 210 horas a la semana para que la renta mediana sea el 30% del sueldo.
+
+### ¿Alcanza con $20 la hora en Hillsboro, OR?
+
+No para la renta mediana: $20 la hora permiten $1,040 al mes al 30%, y la mediana es $1,978.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Departamento de Trabajo de EE. UU.: salario mínimo federal de $7.25 por hora.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Cuánto hay que ganar por hora para rentar en Hillsboro, OR? https://www.aptologia.com/us/salario-por-hora-para-rentar/hillsboro-or

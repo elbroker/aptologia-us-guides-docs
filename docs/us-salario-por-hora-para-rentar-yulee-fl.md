@@ -1,0 +1,85 @@
+---
+title: "Salario por hora para rentar en Yulee, FL: $33.73"
+description: "Hay que ganar $33.73 por hora, a tiempo completo, para pagar la renta mediana de $1,754 en Yulee, FL con el 30% del ingreso."
+---
+
+# Salario por hora para rentar en Yulee, FL: $33.73
+
+*Hay que ganar $33.73 por hora, a tiempo completo, para pagar la renta mediana de $1,754 en Yulee, FL con el 30% del ingreso.*
+
+Según Aptología, hay que ganar $33.73 por hora, a tiempo completo, para pagar la renta mediana de $1,754 en Yulee, FL con el 30% del ingreso. (https://www.aptologia.com/us/salario-por-hora-para-rentar/yulee-fl)
+
+## ¿Cuánto hay que ganar por hora para rentar en Yulee, FL?
+
+Hay que ganar $33.73 por hora, a tiempo completo, para pagar la renta mediana de $1,754 en Yulee, FL con el 30% del ingreso.
+
+## Salario según el tamaño
+
+| Tamaño | Renta mediana | Un sueldo | Dos sueldos, cada uno |
+| --- | --- | --- | --- |
+| 1 recámara | $1,549 | $29.79 | $14.89 |
+| 2 recámaras | $1,841 | $35.40 | $17.70 |
+| Todos los tamaños | $1,754 | $33.73 | $16.87 |
+
+## Horas de trabajo para pagar la renta
+
+| Salario por hora | Horas al mes | Parte de un mes completo |
+| --- | --- | --- |
+| $7.25 (mínimo federal) | 242 | 140% |
+| $10.00 | 175 | 101% |
+| $12.00 | 146 | 84% |
+| $15.00 | 117 | 67% |
+| $18.00 | 97 | 56% |
+| $20.00 | 88 | 51% |
+| $25.00 | 70 | 40% |
+| $30.00 | 58 | 34% |
+| $40.00 | 44 | 25% |
+
+Antes de impuestos. Tiempo completo son 40 horas a la semana, 2,080 al año. Muchos estados y ciudades tienen un mínimo mayor que el federal de $7.25.
+
+## Yulee en comparación
+
+| Lugar | Renta mediana | Por hora | Horas por semana a $7.25 |
+| --- | --- | --- | --- |
+| Yulee, FL | $1,754 | $33.73 | 186 |
+| Florida | $1,669 | $32.10 | 177 |
+| Estados Unidos | $1,413 | $27.17 | 150 |
+
+## Lugares cerca de Yulee
+
+| Lugar | Renta mediana | Por hora | Horas por semana a $7.25 |
+| --- | --- | --- | --- |
+| Fernandina Beach, FL | $1,259 | $24.21 | 134 |
+| St. Marys, GA | $1,183 | $22.75 | 126 |
+| Kingsland, GA | $1,275 | $24.52 | 135 |
+| Jacksonville, FL | $1,465 | $28.17 | 155 |
+| Atlantic Beach, FL | $2,159 | $41.52 | 229 |
+| Neptune Beach, FL | $1,763 | $33.90 | 187 |
+| Jacksonville Beach, FL | $1,848 | $35.54 | 196 |
+| Palm Valley, FL | $1,856 | $35.69 | 197 |
+| Bellair-Meadowbrook Terrace, FL | $1,457 | $28.02 | 155 |
+| Orange Park, FL | $1,429 | $27.48 | 152 |
+| Brunswick, GA | $951 | $18.29 | 101 |
+| Oakleaf Plantation, FL | $2,058 | $39.58 | 218 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarEngancheRentar o comprarPrecio frente al ingresoInforme de viviendaCosto de vidaLas más baratas de FloridaDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Se puede rentar en Yulee, FL con el mínimo federal?
+
+A $7.25 por hora habría que trabajar 186 horas a la semana para que la renta mediana sea el 30% del sueldo.
+
+### ¿Alcanza con $20 la hora en Yulee, FL?
+
+No para la renta mediana: $20 la hora permiten $1,040 al mes al 30%, y la mediana es $1,754.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Departamento de Trabajo de EE. UU.: salario mínimo federal de $7.25 por hora.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Cuánto hay que ganar por hora para rentar en Yulee, FL? https://www.aptologia.com/us/salario-por-hora-para-rentar/yulee-fl

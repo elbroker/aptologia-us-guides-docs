@@ -1,0 +1,85 @@
+---
+title: "Salario por hora para rentar en Oswego, NY: $21.33"
+description: "Hay que ganar $21.33 por hora, a tiempo completo, para pagar la renta mediana de $1,109 en Oswego, NY con el 30% del ingreso."
+---
+
+# Salario por hora para rentar en Oswego, NY: $21.33
+
+*Hay que ganar $21.33 por hora, a tiempo completo, para pagar la renta mediana de $1,109 en Oswego, NY con el 30% del ingreso.*
+
+Según Aptología, hay que ganar $21.33 por hora, a tiempo completo, para pagar la renta mediana de $1,109 en Oswego, NY con el 30% del ingreso. (https://www.aptologia.com/us/salario-por-hora-para-rentar/oswego-ny)
+
+## ¿Cuánto hay que ganar por hora para rentar en Oswego, NY?
+
+Hay que ganar $21.33 por hora, a tiempo completo, para pagar la renta mediana de $1,109 en Oswego, NY con el 30% del ingreso.
+
+## Salario según el tamaño
+
+| Tamaño | Renta mediana | Un sueldo | Dos sueldos, cada uno |
+| --- | --- | --- | --- |
+| 1 recámara | $851 | $16.37 | $8.18 |
+| 2 recámaras | $1,123 | $21.60 | $10.80 |
+| Todos los tamaños | $1,109 | $21.33 | $10.66 |
+
+## Horas de trabajo para pagar la renta
+
+| Salario por hora | Horas al mes | Parte de un mes completo |
+| --- | --- | --- |
+| $7.25 (mínimo federal) | 153 | 88% |
+| $10.00 | 111 | 64% |
+| $12.00 | 92 | 53% |
+| $15.00 | 74 | 43% |
+| $18.00 | 62 | 36% |
+| $20.00 | 55 | 32% |
+| $25.00 | 44 | 26% |
+| $30.00 | 37 | 21% |
+| $40.00 | 28 | 16% |
+
+Antes de impuestos. Tiempo completo son 40 horas a la semana, 2,080 al año. Muchos estados y ciudades tienen un mínimo mayor que el federal de $7.25.
+
+## Oswego en comparación
+
+| Lugar | Renta mediana | Por hora | Horas por semana a $7.25 |
+| --- | --- | --- | --- |
+| Oswego, NY | $1,109 | $21.33 | 118 |
+| Nueva York | $1,621 | $31.17 | 172 |
+| Estados Unidos | $1,413 | $27.17 | 150 |
+
+## Lugares cerca de Oswego
+
+| Lugar | Renta mediana | Por hora | Horas por semana a $7.25 |
+| --- | --- | --- | --- |
+| Fulton, NY | $887 | $17.06 | 94 |
+| Radisson, NY | $1,110 | $21.35 | 118 |
+| Baldwinsville, NY | $1,201 | $23.10 | 127 |
+| North Syracuse, NY | $995 | $19.13 | 106 |
+| Mattydale, NY | $1,163 | $22.37 | 123 |
+| Solvay, NY | $946 | $18.19 | 100 |
+| Fairmount, NY | $1,341 | $25.79 | 142 |
+| Syracuse, NY | $1,039 | $19.98 | 110 |
+| De Witt, NY | $1,172 | $22.54 | 124 |
+| Auburn, NY | $897 | $17.25 | 95 |
+| Seneca Falls, NY | $951 | $18.29 | 101 |
+| Newark, NY | $979 | $18.83 | 104 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarEngancheRentar o comprarPrecio frente al ingresoInforme de viviendaCosto de vidaLas más baratas de Nueva YorkDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Se puede rentar en Oswego, NY con el mínimo federal?
+
+A $7.25 por hora habría que trabajar 118 horas a la semana para que la renta mediana sea el 30% del sueldo.
+
+### ¿Alcanza con $20 la hora en Oswego, NY?
+
+No para la renta mediana: $20 la hora permiten $1,040 al mes al 30%, y la mediana es $1,109.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Departamento de Trabajo de EE. UU.: salario mínimo federal de $7.25 por hora.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Cuánto hay que ganar por hora para rentar en Oswego, NY? https://www.aptologia.com/us/salario-por-hora-para-rentar/oswego-ny

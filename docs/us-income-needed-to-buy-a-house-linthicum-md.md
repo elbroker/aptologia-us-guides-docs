@@ -1,0 +1,86 @@
+---
+title: "Income Needed to Buy a House in Linthicum, MD: $105,442"
+description: "You need about $105,442 a year to buy the typical home in Linthicum, MD, worth $401,600, with 20% down and the average 7.21% mortgage rate of December"
+---
+
+# Income Needed to Buy a House in Linthicum, MD: $105,442
+
+*You need about $105,442 a year to buy the typical home in Linthicum, MD, worth $401,600, with 20% down and the average 7.21% mortgage rate of December 24, 2026. The median household there earns $134,673.*
+
+According to Aptologia, you need about $105,442 a year to buy the typical home in Linthicum, MD, worth $401,600, with 20% down and the average 7.21% mortgage rate of December 24, 2026. (https://www.aptologia.com/us/income-needed-to-buy-a-house/linthicum-md)
+
+## What income do you need to buy a house in Linthicum, MD?
+
+You need about $105,442 a year to buy the typical home in Linthicum, MD, worth $401,600, with 20% down and the average 7.21% mortgage rate of December 24, 2026. The median household there earns $134,673.
+
+## Income needed by down payment
+
+| Down payment | Cash | Monthly payment | Yearly income |
+| --- | --- | --- | --- |
+| 3.5% | $14,056 | $2,911 | $124,738 |
+| 5% | $20,080 | $2,870 | $122,984 |
+| 10% | $40,160 | $2,733 | $117,137 |
+| 20% | $80,320 | $2,460 | $105,442 |
+| 30% | $120,480 | $2,187 | $93,748 |
+| 50% | $200,800 | $1,642 | $70,359 |
+
+The payment includes principal, interest and property tax. It leaves out home insurance, HOA fees and the mortgage insurance most lenders ask for below 20% down.
+
+## How the rate changes it
+
+| Mortgage rate | Monthly payment | Yearly income |
+| --- | --- | --- |
+| 5.0% | $2,002 | $85,801 |
+| 5.5% | $2,102 | $90,065 |
+| 6.0% | $2,204 | $94,439 |
+| 6.5% | $2,308 | $98,916 |
+| 7.0% | $2,415 | $103,492 |
+| 7.5% | $2,524 | $108,162 |
+| 8.0% | $2,635 | $112,919 |
+
+## Linthicum compared
+
+| Place | Typical home | Income needed | Median income |
+| --- | --- | --- | --- |
+| Linthicum, MD | $401,600 | $105,442 | $134,673 |
+| Maryland | $419,900 | $112,438 | $103,678 |
+| United States | $332,700 | $88,645 | $80,734 |
+
+## Places near Linthicum
+
+| Place | Typical home | Income needed | Median income |
+| --- | --- | --- | --- |
+| Lansdowne, MD | $214,000 | $59,918 | $58,605 |
+| Arbutus, MD | $322,600 | $87,224 | $99,090 |
+| Ferndale, MD | $327,600 | $85,928 | $94,948 |
+| Baltimore Highlands, MD | $267,200 | $73,154 | $62,304 |
+| Brooklyn Park, MD | $284,300 | $75,063 | $87,989 |
+| Elkridge, MD | $454,200 | $124,575 | $139,913 |
+| Glen Burnie, MD | $348,900 | $91,058 | $88,280 |
+| Ilchester, MD | $532,400 | $147,710 | $152,103 |
+| Catonsville, MD | $416,900 | $112,782 | $114,109 |
+| Severn, MD | $479,200 | $126,252 | $134,423 |
+| Pasadena, MD | $423,400 | $111,192 | $129,727 |
+| Baltimore, MD | $229,600 | $65,466 | $62,177 |
+
+## Related
+
+Income needed to rentHourly wage to rentDown paymentRent vs. buyPrice-to-income ratioHousing reportCost of livingCheapest cities in MarylandU.S. housing data
+
+## Frequently asked questions
+
+### Can the typical household afford a home in Linthicum, MD?
+
+Yes, by this rule: the median income of $134,673 is above the $105,442 needed.
+
+### What is the 28% rule?
+
+A common lender guideline: the housing payment should not pass 28% of your income before taxes.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+## How to cite this
+
+Aptologia (December 2026). What income do you need to buy a house in Linthicum, MD? https://www.aptologia.com/us/income-needed-to-buy-a-house/linthicum-md

@@ -1,0 +1,88 @@
+---
+title: "Ingreso para comprar casa en Babylon, NY: $189,118"
+description: "Hacen falta unos $189,118 al año para comprar la vivienda típica en Babylon, NY, que vale $658,500, con 20% de enganche y la tasa promedio de 7.21% de"
+---
+
+# Ingreso para comprar casa en Babylon, NY: $189,118
+
+*Hacen falta unos $189,118 al año para comprar la vivienda típica en Babylon, NY, que vale $658,500, con 20% de enganche y la tasa promedio de 7.21% del 24 de diciembre de 2026. El hogar mediano allí gana $140,820.*
+
+Según Aptología, hacen falta unos $189,118 al año para comprar la vivienda típica en Babylon, NY, que vale $658,500, con 20% de enganche y la tasa promedio de 7.21% del 24 de diciembre de 2026. ([Ingreso para comprar casa en Babylon, NY: $189,118](https://www.aptologia.com/us/ingreso-para-comprar-casa/babylon-ny))
+
+## ¿Cuánto hay que ganar para comprar casa en Babylon, NY?
+
+Hacen falta unos $189,118 al año para comprar la vivienda típica en Babylon, NY, que vale $658,500, con 20% de enganche y la tasa promedio de 7.21% del 24 de diciembre de 2026. El hogar mediano allí gana $140,820.
+
+## Ingreso necesario según el enganche
+
+| Enganche | Efectivo | Pago al mes | Ingreso al año |
+| --- | --- | --- | --- |
+| 3.5% | $23,048 | $5,151 | $220,758 |
+| 5% | $32,925 | $5,084 | $217,881 |
+| 10% | $65,850 | $4,860 | $208,294 |
+| 20% | $131,700 | $4,413 | $189,118 |
+| 30% | $197,550 | $3,965 | $169,943 |
+| 50% | $329,250 | $3,070 | $131,592 |
+
+El pago incluye capital, intereses e impuesto predial. No incluye el seguro de la casa, la cuota de HOA ni el seguro hipotecario que suele pedirse con menos del 20% de enganche.
+
+El Censo no publica la mediana exacta del predial cuando pasa de $10,000 al año. Usamos $10,000, así que el costo real es mayor.
+
+## Cómo cambia con la tasa
+
+| Tasa | Pago al mes | Ingreso al año |
+| --- | --- | --- |
+| 5.0% | $3,661 | $156,913 |
+| 5.5% | $3,824 | $163,905 |
+| 6.0% | $3,992 | $171,076 |
+| 6.5% | $4,163 | $178,417 |
+| 7.0% | $4,338 | $185,921 |
+| 7.5% | $4,517 | $193,577 |
+| 8.0% | $4,699 | $201,377 |
+
+## Babylon en comparación
+
+| Lugar | Vivienda típica | Ingreso necesario | Ingreso mediano |
+| --- | --- | --- | --- |
+| Babylon, NY | $658,500 | $189,118 | $140,820 |
+| Nueva York | $423,800 | $122,235 | $85,974 |
+| Estados Unidos | $332,700 | $88,645 | $80,734 |
+
+## Lugares cerca de Babylon
+
+| Lugar | Vivienda típica | Ingreso necesario | Ingreso mediano |
+| --- | --- | --- | --- |
+| West Islip, NY | $614,300 | $178,821 | $176,281 |
+| West Babylon, NY | $531,900 | $159,625 | $129,519 |
+| Lindenhurst, NY | $521,500 | $157,203 | $130,128 |
+| North Babylon, NY | $520,500 | $156,970 | $140,342 |
+| Copiague, NY | $484,500 | $148,583 | $127,369 |
+| North Lindenhurst, NY | $495,300 | $151,099 | $123,342 |
+| North Amityville, NY | $466,500 | $143,593 | $136,654 |
+| Baywood, NY | $456,500 | $137,428 | $118,750 |
+| Deer Park, NY | $543,500 | $162,328 | $137,105 |
+| Amityville, NY | $569,800 | $168,455 | $106,285 |
+| Bay Shore, NY | $492,200 | $150,377 | $105,618 |
+| East Farmingdale, NY | $574,200 | $169,480 | $119,000 |
+
+## Relacionado
+
+Ingreso para rentarSalario por hora para rentarEngancheRentar o comprarPrecio frente al ingresoInforme de viviendaCosto de vidaLas más baratas de Nueva YorkDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿El hogar típico puede comprar en Babylon, NY?
+
+No con 20% de enganche: el ingreso mediano de $140,820 cubre el 74% de los $189,118 necesarios.
+
+### ¿Qué es la regla del 28%?
+
+Una guía común de los bancos: el pago de la vivienda no debería pasar del 28% del ingreso antes de impuestos.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Cuánto hay que ganar para comprar casa en Babylon, NY? https://www.aptologia.com/us/ingreso-para-comprar-casa/babylon-ny

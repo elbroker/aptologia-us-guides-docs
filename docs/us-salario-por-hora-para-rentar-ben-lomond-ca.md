@@ -1,0 +1,85 @@
+---
+title: "Salario por hora para rentar en Ben Lomond, CA: $48.35"
+description: "Hay que ganar $48.35 por hora, a tiempo completo, para pagar la renta mediana de $2,514 en Ben Lomond, CA con el 30% del ingreso."
+---
+
+# Salario por hora para rentar en Ben Lomond, CA: $48.35
+
+*Hay que ganar $48.35 por hora, a tiempo completo, para pagar la renta mediana de $2,514 en Ben Lomond, CA con el 30% del ingreso.*
+
+Según Aptología, hay que ganar $48.35 por hora, a tiempo completo, para pagar la renta mediana de $2,514 en Ben Lomond, CA con el 30% del ingreso. (https://www.aptologia.com/us/salario-por-hora-para-rentar/ben-lomond-ca)
+
+## ¿Cuánto hay que ganar por hora para rentar en Ben Lomond, CA?
+
+Hay que ganar $48.35 por hora, a tiempo completo, para pagar la renta mediana de $2,514 en Ben Lomond, CA con el 30% del ingreso.
+
+## Salario según el tamaño
+
+| Tamaño | Renta mediana | Un sueldo | Dos sueldos, cada uno |
+| --- | --- | --- | --- |
+| 1 recámara | $1,773 | $34.10 | $17.05 |
+| 2 recámaras | $2,260 | $43.46 | $21.73 |
+| Todos los tamaños | $2,514 | $48.35 | $24.17 |
+
+## Horas de trabajo para pagar la renta
+
+| Salario por hora | Horas al mes | Parte de un mes completo |
+| --- | --- | --- |
+| $7.25 (mínimo federal) | 347 | 200% |
+| $10.00 | 251 | 145% |
+| $12.00 | 210 | 121% |
+| $15.00 | 168 | 97% |
+| $18.00 | 140 | 81% |
+| $20.00 | 126 | 73% |
+| $25.00 | 101 | 58% |
+| $30.00 | 84 | 48% |
+| $40.00 | 63 | 36% |
+
+Antes de impuestos. Tiempo completo son 40 horas a la semana, 2,080 al año. Muchos estados y ciudades tienen un mínimo mayor que el federal de $7.25.
+
+## Ben Lomond en comparación
+
+| Lugar | Renta mediana | Por hora | Horas por semana a $7.25 |
+| --- | --- | --- | --- |
+| Ben Lomond, CA | $2,514 | $48.35 | 267 |
+| California | $2,036 | $39.15 | 216 |
+| Estados Unidos | $1,413 | $27.17 | 150 |
+
+## Lugares cerca de Ben Lomond
+
+| Lugar | Renta mediana | Por hora | Horas por semana a $7.25 |
+| --- | --- | --- | --- |
+| Scotts Valley, CA | $2,491 | $47.90 | 264 |
+| Santa Cruz, CA | $2,452 | $47.15 | 260 |
+| Live Oak, CA | $2,421 | $46.56 | 257 |
+| Soquel, CA | $2,266 | $43.58 | 240 |
+| Twin Lakes, CA | $2,344 | $45.08 | 249 |
+| Capitola, CA | $2,512 | $48.31 | 267 |
+| Pleasure Point, CA | $2,705 | $52.02 | 287 |
+| Los Gatos, CA | $3,247 | $62.44 | 345 |
+| Aptos, CA | $2,059 | $39.60 | 218 |
+| Rio del Mar, CA | $3,407 | $65.52 | 361 |
+| Campbell, CA | $2,737 | $52.63 | 290 |
+| Burbank (Santa Clara County), CA | $2,566 | $49.35 | 272 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarEngancheRentar o comprarPrecio frente al ingresoInforme de viviendaCosto de vidaLas más baratas de CaliforniaDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Se puede rentar en Ben Lomond, CA con el mínimo federal?
+
+A $7.25 por hora habría que trabajar 267 horas a la semana para que la renta mediana sea el 30% del sueldo.
+
+### ¿Alcanza con $20 la hora en Ben Lomond, CA?
+
+No para la renta mediana: $20 la hora permiten $1,040 al mes al 30%, y la mediana es $2,514.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Departamento de Trabajo de EE. UU.: salario mínimo federal de $7.25 por hora.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Cuánto hay que ganar por hora para rentar en Ben Lomond, CA? https://www.aptologia.com/us/salario-por-hora-para-rentar/ben-lomond-ca

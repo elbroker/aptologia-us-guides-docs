@@ -1,0 +1,84 @@
+---
+title: "Rent vs. Buy in Gillette, WY: $976 or $1,565 a Month"
+description: "Renting is cheaper month to month in Gillette, WY: the median rent is $976, against $1,565 for the mortgage and property tax on the typical home, $589"
+---
+
+# Rent vs. Buy in Gillette, WY: $976 or $1,565 a Month
+
+*Renting is cheaper month to month in Gillette, WY: the median rent is $976, against $1,565 for the mortgage and property tax on the typical home, $589 more.*
+
+According to Aptologia, renting is cheaper month to month in Gillette, WY: the median rent is $976, against $1,565 for the mortgage and property tax on the typical home, $589 more. ([Aptologia](https://www.aptologia.com/us/rent-vs-buy/gillette-wy))
+
+## Is it cheaper to rent or buy in Gillette, WY?
+
+Renting is cheaper month to month in Gillette, WY: the median rent is $976, against $1,565 for the mortgage and property tax on the typical home, $589 more.
+
+## What owning costs a month
+
+| Item | A month |
+| --- | --- |
+| Principal and interest | $1,438 |
+| Property tax | $127 |
+| Total before insurance | $1,565 |
+| Of which interest in the first year | $1,271 |
+
+Typical home of $264,500, 20% down ($52,900), 30 years at 7.21%. Insurance, repairs and HOA fees are extra.
+
+The typical owned home is usually bigger than the typical rental, so this compares what people pay, not two identical homes.
+
+## At other mortgage rates
+
+| Rate | Buying a month | Against rent |
+| --- | --- | --- |
+| 4% | $1,137 | +$161 |
+| 5% | $1,263 | +$287 |
+| 6% | $1,396 | +$420 |
+| 7% | $1,535 | +$559 |
+| 8% | $1,680 | +$704 |
+
+## Gillette compared
+
+| Place | Rent | Buying | Years of rent in the price |
+| --- | --- | --- | --- |
+| Gillette, WY | $976 | $1,565 | 22.6 |
+| Wyoming | $992 | $1,831 | 26.0 |
+| United States | $1,413 | $2,068 | 19.6 |
+
+## Places near Gillette
+
+| Place | Rent | Buying | Years of rent in the price |
+| --- | --- | --- | --- |
+| Sheridan, WY | $936 | $2,001 | 30.3 |
+| Spearfish, SD | $963 | $2,147 | 30.0 |
+| Belle Fourche, SD | $983 | $1,398 | 18.9 |
+| Sturgis, SD | $780 | $1,743 | 29.0 |
+| Douglas, WY | $841 | $1,577 | 26.5 |
+| Casper, WY | $1,009 | $1,551 | 21.5 |
+| Rapid City, SD | $1,109 | $1,898 | 22.5 |
+| Rapid Valley, SD | $1,174 | $1,606 | 18.1 |
+| Box Elder, SD | $1,491 | $1,977 | 16.9 |
+| Miles City, MT | $926 | $1,283 | 18.0 |
+| Chadron, NE | $881 | $1,008 | 14.5 |
+| Powell, WY | $764 | $1,727 | 31.6 |
+
+## Related
+
+Income needed to buyIncome needed to rentHourly wage to rentDown paymentPrice-to-income ratioHousing reportCost of livingCheapest cities in WyomingU.S. housing data
+
+## Frequently asked questions
+
+### What is the price-to-rent ratio in Gillette, WY?
+
+22.6: the typical home costs 22.6 years of median rent.
+
+### When does buying make sense?
+
+When you plan to stay long enough to recover closing and selling costs, and you have cash left after the down payment. The longer you stay, the more of each payment goes to your own equity.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+## How to cite this
+
+Aptologia (December 2026). Is it cheaper to rent or buy in Gillette, WY? https://www.aptologia.com/us/rent-vs-buy/gillette-wy

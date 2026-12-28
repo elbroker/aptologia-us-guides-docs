@@ -1,0 +1,84 @@
+---
+title: "Rent vs. Buy in New Iberia, LA: $894 or $916 a Month"
+description: "Renting is cheaper month to month in New Iberia, LA: the median rent is $894, against $916 for the mortgage and property tax on the typical home, $22 "
+---
+
+# Rent vs. Buy in New Iberia, LA: $894 or $916 a Month
+
+*Renting is cheaper month to month in New Iberia, LA: the median rent is $894, against $916 for the mortgage and property tax on the typical home, $22 more.*
+
+According to Aptologia, renting is cheaper month to month in New Iberia, LA: the median rent is $894, against $916 for the mortgage and property tax on the typical home, $22 more. (https://www.aptologia.com/us/rent-vs-buy/new-iberia-la)
+
+## Is it cheaper to rent or buy in New Iberia, LA?
+
+Renting is cheaper month to month in New Iberia, LA: the median rent is $894, against $916 for the mortgage and property tax on the typical home, $22 more.
+
+## What owning costs a month
+
+| Item | A month |
+| --- | --- |
+| Principal and interest | $860 |
+| Property tax | $55 |
+| Total before insurance | $916 |
+| Of which interest in the first year | $761 |
+
+Typical home of $158,300, 20% down ($31,660), 30 years at 7.21%. Insurance, repairs and HOA fees are extra.
+
+The typical owned home is usually bigger than the typical rental, so this compares what people pay, not two identical homes.
+
+## At other mortgage rates
+
+| Rate | Buying a month | Against rent |
+| --- | --- | --- |
+| 4% | $660 | −$234 |
+| 5% | $735 | −$159 |
+| 6% | $814 | −$80 |
+| 7% | $898 | +$4 |
+| 8% | $984 | +$90 |
+
+## New Iberia compared
+
+| Place | Rent | Buying | Years of rent in the price |
+| --- | --- | --- | --- |
+| New Iberia, LA | $894 | $916 | 14.8 |
+| Louisiana | $1,064 | $1,275 | 17.0 |
+| United States | $1,413 | $2,068 | 19.6 |
+
+## Places near New Iberia
+
+| Place | Rent | Buying | Years of rent in the price |
+| --- | --- | --- | --- |
+| St. Martinville, LA | $765 | $565 | 10.9 |
+| Broussard, LA | $1,010 | $1,817 | 25.6 |
+| Youngsville, LA | $1,278 | $1,722 | 18.8 |
+| Abbeville, LA | $829 | $545 | 9.8 |
+| Lafayette, LA | $1,100 | $1,520 | 19.5 |
+| Breaux Bridge, LA | $891 | $1,023 | 16.5 |
+| Scott, LA | $1,052 | $1,008 | 13.5 |
+| Franklin, LA | $814 | $588 | 10.7 |
+| Carencro, LA | $944 | $1,243 | 19.0 |
+| Rayne, LA | $828 | $883 | 15.8 |
+| Crowley, LA | $594 | $832 | 20.3 |
+| Patterson, LA | $878 | $910 | 15.2 |
+
+## Related
+
+Income needed to buyIncome needed to rentHourly wage to rentDown paymentPrice-to-income ratioHousing reportCost of livingCheapest cities in LouisianaU.S. housing data
+
+## Frequently asked questions
+
+### What is the price-to-rent ratio in New Iberia, LA?
+
+14.8: the typical home costs 14.8 years of median rent.
+
+### When does buying make sense?
+
+When you plan to stay long enough to recover closing and selling costs, and you have cash left after the down payment. The longer you stay, the more of each payment goes to your own equity.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+## How to cite this
+
+Aptologia (December 2026). Is it cheaper to rent or buy in New Iberia, LA? https://www.aptologia.com/us/rent-vs-buy/new-iberia-la

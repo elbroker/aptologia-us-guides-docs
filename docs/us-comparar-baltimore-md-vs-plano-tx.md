@@ -1,0 +1,116 @@
+---
+title: "Costo de vida: Baltimore, MD vs. Plano, TX, renta, casas e impuestos"
+description: "Rentar en Plano cuesta 20% más que en Baltimore: la renta mediana pedida es de $1,995 al mes, frente a $1,659. Una casa típica vale $465,900 en Plano "
+---
+
+# Costo de vida: Baltimore, MD vs. Plano, TX, renta, casas e impuestos
+
+*Rentar en Plano cuesta 20% más que en Baltimore: la renta mediana pedida es de $1,995 al mes, frente a $1,659. Una casa típica vale $465,900 en Plano y $229,600 en Baltimore.*
+
+Según Aptología, rentar en Plano cuesta 20% más que en Baltimore: la renta mediana pedida es de $1,995 al mes, frente a $1,659. ([Costo de vida: Baltimore, MD vs. Plano, TX, renta, casas e impuestos](https://www.aptologia.com/us/comparar/baltimore-md-vs-plano-tx))
+
+Estados Unidos · Comparar ciudades
+
+## Baltimore o Plano: comparación
+
+Rentar en Plano cuesta 20% más que en Baltimore: la renta mediana pedida es de $1,995 al mes, frente a $1,659. Una casa típica vale $465,900 en Plano y $229,600 en Baltimore.
+
+7,919 en renta en Baltimore, MD hoy · mediana $1,650/mes
+
+- Apartamento de 2 recámaras · $960/mes
+- Apartamento de 1 recámara · $999/mes
+- Apartamento de 4 recámaras · $1,000/mes
+Ver todas en Baltimore, MD →
+
+2,483 en renta en Plano, TX hoy · mediana $1,785/mes
+
+- Apartamento de 2 recámaras · $1,127/mes
+- Apartamento de 1 recámara · $1,150/mes
+- Apartamento de 1 recámara · $1,173/mes
+Ver todas en Plano, TX →
+
+|  | Baltimore | Plano |
+| --- | --- | --- |
+| Habitantes (2025) | 569,997 | 293,028 |
+| Cambio desde 2020 | −2.3% | +2.3% |
+| Renta mediana pedida | $1,659 | $1,995 |
+| Renta típica que se paga | $1,331 | $1,841 |
+| Renta que se paga, 2 recámaras | $1,406 | $1,956 |
+| Valor de la casa | $229,600 | $465,900 |
+| Ingreso del hogar | $62,177 | $112,253 |
+| Predial al año | $3,354 | $6,700 |
+| Predial sobre el valor de la casa | 1.46% | 1.44% |
+| Viven en casa propia | 48% | 57% |
+| Viaje al trabajo, ida | 29 min | 25 min |
+| Edad mediana | 36.2 | 39.6 |
+
+La renta pedida es la de hoy en 5,539 viviendas de Baltimore y 1,546 de Plano. La renta típica es la que pagan todos los inquilinos, también los que llegaron hace años, en 2020–2024.
+
+## Cuánto hay que ganar en cada ciudad
+
+| Ingreso al año | Baltimore | Plano |
+| --- | --- | --- |
+| Para rentar | $66,400 | $79,800 |
+| Para comprar una casa típica | $61,700 | $124,900 |
+
+Para rentar: el 30% del ingreso va a la renta. Para comprar: 20% de enganche, préstamo a 30 años al 6.5%, predial incluido, y el 28% del ingreso para la cuota. El seguro va aparte.
+
+## Viviendas en las dos ciudades
+
+- Rentar en Baltimore
+- Casas en venta en Baltimore
+- Rentar en Plano
+- Casas en venta en Plano
+Buscar mi apartamentoTe buscamos apartamento en Baltimore y confirmamos que siga disponible.
+
+## Mudarse entre estas ciudades
+
+- Mudarse de Baltimore, MD a Plano, TX
+- Mudarse de Plano, TX a Baltimore, MD
+## Más de cada ciudad
+
+- Costo de vida en Baltimore
+- Impuesto predial en Baltimore
+- Población de Baltimore
+- Costo de vida en Plano
+- Impuesto predial en Plano
+- Población de Plano
+## Preguntas
+
+### ¿Dónde es más barato rentar, en Baltimore o en Plano?
+
+Rentar en Plano cuesta 20% más que en Baltimore: la renta mediana pedida es de $1,995 al mes, frente a $1,659.
+
+### ¿Cuál es más grande, Baltimore o Plano?
+
+Baltimore, con 569,997 habitantes en 2025. Plano tiene 293,028.
+
+### ¿A qué distancia está Baltimore de Plano?
+
+Unas 1,200 millas en línea recta.
+
+## Otras comparaciones
+
+- Arlington vs. Baltimore
+- Atlanta vs. Baltimore
+- Austin vs. Baltimore
+- Baltimore vs. Baton Rouge
+- Baltimore vs. Cape Coral
+- Baltimore vs. Charlotte
+- Baltimore vs. Chesapeake
+- Baltimore vs. Corpus Christi
+- Baltimore vs. Dallas
+- Baltimore vs. Durham
+- Abilene vs. Plano
+- Allen vs. Plano
+- Amarillo vs. Plano
+- Arlington vs. Plano
+- Atlanta vs. Plano
+- Austin vs. Plano
+- Baton Rouge vs. Plano
+- Beaumont vs. Plano
+- Brownsville vs. Plano
+- Cape Coral vs. Plano
+La renta pedida es del 18 de diciembre de 2026. La población es del 1 de julio de 2025. Las demás cifras son oficiales y cubren 2020–2024.
+
+- View in English

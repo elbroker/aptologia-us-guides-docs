@@ -1,0 +1,102 @@
+---
+title: "Costo de vida: Bend, OR vs. Caldwell, ID, renta, casas e impuestos"
+description: "Rentar en Bend cuesta 29% más que en Caldwell: la renta mediana pedida es de $1,999 al mes, frente a $1,548. Una casa típica vale $718,400 en Bend y $"
+---
+
+# Costo de vida: Bend, OR vs. Caldwell, ID, renta, casas e impuestos
+
+*Rentar en Bend cuesta 29% más que en Caldwell: la renta mediana pedida es de $1,999 al mes, frente a $1,548. Una casa típica vale $718,400 en Bend y $367,300 en Caldwell.*
+
+Según Aptología, rentar en Bend cuesta 29% más que en Caldwell: la renta mediana pedida es de $1,999 al mes, frente a $1,548. (https://www.aptologia.com/us/comparar/bend-or-vs-caldwell-id)
+
+Estados Unidos · Comparar ciudades
+
+## Bend o Caldwell: comparación
+
+Rentar en Bend cuesta 29% más que en Caldwell: la renta mediana pedida es de $1,999 al mes, frente a $1,548. Una casa típica vale $718,400 en Bend y $367,300 en Caldwell.
+
+934 en renta en Bend, OR hoy · mediana $1,995/mes
+
+- Apartamento de estudio · $1,567/mes
+- Casa de 2 recámaras · $1,599/mes
+- Apartamento de 1 recámara · $1,599/mes
+Ver todas en Bend, OR →
+
+227 en renta en Caldwell, ID hoy · mediana $1,595/mes
+
+- Casa de 2 recámaras · $1,250/mes
+- Apartamento de 2 recámaras · $1,325/mes
+- Apartamento de 2 recámaras · $1,375/mes
+Ver todas en Caldwell, ID →
+
+|  | Bend | Caldwell |
+| --- | --- | --- |
+| Habitantes (2025) | 107,342 | 76,629 |
+| Cambio desde 2020 | +7.7% | +26.2% |
+| Renta mediana pedida | $1,999 | $1,548 |
+| Renta típica que se paga | $1,883 | $1,264 |
+| Renta que se paga, 2 recámaras | $1,745 | $1,060 |
+| Valor de la casa | $718,400 | $367,300 |
+| Ingreso del hogar | $96,394 | $73,058 |
+| Predial al año | $4,162 | $1,952 |
+| Predial sobre el valor de la casa | 0.58% | 0.53% |
+| Viven en casa propia | 62% | 73% |
+| Viaje al trabajo, ida | 16 min | 25 min |
+| Edad mediana | 40.9 | 31.5 |
+
+La renta pedida es la de hoy en 672 viviendas de Bend y 148 de Caldwell. La renta típica es la que pagan todos los inquilinos, también los que llegaron hace años, en 2020–2024.
+
+## Cuánto hay que ganar en cada ciudad
+
+| Ingreso al año | Bend | Caldwell |
+| --- | --- | --- |
+| Para rentar | $80,000 | $61,900 |
+| Para comprar una casa típica | $170,500 | $86,600 |
+
+Para rentar: el 30% del ingreso va a la renta. Para comprar: 20% de enganche, préstamo a 30 años al 6.5%, predial incluido, y el 28% del ingreso para la cuota. El seguro va aparte.
+
+## Viviendas en las dos ciudades
+
+- Rentar en Bend
+- Casas en venta en Bend
+- Rentar en Caldwell
+- Casas en venta en Caldwell
+Buscar mi apartamentoTe buscamos apartamento en Caldwell y confirmamos que siga disponible.
+
+## Más de cada ciudad
+
+- Costo de vida en Bend
+- Impuesto predial en Bend
+- Población de Bend
+- Costo de vida en Caldwell
+- Impuesto predial en Caldwell
+- Población de Caldwell
+## Preguntas
+
+### ¿Dónde es más barato rentar, en Bend o en Caldwell?
+
+Rentar en Bend cuesta 29% más que en Caldwell: la renta mediana pedida es de $1,999 al mes, frente a $1,548.
+
+### ¿Cuál es más grande, Bend o Caldwell?
+
+Bend, con 107,342 habitantes en 2025. Caldwell tiene 76,629.
+
+### ¿A qué distancia está Bend de Caldwell?
+
+Unas 233 millas en línea recta.
+
+## Otras comparaciones
+
+- Bend vs. Meridian
+- Bend vs. Nampa
+- Bend vs. Eugene
+- Bend vs. Gresham
+- Bend vs. Hillsboro
+- Bend vs. Portland
+- Bend vs. Salem
+- Bend vs. Everett
+- Bend vs. Kent
+- Bend vs. Seattle
+La renta pedida es del 18 de diciembre de 2026. La población es del 1 de julio de 2025. Las demás cifras son oficiales y cubren 2020–2024.
+
+- View in English

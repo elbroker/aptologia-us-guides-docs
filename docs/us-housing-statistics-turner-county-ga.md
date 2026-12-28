@@ -1,0 +1,128 @@
+---
+title: "Turner County, GA Housing Statistics (2027): Rent, Prices, Owners"
+description: "In Turner County, GA, the typical household earns $36,799 a year, the typical rent is $679 a month and the typical home is worth $97,300."
+---
+
+# Turner County, GA Housing Statistics (2027): Rent, Prices, Owners
+
+*In Turner County, GA, the typical household earns $36,799 a year, the typical rent is $679 a month and the typical home is worth $97,300.*
+
+According to Aptologia, in Turner County, GA, the typical household earns $36,799 a year, the typical rent is $679 a month and the typical home is worth $97,300. (https://www.aptologia.com/us/housing-statistics/turner-county-ga)
+
+## Housing statistics for Turner County, GA
+
+In Turner County, GA, the typical household earns $36,799 a year, the typical rent is $679 a month and the typical home is worth $97,300.
+
+Population: 8,983.
+
+## Rent statistics
+
+- 36.7% of renters in Turner County, GA spend 30% or more of their income on rent.
+- 13.5% of renters in Turner County, GA hand over half or more of their income in rent.
+- It takes $10,760 a year to rent a typical one-bedroom alone in Turner County, GA without passing 30% of income.
+- 0.5% of rented homes in Turner County, GA cost $2,000 a month or more.
+- Moving from a one-bedroom to a two-bedroom in Turner County, GA costs $4,620 more a year.
+- At the typical household income in Turner County, GA, it takes 38.4 hours of work a month to pay the typical rent.
+- Ten years of typical rent in Turner County, GA add up to $81,480, or 84% of the value of the typical home.
+- A single worker earning $50,000 in Turner County, GA has $2,705 a month left after federal and state taxes and the typical rent.
+- A single worker earning $100,000 in Turner County, GA has $5,566 a month left after federal and state taxes and the typical rent.
+| Figure | Turner County, GA | Georgia | U.S. |
+| --- | --- | --- | --- |
+| Renters who spend 30% or more of income on rent | 36.7% | 52.4% | 51.1% |
+| Renters who spend half their income on rent | 13.5% | 26.9% | 25.9% |
+| The salary you need to rent alone | $10,760 | $52,720 | $49,400 |
+| Rentals that cost $2,000 or more | 0.5% | 18.4% | 24.3% |
+| The price of an extra bedroom | $4,620 | $96 | $2,064 |
+| Hours of work to pay the rent | 38.4 hours | 37.5 hours | 36.4 hours |
+| What ten years of rent add up to | $81,480 | $167,160 | $169,560 |
+| What is left of $50,000 after taxes and rent | $2,705 | $1,991 | – |
+| What is left of $100,000 after taxes and rent | $5,566 | $4,852 | – |
+
+## Home buying statistics
+
+- The typical household in Turner County, GA earns $10,468 a year more than it needs to buy the typical home.
+- Owning the typical home in Turner County, GA costs $65 a month less than paying the typical rent.
+- A typical household in Turner County, GA that saves 10% of its income needs 5.3 years to put 20% down on the typical home.
+- At today's average rate, the payment on the typical home in Turner County, GA is $215 a month higher than at the record-low rate of January 2021.
+- The typical home in Turner County, GA costs 2.6 times the typical household income.
+- The typical home in Turner County, GA costs 11.9 times a year of typical rent.
+- Buying the typical home in Turner County, GA with a 30-year loan means paying $112,562 in interest alone.
+- 0.6% of owner-occupied homes in Turner County, GA are worth $1 million or more.
+- 85.4% of owner-occupied homes in Turner County, GA are worth less than $200,000.
+| Figure | Turner County, GA | Georgia | U.S. |
+| --- | --- | --- | --- |
+| The income gap to buy a home | −$10,468 | $1,664 | $7,911 |
+| Mortgage payment vs. rent | −$65 | $451 | $655 |
+| Years to save a down payment | 5.3 years | 7.8 years | 8.2 years |
+| What higher mortgage rates cost | $215 | $671 | $736 |
+| Home prices measured in years of income | 2.6 | 3.9 | 4.1 |
+| Price-to-rent ratio | 11.9 | 18.1 | 19.6 |
+| Interest paid on a 30-year mortgage | $112,562 | $350,876 | $384,887 |
+| Million-dollar homes | 0.6% | 3.3% | 7.1% |
+| Homes worth less than $200,000 | 85.4% | 28.3% | 27.2% |
+
+## Homeownership statistics
+
+- 36.2% of households in Turner County, GA rent their home.
+- 63.8% of homeowners in Turner County, GA have no mortgage.
+- 26.2% of households in Turner County, GA have lived in the same home since before 2000.
+- The typical household in Turner County, GA works 7.2 days a year just to pay the typical property tax bill of $1,026.
+| Figure | Turner County, GA | Georgia | U.S. |
+| --- | --- | --- | --- |
+| Households that rent their home | 36.2% | 34.3% | 34.8% |
+| Owners without a mortgage | 63.8% | 36.6% | 39.4% |
+| Households in the same home since before 2000 | 26.2% | 16.6% | 19.1% |
+| Work days it takes to pay property tax | 7.2 days | 7.9 days | 10.0 days |
+
+## Housing supply statistics
+
+- 1.1% of homes in Turner County, GA were built in 2020 or later.
+- 25.1% of homes in Turner County, GA were built before 1960.
+- 6.6% of homes in Turner County, GA sit empty without being for rent, for sale or a vacation place.
+- 60.0% of homes in Turner County, GA are detached houses.
+- 19.6% of homes in Turner County, GA have four or more bedrooms.
+| Figure | Turner County, GA | Georgia | U.S. |
+| --- | --- | --- | --- |
+| Homes built since 2020 | 1.1% | 2.7% | 2.0% |
+| Homes built before 1960 | 25.1% | 11.7% | 25.6% |
+| Homes sitting empty | 6.6% | 4.6% | 3.7% |
+| Homes that are detached houses | 60.0% | 66.3% | 61.3% |
+| Homes with four or more bedrooms | 19.6% | 28.4% | 22.5% |
+
+## Commuting statistics
+
+- The average commuter living in Turner County, GA spends 8.0 full days a year going to and from work.
+- 5.7% of commuters living in Turner County, GA travel an hour or more each way to work.
+- 12.2% of workers living in Turner County, GA work from home.
+- 7.9% of households in Turner County, GA have no car.
+| Figure | Turner County, GA | Georgia | U.S. |
+| --- | --- | --- | --- |
+| Days a year spent commuting | 8.0 days | 9.3 days | 8.7 days |
+| Workers who travel an hour or more | 5.7% | 10.0% | 8.6% |
+| People who work from home | 12.2% | 15.9% | 15.1% |
+| Households without a car | 7.9% | 5.9% | 8.4% |
+
+## Download the data
+
+All these figures for Georgia in one CSV file
+
+You can republish these figures and charts if you credit Aptologia with a link to this page.
+
+## Related
+
+Rent statistics: GeorgiaHome buying statistics: GeorgiaHomeownership statistics: GeorgiaHousing supply statistics: GeorgiaCommuting statistics: GeorgiaGeorgiaUnited StatesMonthly housing reportAll studies
+
+## Frequently asked questions
+
+### Can I use these figures in an article?
+
+You can republish these figures and charts if you credit Aptologia with a link to this page.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey 2020–2024, five-year estimates.
+- Freddie Mac, Primary Mortgage Market Survey: 7.21% average 30-year rate on December 24, 2026.
+- Internal Revenue Service, Social Security Administration and state tax departments: 2027 rules, or 2026 where a state has not published the new ones.
+## How to cite this
+
+Aptologia (December 2026). Housing statistics for Turner County, GA. https://www.aptologia.com/us/housing-statistics/turner-county-ga

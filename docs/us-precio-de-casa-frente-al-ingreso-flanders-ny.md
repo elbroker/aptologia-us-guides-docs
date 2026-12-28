@@ -1,0 +1,73 @@
+---
+title: "Flanders, NY: una casa cuesta 4.7 años de ingreso"
+description: "La vivienda típica en Flanders, NY cuesta 4.7 veces el ingreso anual del hogar mediano: $419,600 frente a $88,393. En el país son 4.1."
+---
+
+# Flanders, NY: una casa cuesta 4.7 años de ingreso
+
+*La vivienda típica en Flanders, NY cuesta 4.7 veces el ingreso anual del hogar mediano: $419,600 frente a $88,393. En el país son 4.1.*
+
+Según Aptología, la vivienda típica en Flanders, NY cuesta 4.7 veces el ingreso anual del hogar mediano: $419,600 frente a $88,393. (https://www.aptologia.com/us/precio-de-casa-frente-al-ingreso/flanders-ny)
+
+## Cuántos años de ingreso cuesta una casa en Flanders, NY
+
+La vivienda típica en Flanders, NY cuesta 4.7 veces el ingreso anual del hogar mediano: $419,600 frente a $88,393. En el país son 4.1.
+
+Ocupa el puesto 4,770 entre 6,595 lugares de EE. UU. con 5,000 habitantes o más, del más al menos asequible.
+
+Un 3 significa que la casa cuesta tres años completos de ingreso antes de impuestos.
+
+## Qué ingreso haría falta para cada nivel
+
+| Años de ingreso | Ingreso necesario | Precio con el ingreso actual |
+| --- | --- | --- |
+| 3 | $139,867 | $265,179 |
+| 4 | $104,900 | $353,572 |
+| 5 | $83,920 | $441,965 |
+| 6 | $69,933 | $530,358 |
+
+## Flanders en comparación
+
+| Lugar | Valor | Ingreso | Años |
+| --- | --- | --- | --- |
+| Flanders, NY | $419,600 | $88,393 | 4.7 |
+| Nueva York | $423,800 | $85,974 | 4.9 |
+| Estados Unidos | $332,700 | $80,734 | 4.1 |
+
+## Lugares cerca de Flanders
+
+| Lugar | Valor | Ingreso | Años |
+| --- | --- | --- | --- |
+| East Quogue, NY | $844,100 | $93,710 | 9.0 |
+| Hampton Bays, NY | $735,400 | $134,216 | 5.5 |
+| Riverhead, NY | $457,400 | $83,008 | 5.5 |
+| Calverton, NY | $229,200 | $60,442 | 3.8 |
+| East Moriches, NY | $664,100 | $139,222 | 4.8 |
+| Manorville, NY | $601,000 | $139,201 | 4.3 |
+| North Sea, NY | $1,128,000 | $161,587 | 7.0 |
+| Center Moriches, NY | $586,900 | $170,277 | 3.4 |
+| Mastic, NY | $432,500 | $94,034 | 4.6 |
+| Southold, NY | $844,700 | $128,822 | 6.6 |
+| Mastic Beach, NY | $357,200 | $111,493 | 3.2 |
+| Ridge, NY | $424,800 | $78,528 | 5.4 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEngancheRentar o comprarInforme de viviendaCosto de vidaLas más baratas de Nueva YorkDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Es asequible la vivienda en Flanders, NY?
+
+Su relación de 4.7 es 15% más que en Estados Unidos.
+
+### ¿Cómo se calcula?
+
+Valor mediano de la vivienda dividido por el ingreso mediano del hogar: $419,600 ÷ $88,393 = 4.7.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Cuántos años de ingreso cuesta una casa en Flanders, NY. https://www.aptologia.com/us/precio-de-casa-frente-al-ingreso/flanders-ny

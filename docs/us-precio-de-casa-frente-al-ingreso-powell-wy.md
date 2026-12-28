@@ -1,0 +1,73 @@
+---
+title: "Powell, WY: una casa cuesta 4.6 años de ingreso"
+description: "La vivienda típica en Powell, WY cuesta 4.6 veces el ingreso anual del hogar mediano: $289,400 frente a $63,523. En el país son 4.1."
+---
+
+# Powell, WY: una casa cuesta 4.6 años de ingreso
+
+*La vivienda típica en Powell, WY cuesta 4.6 veces el ingreso anual del hogar mediano: $289,400 frente a $63,523. En el país son 4.1.*
+
+Según Aptología, la vivienda típica en Powell, WY cuesta 4.6 veces el ingreso anual del hogar mediano: $289,400 frente a $63,523. (https://www.aptologia.com/us/precio-de-casa-frente-al-ingreso/powell-wy)
+
+## Cuántos años de ingreso cuesta una casa en Powell, WY
+
+La vivienda típica en Powell, WY cuesta 4.6 veces el ingreso anual del hogar mediano: $289,400 frente a $63,523. En el país son 4.1.
+
+Ocupa el puesto 4,550 entre 6,595 lugares de EE. UU. con 5,000 habitantes o más, del más al menos asequible.
+
+Un 3 significa que la casa cuesta tres años completos de ingreso antes de impuestos.
+
+## Qué ingreso haría falta para cada nivel
+
+| Años de ingreso | Ingreso necesario | Precio con el ingreso actual |
+| --- | --- | --- |
+| 3 | $96,467 | $190,569 |
+| 4 | $72,350 | $254,092 |
+| 5 | $57,880 | $317,615 |
+| 6 | $48,233 | $381,138 |
+
+## Powell en comparación
+
+| Lugar | Valor | Ingreso | Años |
+| --- | --- | --- | --- |
+| Powell, WY | $289,400 | $63,523 | 4.6 |
+| Wyoming | $309,700 | $76,176 | 4.1 |
+| Estados Unidos | $332,700 | $80,734 | 4.1 |
+
+## Lugares cerca de Powell
+
+| Lugar | Valor | Ingreso | Años |
+| --- | --- | --- | --- |
+| Cody, WY | $378,500 | $72,570 | 5.2 |
+| Laurel, MT | $235,100 | $68,474 | 3.4 |
+| Billings, MT | $343,400 | $73,712 | 4.7 |
+| Lockwood, MT | $235,400 | $75,700 | 3.1 |
+| Sheridan, WY | $340,600 | $62,867 | 5.4 |
+| Livingston, MT | $392,400 | $65,861 | 6.0 |
+| Riverton, WY | $219,400 | $55,208 | 4.0 |
+| Bozeman, MT | $687,900 | $85,747 | 8.0 |
+| Jackson, WY | $1,521,900 | $118,991 | 12.8 |
+| Lander, WY | $337,100 | $74,813 | 4.5 |
+| Four Corners, MT | $648,400 | $100,917 | 6.4 |
+| Belgrade, MT | $535,200 | $97,328 | 5.5 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEngancheRentar o comprarInforme de viviendaCosto de vidaLas más baratas de WyomingDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Es asequible la vivienda en Powell, WY?
+
+Su relación de 4.6 es 11% más que en Estados Unidos.
+
+### ¿Cómo se calcula?
+
+Valor mediano de la vivienda dividido por el ingreso mediano del hogar: $289,400 ÷ $63,523 = 4.6.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Cuántos años de ingreso cuesta una casa en Powell, WY. https://www.aptologia.com/us/precio-de-casa-frente-al-ingreso/powell-wy

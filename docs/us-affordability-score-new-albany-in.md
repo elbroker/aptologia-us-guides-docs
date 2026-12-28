@@ -1,0 +1,58 @@
+---
+title: "New Albany, IN Affordability Score: 53 out of 100"
+description: "New Albany, IN has an Affordability Score of 53 out of 100: about average. The typical rent takes 22.5% of the typical income."
+---
+
+# New Albany, IN Affordability Score: 53 out of 100
+
+*New Albany, IN has an Affordability Score of 53 out of 100: about average. The typical rent takes 22.5% of the typical income.*
+
+According to Aptologia, new Albany, IN has an Affordability Score of 53 out of 100: about average. (https://www.aptologia.com/us/affordability-score/new-albany-in)
+
+## How affordable is New Albany, IN?
+
+New Albany, IN has an Affordability Score of 53 out of 100: about average. The typical rent takes 22.5% of the typical income.
+
+| What we measure | New Albany, IN | Indiana | U.S. | Points |
+| --- | --- | --- | --- | --- |
+| Rent as a share of income | 22.5% | 17.7% | 21.0% | 34 |
+| Home price in years of income | 3.3 | 3.0 | 4.1 | 65 |
+| Renters who spend 30% or more | 47.3% | 48.1% | 51.1% | 61 |
+| Score | 53 | 68 | 45 | 53 |
+
+New Albany, IN ranks number 2,986 of 6,441 cities in the country, from most to least affordable.
+
+## How the score works
+
+The score goes from 1 to 100; higher means housing weighs less on local incomes. It averages three parts, each compared with every U.S. city of 5,000 people or more: rent as a share of income, home price against income, and the share of renters who spend 30% or more of their income on rent.
+
+## Nearby cities
+
+| # | City | Score | Rent / income | Price / income |
+| --- | --- | --- | --- | --- |
+| 1 | Charlestown, IN | 79 | 16.0% | 2.7 |
+| 2 | Jeffersonville, IN | 67 | 19.4% | 3.1 |
+| 3 | Sellersburg, IN | 67 | 19.1% | 3.2 |
+| 4 | St. Matthews, KY | 60 | 19.9% | 4.1 |
+| 5 | Louisville, KY | 57 | 20.1% | 3.5 |
+| 6 | Shively, KY | 56 | 21.5% | 3.1 |
+| 7 | Clarksville, IN | 54 | 22.0% | 3.0 |
+| 8 | Lyndon, KY | 38 | 22.8% | 4.2 |
+
+## Put this score on your page
+
+Copy this code. The image updates when the data does.
+
+<a href="https://www.aptologia.com/us/affordability-score/new-albany-in"><img src="https://www.aptologia.com/us/affordability-score/new-albany-in/badge.svg" alt="New Albany, IN: 53/100 – Aptologia" width="260" height="84"></a>
+
+## Related
+
+Indiana: scoresHousing reportProperty tax calculatorEvery stateMethodologyDownload the data (CSV)
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey 2020–2024, tables B19013, B25064, B25077 and B25070.
+- Score calculated by Aptologia.
+## How to cite this
+
+Aptologia (December 2026). How affordable is New Albany, IN? https://www.aptologia.com/us/affordability-score/new-albany-in

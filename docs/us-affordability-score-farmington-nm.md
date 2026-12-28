@@ -1,0 +1,58 @@
+---
+title: "Farmington, NM Affordability Score: 71 out of 100"
+description: "Farmington, NM has an Affordability Score of 71 out of 100: affordable. The typical rent takes 18.1% of the typical income."
+---
+
+# Farmington, NM Affordability Score: 71 out of 100
+
+*Farmington, NM has an Affordability Score of 71 out of 100: affordable. The typical rent takes 18.1% of the typical income.*
+
+According to Aptologia, farmington, NM has an Affordability Score of 71 out of 100: affordable. (https://www.aptologia.com/us/affordability-score/farmington-nm)
+
+## How affordable is Farmington, NM?
+
+Farmington, NM has an Affordability Score of 71 out of 100: affordable. The typical rent takes 18.1% of the typical income.
+
+| What we measure | Farmington, NM | New Mexico | U.S. | Points |
+| --- | --- | --- | --- | --- |
+| Rent as a share of income | 18.1% | 20.0% | 21.0% | 69 |
+| Home price in years of income | 3.4 | 3.9 | 4.1 | 62 |
+| Renters who spend 30% or more | 40.8% | 50.2% | 51.1% | 81 |
+| Score | 71 | 50 | 45 | 71 |
+
+Farmington, NM ranks number 1,313 of 6,441 cities in the country, from most to least affordable.
+
+## How the score works
+
+The score goes from 1 to 100; higher means housing weighs less on local incomes. It averages three parts, each compared with every U.S. city of 5,000 people or more: rent as a share of income, home price against income, and the share of renters who spend 30% or more of their income on rent.
+
+## Nearby cities
+
+| # | City | Score | Rent / income | Price / income |
+| --- | --- | --- | --- | --- |
+| 1 | Los Alamos, NM | 83 | 11.6% | 3.6 |
+| 2 | Gallup, NM | 66 | 19.1% | 2.8 |
+| 3 | Rio Rancho, NM | 52 | 20.3% | 3.5 |
+| 4 | Española, NM | 48 | 20.9% | 4.4 |
+| 5 | Bloomfield, NM | 45 | 24.4% | 3.3 |
+| 6 | Aztec, NM | 43 | 18.0% | 4.2 |
+| 7 | Cortez, CO | 31 | 21.8% | 5.0 |
+| 8 | Durango, CO | 20 | 25.0% | 8.5 |
+
+## Put this score on your page
+
+Copy this code. The image updates when the data does.
+
+<a href="https://www.aptologia.com/us/affordability-score/farmington-nm"><img src="https://www.aptologia.com/us/affordability-score/farmington-nm/badge.svg" alt="Farmington, NM: 71/100 – Aptologia" width="260" height="84"></a>
+
+## Related
+
+New Mexico: scoresHousing reportProperty tax calculatorEvery stateMethodologyDownload the data (CSV)
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey 2020–2024, tables B19013, B25064, B25077 and B25070.
+- Score calculated by Aptologia.
+## How to cite this
+
+Aptologia (December 2026). How affordable is Farmington, NM? https://www.aptologia.com/us/affordability-score/farmington-nm

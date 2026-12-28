@@ -1,0 +1,114 @@
+---
+title: "Costo de vida: Ames, IA vs. Wheaton, IL, renta, casas e impuestos"
+description: "Rentar en Wheaton cuesta 129% más que en Ames: la renta mediana pedida es de $2,400 al mes, frente a $1,050. Una casa típica vale $455,700 en Wheaton "
+---
+
+# Costo de vida: Ames, IA vs. Wheaton, IL, renta, casas e impuestos
+
+*Rentar en Wheaton cuesta 129% más que en Ames: la renta mediana pedida es de $2,400 al mes, frente a $1,050. Una casa típica vale $455,700 en Wheaton y $277,400 en Ames.*
+
+Según Aptología, rentar en Wheaton cuesta 129% más que en Ames: la renta mediana pedida es de $2,400 al mes, frente a $1,050. ([Costo de vida: Ames, IA vs. Wheaton, IL, renta, casas e impuestos](https://www.aptologia.com/us/comparar/ames-ia-vs-wheaton-il))
+
+Estados Unidos · Comparar ciudades
+
+## Ames o Wheaton: comparación
+
+Rentar en Wheaton cuesta 129% más que en Ames: la renta mediana pedida es de $2,400 al mes, frente a $1,050. Una casa típica vale $455,700 en Wheaton y $277,400 en Ames.
+
+1,352 en renta en Ames, IA hoy · mediana $1,050/mes
+
+- Apartamento de 2 recámaras · $825/mes
+- Apartamento de 1 recámara · $865/mes
+- Apartamento de 2 recámaras · $870/mes
+Ver todas en Ames, IA →
+
+402 en renta en Wheaton, IL hoy · mediana $2,559/mes
+
+- Casa de 2 recámaras · $1,675/mes
+- Apartamento de 1 recámara · $1,799/mes
+- Apartamento de 1 recámara · $1,994/mes
+Ver todas en Wheaton, IL →
+
+|  | Ames | Wheaton |
+| --- | --- | --- |
+| Habitantes (2025) | 68,220 | 54,065 |
+| Cambio desde 2020 | +2.6% | +0.3% |
+| Renta mediana pedida | $1,050 | $2,400 |
+| Renta típica que se paga | $1,023 | $1,799 |
+| Renta que se paga, 2 recámaras | $1,030 | $1,757 |
+| Valor de la casa | $277,400 | $455,700 |
+| Ingreso del hogar | $60,991 | $120,008 |
+| Predial al año | $3,850 | $9,443 |
+| Predial sobre el valor de la casa | 1.39% | 2.07% |
+| Viven en casa propia | 42% | 72% |
+| Viaje al trabajo, ida | 16 min | 26 min |
+| Edad mediana | 23.3 | 36.8 |
+
+La renta pedida es la de hoy en 1,067 viviendas de Ames y 154 de Wheaton. La renta típica es la que pagan todos los inquilinos, también los que llegaron hace años, en 2020–2024.
+
+## Cuánto hay que ganar en cada ciudad
+
+| Ingreso al año | Ames | Wheaton |
+| --- | --- | --- |
+| Para rentar | $42,000 | $96,000 |
+| Para comprar una casa típica | $73,900 | $132,500 |
+
+Para rentar: el 30% del ingreso va a la renta. Para comprar: 20% de enganche, préstamo a 30 años al 6.5%, predial incluido, y el 28% del ingreso para la cuota. El seguro va aparte.
+
+## Viviendas en las dos ciudades
+
+- Rentar en Ames
+- Casas en venta en Ames
+- Rentar en Wheaton
+- Casas en venta en Wheaton
+Buscar mi apartamentoTe buscamos apartamento en Ames y confirmamos que siga disponible.
+
+## Más de cada ciudad
+
+- Costo de vida en Ames
+- Impuesto predial en Ames
+- Población de Ames
+- Costo de vida en Wheaton
+- Impuesto predial en Wheaton
+- Población de Wheaton
+## Preguntas
+
+### ¿Dónde es más barato rentar, en Ames o en Wheaton?
+
+Rentar en Wheaton cuesta 129% más que en Ames: la renta mediana pedida es de $2,400 al mes, frente a $1,050.
+
+### ¿En qué ciudad es más bajo el impuesto predial?
+
+En Ames. Los dueños pagan cerca del 1.39% del valor de la casa al año, frente al 2.07% en Wheaton.
+
+### ¿Cuál es más grande, Ames o Wheaton?
+
+Ames, con 68,220 habitantes en 2025. Wheaton tiene 54,065.
+
+### ¿A qué distancia está Ames de Wheaton?
+
+Unas 284 millas en línea recta.
+
+## Otras comparaciones
+
+- Ames vs. Arlington Heights
+- Ames vs. Aurora
+- Ames vs. Bloomington
+- Ames vs. Elgin
+- Ames vs. Joliet
+- Ames vs. Naperville
+- Ames vs. Peoria
+- Ames vs. Rockford
+- Ames vs. Schaumburg
+- Ames vs. Springfield
+- Ankeny vs. Wheaton
+- Cedar Rapids vs. Wheaton
+- Davenport vs. Wheaton
+- Des Moines vs. Wheaton
+- Dubuque vs. Wheaton
+- Iowa City vs. Wheaton
+- Waterloo vs. Wheaton
+- West Des Moines vs. Wheaton
+La renta pedida es del 18 de diciembre de 2026. La población es del 1 de julio de 2025. Las demás cifras son oficiales y cubren 2020–2024.
+
+- View in English

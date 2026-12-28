@@ -1,0 +1,73 @@
+---
+title: "Port Jefferson, NY: una casa cuesta 4.5 años de ingreso"
+description: "La vivienda típica en Port Jefferson, NY cuesta 4.5 veces el ingreso anual del hogar mediano: $655,800 frente a $144,912. En el país son 4.1."
+---
+
+# Port Jefferson, NY: una casa cuesta 4.5 años de ingreso
+
+*La vivienda típica en Port Jefferson, NY cuesta 4.5 veces el ingreso anual del hogar mediano: $655,800 frente a $144,912. En el país son 4.1.*
+
+Según Aptología, la vivienda típica en Port Jefferson, NY cuesta 4.5 veces el ingreso anual del hogar mediano: $655,800 frente a $144,912. (https://www.aptologia.com/us/precio-de-casa-frente-al-ingreso/port-jefferson-ny)
+
+## Cuántos años de ingreso cuesta una casa en Port Jefferson, NY
+
+La vivienda típica en Port Jefferson, NY cuesta 4.5 veces el ingreso anual del hogar mediano: $655,800 frente a $144,912. En el país son 4.1.
+
+Ocupa el puesto 4,511 entre 6,595 lugares de EE. UU. con 5,000 habitantes o más, del más al menos asequible.
+
+Un 3 significa que la casa cuesta tres años completos de ingreso antes de impuestos.
+
+## Qué ingreso haría falta para cada nivel
+
+| Años de ingreso | Ingreso necesario | Precio con el ingreso actual |
+| --- | --- | --- |
+| 3 | $218,600 | $434,736 |
+| 4 | $163,950 | $579,648 |
+| 5 | $131,160 | $724,560 |
+| 6 | $109,300 | $869,472 |
+
+## Port Jefferson en comparación
+
+| Lugar | Valor | Ingreso | Años |
+| --- | --- | --- | --- |
+| Port Jefferson, NY | $655,800 | $144,912 | 4.5 |
+| Nueva York | $423,800 | $85,974 | 4.9 |
+| Estados Unidos | $332,700 | $80,734 | 4.1 |
+
+## Lugares cerca de Port Jefferson
+
+| Lugar | Valor | Ingreso | Años |
+| --- | --- | --- | --- |
+| Port Jefferson Station, NY | $507,900 | $120,734 | 4.2 |
+| Mount Sinai, NY | $661,200 | $162,188 | 4.1 |
+| Terryville, NY | $481,200 | $110,389 | 4.4 |
+| East Setauket, NY | $637,800 | $151,603 | 4.2 |
+| Miller Place, NY | $614,400 | $146,492 | 4.2 |
+| Sound Beach, NY | $428,700 | $132,008 | 3.2 |
+| Coram, NY | $452,100 | $105,220 | 4.3 |
+| Stony Brook, NY | $623,300 | $174,872 | 3.6 |
+| Selden, NY | $462,000 | $108,952 | 4.2 |
+| Centereach, NY | $514,800 | $132,240 | 3.9 |
+| Rocky Point, NY | $461,400 | $127,024 | 3.6 |
+| Middle Island, NY | $383,500 | $85,480 | 4.5 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEngancheRentar o comprarInforme de viviendaCosto de vidaLas más baratas de Nueva YorkDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Es asequible la vivienda en Port Jefferson, NY?
+
+Su relación de 4.5 es 10% más que en Estados Unidos.
+
+### ¿Cómo se calcula?
+
+Valor mediano de la vivienda dividido por el ingreso mediano del hogar: $655,800 ÷ $144,912 = 4.5.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Cuántos años de ingreso cuesta una casa en Port Jefferson, NY. https://www.aptologia.com/us/precio-de-casa-frente-al-ingreso/port-jefferson-ny

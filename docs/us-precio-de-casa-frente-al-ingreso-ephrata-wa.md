@@ -1,0 +1,73 @@
+---
+title: "Ephrata, WA: una casa cuesta 3.6 años de ingreso"
+description: "La vivienda típica en Ephrata, WA cuesta 3.6 veces el ingreso anual del hogar mediano: $252,000 frente a $69,551. En el país son 4.1."
+---
+
+# Ephrata, WA: una casa cuesta 3.6 años de ingreso
+
+*La vivienda típica en Ephrata, WA cuesta 3.6 veces el ingreso anual del hogar mediano: $252,000 frente a $69,551. En el país son 4.1.*
+
+Según Aptología, la vivienda típica en Ephrata, WA cuesta 3.6 veces el ingreso anual del hogar mediano: $252,000 frente a $69,551. ([Ephrata, WA: una casa cuesta 3.6 años de ingreso](https://www.aptologia.com/us/precio-de-casa-frente-al-ingreso/ephrata-wa))
+
+## Cuántos años de ingreso cuesta una casa en Ephrata, WA
+
+La vivienda típica en Ephrata, WA cuesta 3.6 veces el ingreso anual del hogar mediano: $252,000 frente a $69,551. En el país son 4.1.
+
+Ocupa el puesto 3,018 entre 6,595 lugares de EE. UU. con 5,000 habitantes o más, del más al menos asequible.
+
+Un 3 significa que la casa cuesta tres años completos de ingreso antes de impuestos.
+
+## Qué ingreso haría falta para cada nivel
+
+| Años de ingreso | Ingreso necesario | Precio con el ingreso actual |
+| --- | --- | --- |
+| 3 | $84,000 | $208,653 |
+| 4 | $63,000 | $278,204 |
+| 5 | $50,400 | $347,755 |
+| 6 | $42,000 | $417,306 |
+
+## Ephrata en comparación
+
+| Lugar | Valor | Ingreso | Años |
+| --- | --- | --- | --- |
+| Ephrata, WA | $252,000 | $69,551 | 3.6 |
+| Washington | $564,600 | $98,141 | 5.8 |
+| Estados Unidos | $332,700 | $80,734 | 4.1 |
+
+## Lugares cerca de Ephrata
+
+| Lugar | Valor | Ingreso | Años |
+| --- | --- | --- | --- |
+| Quincy, WA | $336,800 | $87,902 | 3.8 |
+| Moses Lake, WA | $310,000 | $74,752 | 4.1 |
+| East Wenatchee, WA | $429,200 | $77,558 | 5.5 |
+| Othello, WA | $290,700 | $65,849 | 4.4 |
+| Wenatchee, WA | $433,700 | $73,040 | 5.9 |
+| Ellensburg, WA | $404,100 | $55,438 | 7.3 |
+| Connell, WA | $313,600 | $77,721 | 4.0 |
+| Terrace Heights, WA | $377,300 | $83,016 | 4.5 |
+| Selah, WA | $414,600 | $74,783 | 5.5 |
+| Yakima, WA | $297,600 | $62,815 | 4.7 |
+| Union Gap, WA | $210,600 | $59,651 | 3.5 |
+| West Richland, WA | $448,300 | $119,892 | 3.7 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEngancheRentar o comprarInforme de viviendaCosto de vidaLas más baratas de WashingtonDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Es asequible la vivienda en Ephrata, WA?
+
+Su relación de 3.6 es 12% menos que en Estados Unidos.
+
+### ¿Cómo se calcula?
+
+Valor mediano de la vivienda dividido por el ingreso mediano del hogar: $252,000 ÷ $69,551 = 3.6.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Cuántos años de ingreso cuesta una casa en Ephrata, WA. https://www.aptologia.com/us/precio-de-casa-frente-al-ingreso/ephrata-wa

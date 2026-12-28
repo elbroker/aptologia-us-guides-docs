@@ -1,0 +1,84 @@
+---
+title: "Rent vs. Buy in Baltimore, MD: $1,331 or $1,528 a Month"
+description: "Renting is cheaper month to month in Baltimore, MD: the median rent is $1,331, against $1,528 for the mortgage and property tax on the typical home, $"
+---
+
+# Rent vs. Buy in Baltimore, MD: $1,331 or $1,528 a Month
+
+*Renting is cheaper month to month in Baltimore, MD: the median rent is $1,331, against $1,528 for the mortgage and property tax on the typical home, $197 more.*
+
+According to Aptologia, renting is cheaper month to month in Baltimore, MD: the median rent is $1,331, against $1,528 for the mortgage and property tax on the typical home, $197 more. ([Rent vs. Buy in Baltimore, MD: $1,331 or $1,528 a Month](https://www.aptologia.com/us/rent-vs-buy/baltimore-md))
+
+## Is it cheaper to rent or buy in Baltimore, MD?
+
+Renting is cheaper month to month in Baltimore, MD: the median rent is $1,331, against $1,528 for the mortgage and property tax on the typical home, $197 more.
+
+## What owning costs a month
+
+| Item | A month |
+| --- | --- |
+| Principal and interest | $1,248 |
+| Property tax | $280 |
+| Total before insurance | $1,528 |
+| Of which interest in the first year | $1,104 |
+
+Typical home of $229,600, 20% down ($45,920), 30 years at 7.21%. Insurance, repairs and HOA fees are extra.
+
+The typical owned home is usually bigger than the typical rental, so this compares what people pay, not two identical homes.
+
+## At other mortgage rates
+
+| Rate | Buying a month | Against rent |
+| --- | --- | --- |
+| 4% | $1,156 | −$175 |
+| 5% | $1,266 | −$65 |
+| 6% | $1,381 | +$50 |
+| 7% | $1,502 | +$171 |
+| 8% | $1,627 | +$296 |
+
+## Baltimore compared
+
+| Place | Rent | Buying | Years of rent in the price |
+| --- | --- | --- | --- |
+| Baltimore, MD | $1,331 | $1,528 | 14.4 |
+| Maryland | $1,705 | $2,624 | 20.5 |
+| United States | $1,413 | $2,068 | 19.6 |
+
+## Places near Baltimore
+
+| Place | Rent | Buying | Years of rent in the price |
+| --- | --- | --- | --- |
+| Baltimore Highlands, MD | $1,392 | $1,707 | 16.0 |
+| Lansdowne, MD | $1,427 | $1,398 | 12.5 |
+| Brooklyn Park, MD | $1,379 | $1,751 | 17.2 |
+| Rosedale, MD | $1,378 | $1,751 | 16.7 |
+| Arbutus, MD | $1,318 | $2,035 | 20.4 |
+| Dundalk, MD | $1,473 | $1,366 | 12.0 |
+| Towson, MD | $1,764 | $2,949 | 22.2 |
+| Overlea, MD | $1,473 | $1,701 | 14.9 |
+| Parkville, MD | $1,526 | $1,651 | 14.2 |
+| Linthicum, MD | $2,066 | $2,460 | 16.2 |
+| Lochearn, MD | $1,460 | $1,800 | 16.3 |
+| Catonsville, MD | $1,724 | $2,632 | 20.2 |
+
+## Related
+
+Income needed to buyIncome needed to rentHourly wage to rentDown paymentPrice-to-income ratioHousing reportCost of livingHome appreciationOn an $80,000 salaryCheapest cities in MarylandU.S. housing data
+
+## Frequently asked questions
+
+### What is the price-to-rent ratio in Baltimore, MD?
+
+14.4: the typical home costs 14.4 years of median rent.
+
+### When does buying make sense?
+
+When you plan to stay long enough to recover closing and selling costs, and you have cash left after the down payment. The longer you stay, the more of each payment goes to your own equity.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+## How to cite this
+
+Aptologia (December 2026). Is it cheaper to rent or buy in Baltimore, MD? https://www.aptologia.com/us/rent-vs-buy/baltimore-md

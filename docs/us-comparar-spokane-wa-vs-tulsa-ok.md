@@ -1,0 +1,120 @@
+---
+title: "Costo de vida: Spokane, WA vs. Tulsa, OK, renta, casas e impuestos"
+description: "Rentar en Spokane cuesta 24% más que en Tulsa: la renta mediana pedida es de $1,350 al mes, frente a $1,086. Una casa típica vale $363,500 en Spokane "
+---
+
+# Costo de vida: Spokane, WA vs. Tulsa, OK, renta, casas e impuestos
+
+*Rentar en Spokane cuesta 24% más que en Tulsa: la renta mediana pedida es de $1,350 al mes, frente a $1,086. Una casa típica vale $363,500 en Spokane y $205,300 en Tulsa.*
+
+Según Aptología, rentar en Spokane cuesta 24% más que en Tulsa: la renta mediana pedida es de $1,350 al mes, frente a $1,086. ([Aptología](https://www.aptologia.com/us/comparar/spokane-wa-vs-tulsa-ok))
+
+Estados Unidos · Comparar ciudades
+
+## Spokane o Tulsa: comparación
+
+Rentar en Spokane cuesta 24% más que en Tulsa: la renta mediana pedida es de $1,350 al mes, frente a $1,086. Una casa típica vale $363,500 en Spokane y $205,300 en Tulsa.
+
+2,524 en renta en Spokane, WA hoy · mediana $1,345/mes
+
+- Apartamento de 2 recámaras · $1,045/mes
+- Casa de 1 recámara · $1,075/mes
+- Apartamento de estudio · $1,125/mes
+Ver todas en Spokane, WA →
+
+2,316 en renta en Tulsa, OK hoy · mediana $1,120/mes
+
+- Apartamento de 1 recámara · $795/mes
+- Apartamento de 2 recámaras · $819/mes
+- Apartamento de 1 recámara · $850/mes
+Ver todas en Tulsa, OK →
+
+|  | Spokane | Tulsa |
+| --- | --- | --- |
+| Habitantes (2025) | 230,783 | 416,209 |
+| Cambio desde 2020 | +0.7% | +0.6% |
+| Renta mediana pedida | $1,350 | $1,086 |
+| Renta típica que se paga | $1,215 | $1,052 |
+| Renta que se paga, 2 recámaras | $1,274 | $1,102 |
+| Valor de la casa | $363,500 | $205,300 |
+| Ingreso del hogar | $70,064 | $59,838 |
+| Predial al año | $2,947 | $2,005 |
+| Predial sobre el valor de la casa | 0.81% | 0.98% |
+| Viven en casa propia | 59% | 52% |
+| Viaje al trabajo, ida | 21 min | 19 min |
+| Edad mediana | 37.2 | 35.6 |
+
+La renta pedida es la de hoy en 2,059 viviendas de Spokane y 1,822 de Tulsa. La renta típica es la que pagan todos los inquilinos, también los que llegaron hace años, en 2020–2024.
+
+## Cuánto hay que ganar en cada ciudad
+
+| Ingreso al año | Spokane | Tulsa |
+| --- | --- | --- |
+| Para rentar | $54,000 | $43,400 |
+| Para comprar una casa típica | $89,300 | $51,700 |
+
+Para rentar: el 30% del ingreso va a la renta. Para comprar: 20% de enganche, préstamo a 30 años al 6.5%, predial incluido, y el 28% del ingreso para la cuota. El seguro va aparte.
+
+## Viviendas en las dos ciudades
+
+- Rentar en Spokane
+- Casas en venta en Spokane
+- Rentar en Tulsa
+- Casas en venta en Tulsa
+Buscar mi apartamentoTe buscamos apartamento en Tulsa y confirmamos que siga disponible.
+
+## Mudarse entre estas ciudades
+
+- Mudarse de Spokane, WA a Tulsa, OK
+- Mudarse de Tulsa, OK a Spokane, WA
+## Más de cada ciudad
+
+- Costo de vida en Spokane
+- Impuesto predial en Spokane
+- Población de Spokane
+- Costo de vida en Tulsa
+- Impuesto predial en Tulsa
+- Población de Tulsa
+## Preguntas
+
+### ¿Dónde es más barato rentar, en Spokane o en Tulsa?
+
+Rentar en Spokane cuesta 24% más que en Tulsa: la renta mediana pedida es de $1,350 al mes, frente a $1,086.
+
+### ¿En qué ciudad es más bajo el impuesto predial?
+
+En Spokane. Los dueños pagan cerca del 0.81% del valor de la casa al año, frente al 0.98% en Tulsa.
+
+### ¿Cuál es más grande, Spokane o Tulsa?
+
+Tulsa, con 416,209 habitantes en 2025. Spokane tiene 230,783.
+
+### ¿A qué distancia está Spokane de Tulsa?
+
+Unas 1,357 millas en línea recta.
+
+## Otras comparaciones
+
+- Albuquerque vs. Spokane
+- Anaheim vs. Spokane
+- Anchorage vs. Spokane
+- Aurora vs. Spokane
+- Bakersfield vs. Spokane
+- Bellevue vs. Spokane
+- Boise vs. Spokane
+- Chandler vs. Spokane
+- Chula Vista vs. Spokane
+- Colorado Springs vs. Spokane
+- Arlington vs. Tulsa
+- Atlanta vs. Tulsa
+- Austin vs. Tulsa
+- Baltimore vs. Tulsa
+- Baton Rouge vs. Tulsa
+- Broken Arrow vs. Tulsa
+- Cape Coral vs. Tulsa
+- Charlotte vs. Tulsa
+- Chesapeake vs. Tulsa
+- Corpus Christi vs. Tulsa
+La renta pedida es del 18 de diciembre de 2026. La población es del 1 de julio de 2025. Las demás cifras son oficiales y cubren 2020–2024.
+
+- View in English

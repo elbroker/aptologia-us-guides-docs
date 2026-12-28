@@ -1,0 +1,77 @@
+---
+title: "Informe de vivienda Hawthorne, NJ: precios, renta e ingreso"
+description: "En Hawthorne, NJ la vivienda típica vale $533,700, la renta mediana es $1,830 al mes y el hogar mediano gana $110,237 al año. El 69% de los hogares es"
+---
+
+# Informe de vivienda Hawthorne, NJ: precios, renta e ingreso
+
+*En Hawthorne, NJ la vivienda típica vale $533,700, la renta mediana es $1,830 al mes y el hogar mediano gana $110,237 al año. El 69% de los hogares es dueño de su vivienda.*
+
+Según Aptología, en Hawthorne, NJ la vivienda típica vale $533,700, la renta mediana es $1,830 al mes y el hogar mediano gana $110,237 al año. (https://www.aptologia.com/us/informe-de-vivienda/hawthorne-nj)
+
+## Informe de vivienda: Hawthorne, NJ
+
+En Hawthorne, NJ la vivienda típica vale $533,700, la renta mediana es $1,830 al mes y el hogar mediano gana $110,237 al año. El 69% de los hogares es dueño de su vivienda.
+
+| Mediana | Hawthorne | Nueva Jersey | EE. UU. |
+| --- | --- | --- | --- |
+| Valor de la vivienda | $533,700 | $454,400 | $332,700 |
+| Renta con servicios | $1,830 | $1,720 | $1,413 |
+| Renta, 1 recámara | $1,665 | $1,465 | $1,235 |
+| Renta, 2 recámaras | $1,988 | $1,804 | $1,407 |
+| Ingreso del hogar | $110,237 | $103,556 | $80,734 |
+| Predial al año | $10,000+ | $9,590 | $3,119 |
+| Dueños de su vivienda | 69.1% | 63.8% | 65.2% |
+| Habitantes | 19,628 | 9,343,809 | 334,922,499 |
+
+## Qué dicen las cifras
+
+- La vivienda vale más que en el 79% de los 6,663 lugares de EE. UU. con 5,000 habitantes o más; la renta es mayor que en el 75%.
+- Un año de renta mediana se lleva el 19.9% del ingreso mediano del hogar.
+- Comprar la vivienda típica con 20% de enganche pide $106,740 en efectivo y unos $160,045 de ingreso anual con una tasa de 7.21%.
+## Hawthorne en comparación
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Hawthorne, NJ | $533,700 | $1,830 | $110,237 |
+| Nueva Jersey | $454,400 | $1,720 | $103,556 |
+| Estados Unidos | $332,700 | $1,413 | $80,734 |
+
+## Lugares cerca de Hawthorne
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Prospect Park, NJ | $406,800 | $1,647 | $53,125 |
+| North Haledon, NJ | $547,600 | $2,369 | $125,313 |
+| Glen Rock, NJ | $856,900 | $1,930 | $215,096 |
+| Haledon, NJ | $396,400 | $1,750 | $95,870 |
+| Fair Lawn, NJ | $564,700 | $1,917 | $144,574 |
+| Ridgewood, NJ | $891,200 | $2,499 | $208,211 |
+| Midland Park, NJ | $607,200 | $1,853 | $146,841 |
+| Preakness, NJ | $617,700 | $1,918 | $133,205 |
+| Paterson, NJ | $360,100 | $1,548 | $55,997 |
+| Waldwick, NJ | $588,500 | $3,446 | $177,962 |
+| Elmwood Park, NJ | $483,700 | $2,074 | $101,740 |
+| Franklin Lakes, NJ | $1,264,000 | $3,230 | $235,795 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEngancheRentar o comprarPrecio frente al ingresoCosto de vidaLas más baratas de Nueva JerseyDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Cuánto vale una casa en Hawthorne, NJ?
+
+El valor mediano es $533,700 (Censo, 2020–2024).
+
+### ¿Cuánto cuesta la renta en Hawthorne, NJ?
+
+La renta mediana es $1,830 al mes, con servicios.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Informe de vivienda: Hawthorne, NJ. https://www.aptologia.com/us/informe-de-vivienda/hawthorne-nj

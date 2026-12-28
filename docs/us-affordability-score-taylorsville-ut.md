@@ -1,0 +1,58 @@
+---
+title: "Taylorsville, UT Affordability Score: 42 out of 100"
+description: "Taylorsville, UT has an Affordability Score of 42 out of 100: about average. The typical rent takes 20.6% of the typical income."
+---
+
+# Taylorsville, UT Affordability Score: 42 out of 100
+
+*Taylorsville, UT has an Affordability Score of 42 out of 100: about average. The typical rent takes 20.6% of the typical income.*
+
+According to Aptologia, taylorsville, UT has an Affordability Score of 42 out of 100: about average. (https://www.aptologia.com/us/affordability-score/taylorsville-ut)
+
+## How affordable is Taylorsville, UT?
+
+Taylorsville, UT has an Affordability Score of 42 out of 100: about average. The typical rent takes 20.6% of the typical income.
+
+| What we measure | Taylorsville, UT | Utah | U.S. | Points |
+| --- | --- | --- | --- | --- |
+| Rent as a share of income | 20.6% | 18.9% | 21.0% | 49 |
+| Home price in years of income | 5.0 | 5.1 | 4.1 | 23 |
+| Renters who spend 30% or more | 49.2% | 47.2% | 51.1% | 54 |
+| Score | 42 | 49 | 45 | 42 |
+
+Taylorsville, UT ranks number 3,991 of 6,441 cities in the country, from most to least affordable.
+
+## How the score works
+
+The score goes from 1 to 100; higher means housing weighs less on local incomes. It averages three parts, each compared with every U.S. city of 5,000 people or more: rent as a share of income, home price against income, and the share of renters who spend 30% or more of their income on rent.
+
+## Nearby cities
+
+| # | City | Score | Rent / income | Price / income |
+| --- | --- | --- | --- | --- |
+| 1 | South Jordan, UT | 57 | 17.8% | 4.9 |
+| 2 | Holladay, UT | 56 | 17.5% | 6.5 |
+| 3 | Murray, UT | 49 | 19.8% | 5.6 |
+| 4 | West Valley City, UT | 47 | 19.6% | 4.5 |
+| 5 | Millcreek, UT | 45 | 18.3% | 6.4 |
+| 6 | West Jordan, UT | 44 | 19.5% | 4.6 |
+| 7 | South Salt Lake, UT | 37 | 24.1% | 5.7 |
+| 8 | Midvale, UT | 22 | 25.5% | 5.8 |
+
+## Put this score on your page
+
+Copy this code. The image updates when the data does.
+
+<a href="https://www.aptologia.com/us/affordability-score/taylorsville-ut"><img src="https://www.aptologia.com/us/affordability-score/taylorsville-ut/badge.svg" alt="Taylorsville, UT: 42/100 – Aptologia" width="260" height="84"></a>
+
+## Related
+
+Utah: scoresHousing reportProperty tax calculatorEvery stateMethodologyDownload the data (CSV)
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey 2020–2024, tables B19013, B25064, B25077 and B25070.
+- Score calculated by Aptologia.
+## How to cite this
+
+Aptologia (December 2026). How affordable is Taylorsville, UT? https://www.aptologia.com/us/affordability-score/taylorsville-ut

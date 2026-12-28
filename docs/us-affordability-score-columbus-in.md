@@ -1,0 +1,58 @@
+---
+title: "Columbus, IN Affordability Score: 72 out of 100"
+description: "Columbus, IN has an Affordability Score of 72 out of 100: affordable. The typical rent takes 17.9% of the typical income."
+---
+
+# Columbus, IN Affordability Score: 72 out of 100
+
+*Columbus, IN has an Affordability Score of 72 out of 100: affordable. The typical rent takes 17.9% of the typical income.*
+
+According to Aptologia, columbus, IN has an Affordability Score of 72 out of 100: affordable. (https://www.aptologia.com/us/affordability-score/columbus-in)
+
+## How affordable is Columbus, IN?
+
+Columbus, IN has an Affordability Score of 72 out of 100: affordable. The typical rent takes 17.9% of the typical income.
+
+| What we measure | Columbus, IN | Indiana | U.S. | Points |
+| --- | --- | --- | --- | --- |
+| Rent as a share of income | 17.9% | 17.7% | 21.0% | 70 |
+| Home price in years of income | 3.2 | 3.0 | 4.1 | 70 |
+| Renters who spend 30% or more | 42.3% | 48.1% | 51.1% | 77 |
+| Score | 72 | 68 | 45 | 72 |
+
+Columbus, IN ranks number 1,229 of 6,441 cities in the country, from most to least affordable.
+
+## How the score works
+
+The score goes from 1 to 100; higher means housing weighs less on local incomes. It averages three parts, each compared with every U.S. city of 5,000 people or more: rent as a share of income, home price against income, and the share of renters who spend 30% or more of their income on rent.
+
+## Nearby cities
+
+| # | City | Score | Rent / income | Price / income |
+| --- | --- | --- | --- | --- |
+| 1 | New Whiteland, IN | 83 | 19.6% | 2.4 |
+| 2 | Seymour, IN | 81 | 18.8% | 2.5 |
+| 3 | Greensburg, IN | 80 | 16.5% | 3.1 |
+| 4 | Whiteland, IN | 79 | 20.6% | 2.4 |
+| 5 | Franklin, IN | 74 | 17.3% | 2.8 |
+| 6 | Shelbyville, IN | 65 | 21.5% | 3.1 |
+| 7 | North Vernon, IN | 51 | 21.9% | 2.5 |
+| 8 | Bargersville, IN | 48 | 14.5% | 3.8 |
+
+## Put this score on your page
+
+Copy this code. The image updates when the data does.
+
+<a href="https://www.aptologia.com/us/affordability-score/columbus-in"><img src="https://www.aptologia.com/us/affordability-score/columbus-in/badge.svg" alt="Columbus, IN: 72/100 – Aptologia" width="260" height="84"></a>
+
+## Related
+
+Indiana: scoresHousing reportProperty tax calculatorEvery stateMethodologyDownload the data (CSV)
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey 2020–2024, tables B19013, B25064, B25077 and B25070.
+- Score calculated by Aptologia.
+## How to cite this
+
+Aptologia (December 2026). How affordable is Columbus, IN? https://www.aptologia.com/us/affordability-score/columbus-in

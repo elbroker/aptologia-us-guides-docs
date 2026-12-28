@@ -1,0 +1,120 @@
+---
+title: "Costo de vida: Durham, NC vs. Laredo, TX, renta, casas e impuestos"
+description: "Rentar en Durham cuesta 13% más que en Laredo: la renta mediana pedida es de $1,669 al mes, frente a $1,475. Una casa típica vale $392,800 en Durham y"
+---
+
+# Costo de vida: Durham, NC vs. Laredo, TX, renta, casas e impuestos
+
+*Rentar en Durham cuesta 13% más que en Laredo: la renta mediana pedida es de $1,669 al mes, frente a $1,475. Una casa típica vale $392,800 en Durham y $193,500 en Laredo.*
+
+Según Aptología, rentar en Durham cuesta 13% más que en Laredo: la renta mediana pedida es de $1,669 al mes, frente a $1,475. (https://www.aptologia.com/us/comparar/durham-nc-vs-laredo-tx)
+
+Estados Unidos · Comparar ciudades
+
+## Durham o Laredo: comparación
+
+Rentar en Durham cuesta 13% más que en Laredo: la renta mediana pedida es de $1,669 al mes, frente a $1,475. Una casa típica vale $392,800 en Durham y $193,500 en Laredo.
+
+2,728 en renta en Durham, NC hoy · mediana $1,621/mes
+
+- Apartamento de 2 recámaras · $1,050/mes
+- Apartamento de 1 recámara · $1,150/mes
+- Apartamento de 1 recámara · $1,225/mes
+Ver todas en Durham, NC →
+
+1,061 en renta en Laredo, TX hoy · mediana $1,450/mes
+
+- Casa de 1 recámara · $850/mes
+- Apartamento de 2 recámaras · $890/mes
+- Apartamento de 2 recámaras · $900/mes
+Ver todas en Laredo, TX →
+
+|  | Durham | Laredo |
+| --- | --- | --- |
+| Habitantes (2025) | 305,561 | 269,515 |
+| Cambio desde 2020 | +8.5% | +5.5% |
+| Renta mediana pedida | $1,669 | $1,475 |
+| Renta típica que se paga | $1,508 | $1,030 |
+| Renta que se paga, 2 recámaras | $1,524 | $1,010 |
+| Valor de la casa | $392,800 | $193,500 |
+| Ingreso del hogar | $81,619 | $63,915 |
+| Predial al año | $3,263 | $3,531 |
+| Predial sobre el valor de la casa | 0.83% | 1.82% |
+| Viven en casa propia | 52% | 64% |
+| Viaje al trabajo, ida | 22 min | 22 min |
+| Edad mediana | 35.1 | 29.9 |
+
+La renta pedida es la de hoy en 2,115 viviendas de Durham y 690 de Laredo. La renta típica es la que pagan todos los inquilinos, también los que llegaron hace años, en 2020–2024.
+
+## Cuánto hay que ganar en cada ciudad
+
+| Ingreso al año | Durham | Laredo |
+| --- | --- | --- |
+| Para rentar | $66,800 | $59,000 |
+| Para comprar una casa típica | $96,800 | $54,500 |
+
+Para rentar: el 30% del ingreso va a la renta. Para comprar: 20% de enganche, préstamo a 30 años al 6.5%, predial incluido, y el 28% del ingreso para la cuota. El seguro va aparte.
+
+## Viviendas en las dos ciudades
+
+- Rentar en Durham
+- Casas en venta en Durham
+- Rentar en Laredo
+- Casas en venta en Laredo
+Buscar mi apartamentoTe buscamos apartamento en Laredo y confirmamos que siga disponible.
+
+## Mudarse entre estas ciudades
+
+- Mudarse de Durham, NC a Laredo, TX
+- Mudarse de Laredo, TX a Durham, NC
+## Más de cada ciudad
+
+- Costo de vida en Durham
+- Impuesto predial en Durham
+- Población de Durham
+- Costo de vida en Laredo
+- Impuesto predial en Laredo
+- Población de Laredo
+## Preguntas
+
+### ¿Dónde es más barato rentar, en Durham o en Laredo?
+
+Rentar en Durham cuesta 13% más que en Laredo: la renta mediana pedida es de $1,669 al mes, frente a $1,475.
+
+### ¿En qué ciudad es más bajo el impuesto predial?
+
+En Durham. Los dueños pagan cerca del 0.83% del valor de la casa al año, frente al 1.82% en Laredo.
+
+### ¿Cuál es más grande, Durham o Laredo?
+
+Durham, con 305,561 habitantes en 2025. Laredo tiene 269,515.
+
+### ¿A qué distancia está Durham de Laredo?
+
+Unas 1,338 millas en línea recta.
+
+## Otras comparaciones
+
+- Arlington vs. Durham
+- Atlanta vs. Durham
+- Austin vs. Durham
+- Baltimore vs. Durham
+- Baton Rouge vs. Durham
+- Cape Coral vs. Durham
+- Cary vs. Durham
+- Charlotte vs. Durham
+- Chesapeake vs. Durham
+- Concord vs. Durham
+- Abilene vs. Laredo
+- Allen vs. Laredo
+- Amarillo vs. Laredo
+- Arlington vs. Laredo
+- Atlanta vs. Laredo
+- Austin vs. Laredo
+- Baltimore vs. Laredo
+- Baton Rouge vs. Laredo
+- Beaumont vs. Laredo
+- Brownsville vs. Laredo
+La renta pedida es del 18 de diciembre de 2026. La población es del 1 de julio de 2025. Las demás cifras son oficiales y cubren 2020–2024.
+
+- View in English

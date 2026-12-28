@@ -1,0 +1,120 @@
+---
+title: "Costo de vida: Providence, RI vs. Tulsa, OK, renta, casas e impuestos"
+description: "Rentar en Providence cuesta 84% más que en Tulsa: la renta mediana pedida es de $2,000 al mes, frente a $1,086. Una casa típica vale $362,200 en Provi"
+---
+
+# Costo de vida: Providence, RI vs. Tulsa, OK, renta, casas e impuestos
+
+*Rentar en Providence cuesta 84% más que en Tulsa: la renta mediana pedida es de $2,000 al mes, frente a $1,086. Una casa típica vale $362,200 en Providence y $205,300 en Tulsa.*
+
+Según Aptología, rentar en Providence cuesta 84% más que en Tulsa: la renta mediana pedida es de $2,000 al mes, frente a $1,086. ([Aptología](https://www.aptologia.com/us/comparar/providence-ri-vs-tulsa-ok))
+
+Estados Unidos · Comparar ciudades
+
+## Providence o Tulsa: comparación
+
+Rentar en Providence cuesta 84% más que en Tulsa: la renta mediana pedida es de $2,000 al mes, frente a $1,086. Una casa típica vale $362,200 en Providence y $205,300 en Tulsa.
+
+2,200 en renta en Providence, RI hoy · mediana $2,150/mes
+
+- Apartamento de 1 recámara · $1,500/mes
+- Apartamento de 2 recámaras · $1,500/mes
+- Apartamento de 1 recámara · $1,650/mes
+Ver todas en Providence, RI →
+
+2,316 en renta en Tulsa, OK hoy · mediana $1,120/mes
+
+- Apartamento de 1 recámara · $795/mes
+- Apartamento de 2 recámaras · $819/mes
+- Apartamento de 1 recámara · $850/mes
+Ver todas en Tulsa, OK →
+
+|  | Providence | Tulsa |
+| --- | --- | --- |
+| Habitantes (2025) | 195,310 | 416,209 |
+| Cambio desde 2020 | +2.4% | +0.6% |
+| Renta mediana pedida | $2,000 | $1,086 |
+| Renta típica que se paga | $1,408 | $1,052 |
+| Renta que se paga, 2 recámaras | $1,453 | $1,102 |
+| Valor de la casa | $362,200 | $205,300 |
+| Ingreso del hogar | $68,119 | $59,838 |
+| Predial al año | $4,418 | $2,005 |
+| Predial sobre el valor de la casa | 1.22% | 0.98% |
+| Viven en casa propia | 41% | 52% |
+| Viaje al trabajo, ida | 25 min | 19 min |
+| Edad mediana | 32.8 | 35.6 |
+
+La renta pedida es la de hoy en 1,069 viviendas de Providence y 1,822 de Tulsa. La renta típica es la que pagan todos los inquilinos, también los que llegaron hace años, en 2020–2024.
+
+## Cuánto hay que ganar en cada ciudad
+
+| Ingreso al año | Providence | Tulsa |
+| --- | --- | --- |
+| Para rentar | $80,000 | $43,400 |
+| Para comprar una casa típica | $94,300 | $51,700 |
+
+Para rentar: el 30% del ingreso va a la renta. Para comprar: 20% de enganche, préstamo a 30 años al 6.5%, predial incluido, y el 28% del ingreso para la cuota. El seguro va aparte.
+
+## Viviendas en las dos ciudades
+
+- Rentar en Providence
+- Casas en venta en Providence
+- Rentar en Tulsa
+- Casas en venta en Tulsa
+Buscar mi apartamentoTe buscamos apartamento en Tulsa y confirmamos que siga disponible.
+
+## Mudarse entre estas ciudades
+
+- Mudarse de Providence, RI a Tulsa, OK
+- Mudarse de Tulsa, OK a Providence, RI
+## Más de cada ciudad
+
+- Costo de vida en Providence
+- Impuesto predial en Providence
+- Población de Providence
+- Costo de vida en Tulsa
+- Impuesto predial en Tulsa
+- Población de Tulsa
+## Preguntas
+
+### ¿Dónde es más barato rentar, en Providence o en Tulsa?
+
+Rentar en Providence cuesta 84% más que en Tulsa: la renta mediana pedida es de $2,000 al mes, frente a $1,086.
+
+### ¿En qué ciudad es más bajo el impuesto predial?
+
+En Tulsa. Los dueños pagan cerca del 0.98% del valor de la casa al año, frente al 1.22% en Providence.
+
+### ¿Cuál es más grande, Providence o Tulsa?
+
+Tulsa, con 416,209 habitantes en 2025. Providence tiene 195,310.
+
+### ¿A qué distancia está Providence de Tulsa?
+
+Unas 1,367 millas en línea recta.
+
+## Otras comparaciones
+
+- Providence vs. Worcester
+- Providence vs. Yonkers
+- Providence vs. Springfield
+- Providence vs. Syracuse
+- Providence vs. Stamford
+- Providence vs. Waterbury
+- Providence vs. Quincy
+- Providence vs. Reading
+- Providence vs. Trenton
+- Cranston vs. Providence
+- Arlington vs. Tulsa
+- Atlanta vs. Tulsa
+- Austin vs. Tulsa
+- Baltimore vs. Tulsa
+- Baton Rouge vs. Tulsa
+- Broken Arrow vs. Tulsa
+- Cape Coral vs. Tulsa
+- Charlotte vs. Tulsa
+- Chesapeake vs. Tulsa
+- Corpus Christi vs. Tulsa
+La renta pedida es del 18 de diciembre de 2026. La población es del 1 de julio de 2025. Las demás cifras son oficiales y cubren 2020–2024.
+
+- View in English

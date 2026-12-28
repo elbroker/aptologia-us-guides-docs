@@ -1,0 +1,74 @@
+---
+title: "$40,000 al año en Aurora, IL: qué renta y qué casa pagas"
+description: "Con $40,000 al año en Aurora, IL puedes pagar hasta $1,000 de renta; la mediana es $1,596. Podrías comprar una casa de unos $127,244, y la típica vale"
+---
+
+# $40,000 al año en Aurora, IL: qué renta y qué casa pagas
+
+*Con $40,000 al año en Aurora, IL puedes pagar hasta $1,000 de renta; la mediana es $1,596. Podrías comprar una casa de unos $127,244, y la típica vale $274,800.*
+
+Según Aptología, con $40,000 al año en Aurora, IL puedes pagar hasta $1,000 de renta; la mediana es $1,596. ([Aptología](https://www.aptologia.com/us/cuanta-casa-puedo-comprar/40000/aurora-il))
+
+## ¿Se puede vivir en Aurora, IL con $40,000 al año?
+
+Con $40,000 al año en Aurora, IL puedes pagar hasta $1,000 de renta; la mediana es $1,596. Podrías comprar una casa de unos $127,244, y la típica vale $274,800.
+
+## Rentar
+
+| Tamaño | Renta mediana | Parte de tu ingreso |
+| --- | --- | --- |
+| 1 recámara | $1,274 | 38% |
+| 2 recámaras | $1,608 | 48% |
+| Todos los tamaños | $1,596 | 48% |
+
+## Comprar
+
+| Con 20% de enganche |  |
+| --- | --- |
+| Pago que aguantas (28%) | $933 |
+| Pago de la vivienda típica | $2,016 |
+| Casa que te alcanza | $127,244 |
+| Ingreso para la vivienda típica | $86,385 |
+
+Para comprar la vivienda típica con este sueldo haría falta cerca del 78% de enganche ($214,250).
+
+$40,000 al año son $19.23 por hora a tiempo completo. El hogar mediano en Aurora, IL gana $93,633.
+
+## Otros sueldos aquí
+
+| Sueldo | Renta al 30% | Casa que te alcanza |
+| --- | --- | --- |
+| $40,000 | $1,000 | $127,244 |
+| $50,000 | $1,250 | $159,055 |
+| $60,000 | $1,500 | $190,866 |
+| $70,000 | $1,750 | $222,677 |
+| $75,000 | $1,875 | $238,583 |
+| $80,000 | $2,000 | $254,488 |
+| $90,000 | $2,250 | $286,299 |
+| $100,000 | $2,500 | $318,110 |
+| $120,000 | $3,000 | $381,732 |
+| $150,000 | $3,750 | $477,165 |
+| $200,000 | $5,000 | $636,221 |
+| $250,000 | $6,250 | $795,276 |
+
+## $40,000 en ciudades grandes cercanas
+
+Naperville, ILJoliet, ILElgin, ILChicago, ILRockford, ILMilwaukee, WIPeoria, ILMadison, WISouth Bend, INDavenport, IA
+
+## Relacionado
+
+Ingreso para rentarSalario por hora para rentarIngreso para comprarRentar o comprarInforme de vivienda$40,000 en todo el paísPago de hipoteca por montoCalculadora con tus númerosDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Es buen sueldo $40,000 en Aurora, IL?
+
+No para la renta mediana con un solo sueldo: $1,596 se llevarían el 48% del ingreso.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Se puede vivir en Aurora, IL con $40,000 al año? https://www.aptologia.com/us/cuanta-casa-puedo-comprar/40000/aurora-il

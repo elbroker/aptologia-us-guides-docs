@@ -1,0 +1,74 @@
+---
+title: "$40,000 al año en Green Bay, WI: qué renta y qué casa pagas"
+description: "Con $40,000 al año en Green Bay, WI puedes pagar hasta $1,000 de renta; la mediana es $932. Podrías comprar una casa de unos $139,458, y la típica val"
+---
+
+# $40,000 al año en Green Bay, WI: qué renta y qué casa pagas
+
+*Con $40,000 al año en Green Bay, WI puedes pagar hasta $1,000 de renta; la mediana es $932. Podrías comprar una casa de unos $139,458, y la típica vale $207,200.*
+
+Según Aptología, con $40,000 al año en Green Bay, WI puedes pagar hasta $1,000 de renta; la mediana es $932. (https://www.aptologia.com/us/cuanta-casa-puedo-comprar/40000/green-bay-wi)
+
+## ¿Se puede vivir en Green Bay, WI con $40,000 al año?
+
+Con $40,000 al año en Green Bay, WI puedes pagar hasta $1,000 de renta; la mediana es $932. Podrías comprar una casa de unos $139,458, y la típica vale $207,200.
+
+## Rentar
+
+| Tamaño | Renta mediana | Parte de tu ingreso |
+| --- | --- | --- |
+| 1 recámara | $766 | 23% |
+| 2 recámaras | $1,022 | 31% |
+| Todos los tamaños | $932 | 28% |
+
+## Comprar
+
+| Con 20% de enganche |  |
+| --- | --- |
+| Pago que aguantas (28%) | $933 |
+| Pago de la vivienda típica | $1,387 |
+| Casa que te alcanza | $139,458 |
+| Ingreso para la vivienda típica | $59,430 |
+
+Para comprar la vivienda típica con este sueldo haría falta cerca del 52% de enganche ($108,164).
+
+$40,000 al año son $19.23 por hora a tiempo completo. El hogar mediano en Green Bay, WI gana $66,206.
+
+## Otros sueldos aquí
+
+| Sueldo | Renta al 30% | Casa que te alcanza |
+| --- | --- | --- |
+| $40,000 | $1,000 | $139,458 |
+| $50,000 | $1,250 | $174,323 |
+| $60,000 | $1,500 | $209,188 |
+| $70,000 | $1,750 | $244,052 |
+| $75,000 | $1,875 | $261,484 |
+| $80,000 | $2,000 | $278,917 |
+| $90,000 | $2,250 | $313,781 |
+| $100,000 | $2,500 | $348,646 |
+| $120,000 | $3,000 | $418,375 |
+| $150,000 | $3,750 | $522,969 |
+| $200,000 | $5,000 | $697,292 |
+| $250,000 | $6,250 | $871,615 |
+
+## $40,000 en ciudades grandes cercanas
+
+Milwaukee, WIMadison, WIRockford, ILElgin, ILChicago, ILNaperville, ILAurora, ILGrand Rapids, MIJoliet, ILSouth Bend, IN
+
+## Relacionado
+
+Ingreso para rentarSalario por hora para rentarIngreso para comprarRentar o comprarInforme de vivienda$40,000 en todo el paísPago de hipoteca por montoCalculadora con tus númerosDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Es buen sueldo $40,000 en Green Bay, WI?
+
+Alcanza para la renta mediana de $932 sin pasar del 30% del ingreso, pero no para la vivienda típica con 20% de enganche.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Se puede vivir en Green Bay, WI con $40,000 al año? https://www.aptologia.com/us/cuanta-casa-puedo-comprar/40000/green-bay-wi

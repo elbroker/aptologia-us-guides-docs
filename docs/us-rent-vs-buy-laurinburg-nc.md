@@ -1,0 +1,84 @@
+---
+title: "Rent vs. Buy in Laurinburg, NC: $774 or $846 a Month"
+description: "Renting is cheaper month to month in Laurinburg, NC: the median rent is $774, against $846 for the mortgage and property tax on the typical home, $72 "
+---
+
+# Rent vs. Buy in Laurinburg, NC: $774 or $846 a Month
+
+*Renting is cheaper month to month in Laurinburg, NC: the median rent is $774, against $846 for the mortgage and property tax on the typical home, $72 more.*
+
+According to Aptologia, renting is cheaper month to month in Laurinburg, NC: the median rent is $774, against $846 for the mortgage and property tax on the typical home, $72 more. (https://www.aptologia.com/us/rent-vs-buy/laurinburg-nc)
+
+## Is it cheaper to rent or buy in Laurinburg, NC?
+
+Renting is cheaper month to month in Laurinburg, NC: the median rent is $774, against $846 for the mortgage and property tax on the typical home, $72 more.
+
+## What owning costs a month
+
+| Item | A month |
+| --- | --- |
+| Principal and interest | $729 |
+| Property tax | $116 |
+| Total before insurance | $846 |
+| Of which interest in the first year | $645 |
+
+Typical home of $134,200, 20% down ($26,840), 30 years at 7.21%. Insurance, repairs and HOA fees are extra.
+
+The typical owned home is usually bigger than the typical rental, so this compares what people pay, not two identical homes.
+
+## At other mortgage rates
+
+| Rate | Buying a month | Against rent |
+| --- | --- | --- |
+| 4% | $629 | −$145 |
+| 5% | $693 | −$81 |
+| 6% | $760 | −$14 |
+| 7% | $831 | +$57 |
+| 8% | $904 | +$130 |
+
+## Laurinburg compared
+
+| Place | Rent | Buying | Years of rent in the price |
+| --- | --- | --- | --- |
+| Laurinburg, NC | $774 | $846 | 14.4 |
+| North Carolina | $1,228 | $1,728 | 19.6 |
+| United States | $1,413 | $2,068 | 19.6 |
+
+## Places near Laurinburg
+
+| Place | Rent | Buying | Years of rent in the price |
+| --- | --- | --- | --- |
+| Bennettsville, SC | $671 | $552 | 11.4 |
+| Hamlet, NC | $640 | $705 | 14.7 |
+| Rockingham, NC | $659 | $916 | 19.1 |
+| Dillon, SC | $630 | $671 | 15.3 |
+| Aberdeen, NC | $1,244 | $1,884 | 21.1 |
+| Lumberton, NC | $866 | $952 | 14.7 |
+| Pinehurst, NC | $1,664 | $2,841 | 23.9 |
+| Southern Pines, NC | $1,354 | $2,685 | 27.8 |
+| Hope Mills, NC | $1,141 | $1,212 | 13.9 |
+| Whispering Pines, NC | $2,336 | $2,789 | 16.6 |
+| Fayetteville, NC | $1,250 | $1,181 | 12.5 |
+| Darlington, SC | $840 | $1,011 | 17.1 |
+
+## Related
+
+Income needed to buyIncome needed to rentHourly wage to rentDown paymentPrice-to-income ratioHousing reportCost of livingCheapest cities in North CarolinaU.S. housing data
+
+## Frequently asked questions
+
+### What is the price-to-rent ratio in Laurinburg, NC?
+
+14.4: the typical home costs 14.4 years of median rent.
+
+### When does buying make sense?
+
+When you plan to stay long enough to recover closing and selling costs, and you have cash left after the down payment. The longer you stay, the more of each payment goes to your own equity.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+## How to cite this
+
+Aptologia (December 2026). Is it cheaper to rent or buy in Laurinburg, NC? https://www.aptologia.com/us/rent-vs-buy/laurinburg-nc

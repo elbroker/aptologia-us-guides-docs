@@ -1,0 +1,85 @@
+---
+title: "Enganche de una casa en Florham Park, NJ: de $27,699 a $158,280"
+description: "El enganche del 20% para la vivienda típica en Florham Park, NJ es de $158,280. Con el mínimo del 3.5% de un préstamo FHA son $27,699. La vivienda típ"
+---
+
+# Enganche de una casa en Florham Park, NJ: de $27,699 a $158,280
+
+*El enganche del 20% para la vivienda típica en Florham Park, NJ es de $158,280. Con el mínimo del 3.5% de un préstamo FHA son $27,699. La vivienda típica vale $791,400.*
+
+Según Aptología, el enganche del 20% para la vivienda típica en Florham Park, NJ es de $158,280. ([Aptología](https://www.aptologia.com/us/enganche-para-casa/florham-park-nj))
+
+## ¿Cuánto es el enganche de una casa en Florham Park, NJ?
+
+El enganche del 20% para la vivienda típica en Florham Park, NJ es de $158,280. Con el mínimo del 3.5% de un préstamo FHA son $27,699. La vivienda típica vale $791,400.
+
+## Enganche y años para ahorrarlo
+
+| Enganche | Efectivo | Préstamo | Años ahorrando 10% |
+| --- | --- | --- | --- |
+| 3% | $23,742 | $767,658 | 1.5 |
+| 3.5% | $27,699 | $763,701 | 1.7 |
+| 5% | $39,570 | $751,830 | 2.5 |
+| 10% | $79,140 | $712,260 | 5.0 |
+| 15% | $118,710 | $672,690 | 7.5 |
+| 20% | $158,280 | $633,120 | 10.0 |
+| 25% | $197,850 | $593,550 | 12.5 |
+
+Años que tarda un hogar con el ingreso mediano ($158,696) si ahorra el 10% antes de impuestos, sin intereses. Los gastos de cierre van aparte.
+
+## Cómo cambia el pago mensual
+
+| Enganche | Capital e intereses | Intereses en 30 años |
+| --- | --- | --- |
+| 3.5% | $5,189 | $1,104,369 |
+| 10% | $4,840 | $1,029,981 |
+| 20% | $4,302 | $915,539 |
+| 30% | $3,764 | $801,097 |
+
+## Florham Park en comparación
+
+| Lugar | Vivienda típica | 3.5% | 20% |
+| --- | --- | --- | --- |
+| Florham Park, NJ | $791,400 | $27,699 | $158,280 |
+| Nueva Jersey | $454,400 | $15,904 | $90,880 |
+| Estados Unidos | $332,700 | $11,645 | $66,540 |
+
+## Lugares cerca de Florham Park
+
+| Lugar | Vivienda típica | 3.5% | 20% |
+| --- | --- | --- | --- |
+| Madison, NJ | $943,200 | $33,012 | $188,640 |
+| Chatham, NJ | $984,900 | $34,472 | $196,980 |
+| Whippany, NJ | $615,400 | $21,539 | $123,080 |
+| Short Hills, NJ | $1,674,100 | $58,594 | $334,820 |
+| Summit, NJ | $994,500 | $34,808 | $198,900 |
+| Troy Hills, NJ | $650,500 | $22,768 | $130,100 |
+| Morristown, NJ | $567,600 | $19,866 | $113,520 |
+| Roseland, NJ | $665,700 | $23,300 | $133,140 |
+| Parsippany, NJ | $555,400 | $19,439 | $111,080 |
+| New Providence, NJ | $769,900 | $26,947 | $153,980 |
+| Morris Plains, NJ | $643,300 | $22,516 | $128,660 |
+| Pine Brook, NJ | $767,200 | $26,852 | $153,440 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarRentar o comprarPrecio frente al ingresoInforme de viviendaCosto de vidaLas más baratas de Nueva JerseyDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Necesito el 20% de enganche?
+
+No. Los préstamos FHA aceptan 3.5% con un puntaje de crédito de 580 o más, y algunos convencionales aceptan 3%. Con menos del 20% la mayoría suma un seguro hipotecario.
+
+### ¿Cuánto se tarda en ahorrar el 20% en Florham Park, NJ?
+
+Unos 10.0 años si el hogar mediano ahorra el 10% de su ingreso.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+- Departamento de Vivienda de EE. UU. (HUD): enganche mínimo FHA de 3.5%.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Cuánto es el enganche de una casa en Florham Park, NJ? https://www.aptologia.com/us/enganche-para-casa/florham-park-nj

@@ -1,0 +1,147 @@
+---
+title: "Eunice, LA Housing Statistics (2027): Rent, Prices, Owners"
+description: "In Eunice, LA, the typical household earns $35,436 a year, the typical rent is $799 a month and the typical home is worth $122,000."
+---
+
+# Eunice, LA Housing Statistics (2027): Rent, Prices, Owners
+
+*In Eunice, LA, the typical household earns $35,436 a year, the typical rent is $799 a month and the typical home is worth $122,000.*
+
+According to Aptologia, in Eunice, LA, the typical household earns $35,436 a year, the typical rent is $799 a month and the typical home is worth $122,000. (https://www.aptologia.com/us/housing-statistics/eunice-la)
+
+## Housing statistics for Eunice, LA
+
+In Eunice, LA, the typical household earns $35,436 a year, the typical rent is $799 a month and the typical home is worth $122,000.
+
+Population: 9,239.
+
+## Rent statistics
+
+- 59.5% of renters in Eunice, LA spend 30% or more of their income on rent.
+- 29.3% of renters in Eunice, LA hand over half or more of their income in rent.
+- Renting a one-bedroom alone in Eunice, LA costs $2,100 more a year than splitting a two-bedroom with a roommate.
+- It takes $23,640 a year to rent a typical one-bedroom alone in Eunice, LA without passing 30% of income.
+- 0.0% of rented homes in Eunice, LA cost $2,000 a month or more.
+- Moving from a one-bedroom to a two-bedroom in Eunice, LA costs $2,892 more a year.
+- At the typical household income in Eunice, LA, it takes 46.9 hours of work a month to pay the typical rent.
+- Ten years of typical rent in Eunice, LA add up to $95,880, or 79% of the value of the typical home.
+- A single worker earning $50,000 in Eunice, LA has $2,638 a month left after federal and state taxes and the typical rent.
+- A single worker earning $100,000 in Eunice, LA has $5,581 a month left after federal and state taxes and the typical rent.
+| Figure | Eunice, LA | Louisiana | U.S. |
+| --- | --- | --- | --- |
+| Renters who spend 30% or more of income on rent | 59.5% | 54.8% | 51.1% |
+| Renters who spend half their income on rent | 29.3% | 30.0% | 25.9% |
+| The cost of living alone | $2,100 | $4,566 | $6,378 |
+| The salary you need to rent alone | $23,640 | $36,320 | $49,400 |
+| Rentals that cost $2,000 or more | 0.0% | 5.5% | 24.3% |
+| The price of an extra bedroom | $2,892 | $1,764 | $2,064 |
+| Hours of work to pay the rent | 46.9 hours | 36.4 hours | 36.4 hours |
+| What ten years of rent add up to | $95,880 | $127,680 | $169,560 |
+| What is left of $50,000 after taxes and rent | $2,638 | $2,373 | – |
+| What is left of $100,000 after taxes and rent | $5,581 | $5,316 | – |
+
+## Home buying statistics
+
+- The typical household in Eunice, LA earns $6,304 a year more than it needs to buy the typical home.
+- Owning the typical home in Eunice, LA costs $119 a month less than paying the typical rent.
+- A typical household in Eunice, LA that saves 10% of its income needs 6.9 years to put 20% down on the typical home.
+- At today's average rate, the payment on the typical home in Eunice, LA is $270 a month higher than at the record-low rate of January 2021.
+- The typical home in Eunice, LA costs 3.4 times the typical household income.
+- The typical home in Eunice, LA costs 12.7 times a year of typical rent.
+- Buying the typical home in Eunice, LA with a 30-year loan means paying $141,137 in interest alone.
+- 0.6% of owner-occupied homes in Eunice, LA are worth $1 million or more.
+- 84.2% of owner-occupied homes in Eunice, LA are worth less than $200,000.
+| Figure | Eunice, LA | Louisiana | U.S. |
+| --- | --- | --- | --- |
+| The income gap to buy a home | −$6,304 | −$6,106 | $7,911 |
+| Mortgage payment vs. rent | −$119 | $211 | $655 |
+| Years to save a down payment | 6.9 years | 7.1 years | 8.2 years |
+| What higher mortgage rates cost | $270 | $479 | $736 |
+| Home prices measured in years of income | 3.4 | 3.6 | 4.1 |
+| Price-to-rent ratio | 12.7 | 17.0 | 19.6 |
+| Interest paid on a 30-year mortgage | $141,137 | $250,460 | $384,887 |
+| Million-dollar homes | 0.6% | 1.5% | 7.1% |
+| Homes worth less than $200,000 | 84.2% | 45.3% | 27.2% |
+
+## Homeownership statistics
+
+- 49.6% of households in Eunice, LA rent their home.
+- 65.4% of homeowners in Eunice, LA have no mortgage.
+- 25.9% of households in Eunice, LA have lived in the same home since before 2000.
+- The typical household in Eunice, LA works 1.5 days a year just to pay the typical property tax bill of $199.
+| Figure | Eunice, LA | Louisiana | U.S. |
+| --- | --- | --- | --- |
+| Households that rent their home | 49.6% | 32.6% | 34.8% |
+| Owners without a mortgage | 65.4% | 47.8% | 39.4% |
+| Households in the same home since before 2000 | 25.9% | 21.8% | 19.1% |
+| Work days it takes to pay property tax | 1.5 days | 5.0 days | 10.0 days |
+
+## Housing supply statistics
+
+- 0.0% of homes in Eunice, LA were built in 2020 or later.
+- 22.9% of homes in Eunice, LA were built before 1960.
+- 6.1% of homes in Eunice, LA sit empty without being for rent, for sale or a vacation place.
+- 74.1% of homes in Eunice, LA are detached houses.
+- 8.5% of homes in Eunice, LA have four or more bedrooms.
+| Figure | Eunice, LA | Louisiana | U.S. |
+| --- | --- | --- | --- |
+| Homes built since 2020 | 0.0% | 1.8% | 2.0% |
+| Homes built before 1960 | 22.9% | 18.2% | 25.6% |
+| Homes sitting empty | 6.1% | 8.2% | 3.7% |
+| Homes that are detached houses | 74.1% | 65.3% | 61.3% |
+| Homes with four or more bedrooms | 8.5% | 18.3% | 22.5% |
+
+## Commuting statistics
+
+- The average commuter living in Eunice, LA spends 8.0 full days a year going to and from work.
+- 11.4% of commuters living in Eunice, LA travel an hour or more each way to work.
+- 4.6% of workers living in Eunice, LA work from home.
+- 12.6% of households in Eunice, LA have no car.
+| Figure | Eunice, LA | Louisiana | U.S. |
+| --- | --- | --- | --- |
+| Days a year spent commuting | 8.0 days | 8.7 days | 8.7 days |
+| Workers who travel an hour or more | 11.4% | 8.0% | 8.6% |
+| People who work from home | 4.6% | 8.1% | 15.1% |
+| Households without a car | 12.6% | 8.4% | 8.4% |
+
+## Nearby cities
+
+| City | Typical income | Typical rent | Typical home |
+| --- | --- | --- | --- |
+| Ville Platte, LA | $28,361 | $656 | $101,200 |
+| Crowley, LA | $28,642 | $594 | $144,900 |
+| Rayne, LA | $42,151 | $828 | $156,500 |
+| Opelousas, LA | $32,964 | $717 | $105,100 |
+| Jennings, LA | $48,558 | $881 | $136,700 |
+| Carencro, LA | $63,401 | $944 | $214,800 |
+| Scott, LA | $56,299 | $1,052 | $170,300 |
+| Oakdale, LA | $42,540 | $873 | $98,700 |
+| Lafayette, LA | $61,915 | $1,100 | $257,000 |
+| Breaux Bridge, LA | $47,806 | $891 | $175,900 |
+| Broussard, LA | $116,179 | $1,010 | $310,200 |
+| Youngsville, LA | $105,876 | $1,278 | $287,700 |
+
+## Download the data
+
+All these figures for Louisiana in one CSV file
+
+You can republish these figures and charts if you credit Aptologia with a link to this page.
+
+## Related
+
+Rent statistics: LouisianaHome buying statistics: LouisianaHomeownership statistics: LouisianaHousing supply statistics: LouisianaCommuting statistics: LouisianaSt. Landry Parish, LALouisianaUnited StatesMonthly housing reportAll studies
+
+## Frequently asked questions
+
+### Can I use these figures in an article?
+
+You can republish these figures and charts if you credit Aptologia with a link to this page.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey 2020–2024, five-year estimates.
+- Freddie Mac, Primary Mortgage Market Survey: 7.21% average 30-year rate on December 24, 2026.
+- Internal Revenue Service, Social Security Administration and state tax departments: 2027 rules, or 2026 where a state has not published the new ones.
+## How to cite this
+
+Aptologia (December 2026). Housing statistics for Eunice, LA. https://www.aptologia.com/us/housing-statistics/eunice-la

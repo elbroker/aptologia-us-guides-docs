@@ -1,0 +1,112 @@
+---
+title: "Costo de vida: San Bernardino, CA vs. Vista, CA, renta, casas e impuestos"
+description: "Rentar en Vista cuesta 46% más que en San Bernardino: la renta mediana pedida es de $2,595 al mes, frente a $1,775. Una casa típica vale $762,400 en V"
+---
+
+# Costo de vida: San Bernardino, CA vs. Vista, CA, renta, casas e impuestos
+
+*Rentar en Vista cuesta 46% más que en San Bernardino: la renta mediana pedida es de $2,595 al mes, frente a $1,775. Una casa típica vale $762,400 en Vista y $422,300 en San Bernardino.*
+
+Según Aptología, rentar en Vista cuesta 46% más que en San Bernardino: la renta mediana pedida es de $2,595 al mes, frente a $1,775. (https://www.aptologia.com/us/comparar/san-bernardino-ca-vs-vista-ca)
+
+Estados Unidos · Comparar ciudades
+
+## San Bernardino o Vista: comparación
+
+Rentar en Vista cuesta 46% más que en San Bernardino: la renta mediana pedida es de $2,595 al mes, frente a $1,775. Una casa típica vale $762,400 en Vista y $422,300 en San Bernardino.
+
+587 en renta en San Bernardino, CA hoy · mediana $1,795/mes
+
+- Apartamento de 1 recámara · $1,350/mes
+- Apartamento · $1,385/mes
+- Apartamento de 1 recámara · $1,450/mes
+Ver todas en San Bernardino, CA →
+
+559 en renta en Vista, CA hoy · mediana $2,595/mes
+
+- Apartamento de 1 recámara · $2,246/mes
+- Apartamento de 2 recámaras · $2,265/mes
+- Apartamento de 2 recámaras · $2,295/mes
+Ver todas en Vista, CA →
+
+|  | San Bernardino | Vista |
+| --- | --- | --- |
+| Habitantes (2025) | 222,044 | 98,274 |
+| Cambio desde 2020 | −0.0% | −0.6% |
+| Renta mediana pedida | $1,775 | $2,595 |
+| Renta típica que se paga | $1,508 | $2,249 |
+| Renta que se paga, 2 recámaras | $1,565 | $2,253 |
+| Valor de la casa | $422,300 | $762,400 |
+| Ingreso del hogar | $67,415 | $94,975 |
+| Predial al año | $2,594 | $4,929 |
+| Predial sobre el valor de la casa | 0.61% | 0.65% |
+| Viven en casa propia | 50% | 52% |
+| Viaje al trabajo, ida | 30 min | 27 min |
+| Edad mediana | 32.2 | 35.9 |
+
+La renta pedida es la de hoy en 367 viviendas de San Bernardino y 427 de Vista. La renta típica es la que pagan todos los inquilinos, también los que llegaron hace años, en 2020–2024.
+
+## Cuánto hay que ganar en cada ciudad
+
+| Ingreso al año | San Bernardino | Vista |
+| --- | --- | --- |
+| Para rentar | $71,000 | $103,800 |
+| Para comprar una casa típica | $100,800 | $182,800 |
+
+Para rentar: el 30% del ingreso va a la renta. Para comprar: 20% de enganche, préstamo a 30 años al 6.5%, predial incluido, y el 28% del ingreso para la cuota. El seguro va aparte.
+
+## Viviendas en las dos ciudades
+
+- Rentar en San Bernardino
+- Casas en venta en San Bernardino
+- Rentar en Vista
+- Casas en venta en Vista
+Buscar mi apartamentoTe buscamos apartamento en San Bernardino y confirmamos que siga disponible.
+
+## Más de cada ciudad
+
+- Costo de vida en San Bernardino
+- Impuesto predial en San Bernardino
+- Población de San Bernardino
+- Costo de vida en Vista
+- Impuesto predial en Vista
+- Población de Vista
+## Preguntas
+
+### ¿Dónde es más barato rentar, en San Bernardino o en Vista?
+
+Rentar en Vista cuesta 46% más que en San Bernardino: la renta mediana pedida es de $2,595 al mes, frente a $1,775.
+
+### ¿Cuál es más grande, San Bernardino o Vista?
+
+San Bernardino, con 222,044 habitantes en 2025. Vista tiene 98,274.
+
+### ¿A qué distancia está San Bernardino de Vista?
+
+Unas 66 millas en línea recta.
+
+## Otras comparaciones
+
+- Albuquerque vs. San Bernardino
+- Anaheim vs. San Bernardino
+- Anchorage vs. San Bernardino
+- Antioch vs. San Bernardino
+- Aurora vs. San Bernardino
+- Bakersfield vs. San Bernardino
+- Berkeley vs. San Bernardino
+- Boise vs. San Bernardino
+- Carlsbad vs. San Bernardino
+- Chandler vs. San Bernardino
+- Vista vs. Yuma
+- Anaheim vs. Vista
+- Bakersfield vs. Vista
+- Burbank vs. Vista
+- Carlsbad vs. Vista
+- Chula Vista vs. Vista
+- Clovis vs. Vista
+- Corona vs. Vista
+- Costa Mesa vs. Vista
+- Downey vs. Vista
+La renta pedida es del 18 de diciembre de 2026. La población es del 1 de julio de 2025. Las demás cifras son oficiales y cubren 2020–2024.
+
+- View in English

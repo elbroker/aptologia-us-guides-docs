@@ -1,0 +1,112 @@
+---
+title: "Costo de vida: Bothell, WA vs. Lacey, WA, renta, casas e impuestos"
+description: "Rentar en Bothell cuesta 12% más que en Lacey: la renta mediana pedida es de $2,229 al mes, frente a $1,995. Una casa típica vale $925,100 en Bothell "
+---
+
+# Costo de vida: Bothell, WA vs. Lacey, WA, renta, casas e impuestos
+
+*Rentar en Bothell cuesta 12% más que en Lacey: la renta mediana pedida es de $2,229 al mes, frente a $1,995. Una casa típica vale $925,100 en Bothell y $457,100 en Lacey.*
+
+Según Aptología, rentar en Bothell cuesta 12% más que en Lacey: la renta mediana pedida es de $2,229 al mes, frente a $1,995. (https://www.aptologia.com/us/comparar/bothell-wa-vs-lacey-wa)
+
+Estados Unidos · Comparar ciudades
+
+## Bothell o Lacey: comparación
+
+Rentar en Bothell cuesta 12% más que en Lacey: la renta mediana pedida es de $2,229 al mes, frente a $1,995. Una casa típica vale $925,100 en Bothell y $457,100 en Lacey.
+
+654 en renta en Bothell, WA hoy · mediana $2,218/mes
+
+- Apartamento de 1 recámara · $1,791/mes
+- Apartamento de 1 recámara · $1,809/mes
+- Apartamento de 1 recámara · $1,825/mes
+Ver todas en Bothell, WA →
+
+497 en renta en Lacey, WA hoy · mediana $2,005/mes
+
+- Apartamento de estudio · $1,501/mes
+- Apartamento de 1 recámara · $1,520/mes
+- Apartamento de 2 recámaras · $1,525/mes
+Ver todas en Lacey, WA →
+
+|  | Bothell | Lacey |
+| --- | --- | --- |
+| Habitantes (2025) | 52,199 | 58,833 |
+| Cambio desde 2020 | +8.4% | +3.6% |
+| Renta mediana pedida | $2,229 | $1,995 |
+| Renta típica que se paga | $2,346 | $1,870 |
+| Renta que se paga, 2 recámaras | $2,385 | $1,780 |
+| Valor de la casa | $925,100 | $457,100 |
+| Ingreso del hogar | $140,427 | $90,625 |
+| Predial al año | $7,312 | $3,774 |
+| Predial sobre el valor de la casa | 0.79% | 0.83% |
+| Viven en casa propia | 66% | 56% |
+| Viaje al trabajo, ida | 28 min | 25 min |
+| Edad mediana | 38.6 | 37.3 |
+
+La renta pedida es la de hoy en 483 viviendas de Bothell y 381 de Lacey. La renta típica es la que pagan todos los inquilinos, también los que llegaron hace años, en 2020–2024.
+
+## Cuánto hay que ganar en cada ciudad
+
+| Ingreso al año | Bothell | Lacey |
+| --- | --- | --- |
+| Para rentar | $89,200 | $79,800 |
+| Para comprar una casa típica | $226,600 | $112,500 |
+
+Para rentar: el 30% del ingreso va a la renta. Para comprar: 20% de enganche, préstamo a 30 años al 6.5%, predial incluido, y el 28% del ingreso para la cuota. El seguro va aparte.
+
+## Viviendas en las dos ciudades
+
+- Rentar en Bothell
+- Casas en venta en Bothell
+- Rentar en Lacey
+- Casas en venta en Lacey
+Buscar mi apartamentoTe buscamos apartamento en Lacey y confirmamos que siga disponible.
+
+## Más de cada ciudad
+
+- Costo de vida en Bothell
+- Impuesto predial en Bothell
+- Población de Bothell
+- Costo de vida en Lacey
+- Impuesto predial en Lacey
+- Población de Lacey
+## Preguntas
+
+### ¿Dónde es más barato rentar, en Bothell o en Lacey?
+
+Rentar en Bothell cuesta 12% más que en Lacey: la renta mediana pedida es de $2,229 al mes, frente a $1,995.
+
+### ¿Cuál es más grande, Bothell o Lacey?
+
+Lacey, con 58,833 habitantes en 2025. Bothell tiene 52,199.
+
+### ¿A qué distancia está Bothell de Lacey?
+
+Unas 58 millas en línea recta.
+
+## Otras comparaciones
+
+- Bothell vs. Corvallis
+- Bothell vs. Eugene
+- Bothell vs. Gresham
+- Bothell vs. Hillsboro
+- Bothell vs. Portland
+- Bothell vs. Salem
+- Bothell vs. Springfield
+- Bothell vs. Tigard
+- Auburn vs. Bothell
+- Bellevue vs. Bothell
+- Lacey vs. Portland
+- Lacey vs. Salem
+- Lacey vs. Springfield
+- Auburn vs. Lacey
+- Bellevue vs. Lacey
+- Bellingham vs. Lacey
+- Everett vs. Lacey
+- Federal Way vs. Lacey
+- Kennewick vs. Lacey
+- Kent vs. Lacey
+La renta pedida es del 18 de diciembre de 2026. La población es del 1 de julio de 2025. Las demás cifras son oficiales y cubren 2020–2024.
+
+- View in English

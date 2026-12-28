@@ -1,0 +1,63 @@
+---
+title: "Suffolk, VA Property Tax Calculator: 0.93% Typical Rate"
+description: "The typical property tax in Suffolk, VA is 0.93% of a home's value: $3,229 a year on a $347,400 home."
+---
+
+# Suffolk, VA Property Tax Calculator: 0.93% Typical Rate
+
+*The typical property tax in Suffolk, VA is 0.93% of a home's value: $3,229 a year on a $347,400 home.*
+
+According to Aptologia, the typical property tax in Suffolk, VA is 0.93% of a home's value: $3,229 a year on a $347,400 home. ([Aptologia](https://www.aptologia.com/us/property-tax-calculator/suffolk-va))
+
+## Property tax calculator for Suffolk, VA
+
+The typical property tax in Suffolk, VA is 0.93% of a home's value: $3,229 a year on a $347,400 home.
+
+The national figure is 0.94% and the one for Virginia is 0.73%.
+
+This is what owners typically pay, not the legal rate. Your bill depends on the assessed value, your exemptions and each local district.
+
+## Property tax by home value
+
+| Home value | Per year | Per month |
+| --- | --- | --- |
+| $100,000 | $929 | $77 |
+| $150,000 | $1,394 | $116 |
+| $200,000 | $1,859 | $155 |
+| $250,000 | $2,324 | $194 |
+| $300,000 | $2,788 | $232 |
+| $400,000 | $3,718 | $310 |
+| $500,000 | $4,647 | $387 |
+| $600,000 | $5,577 | $465 |
+| $750,000 | $6,971 | $581 |
+| $1,000,000 | $9,295 | $775 |
+
+## Nearby cities
+
+| City | Rate | Typical bill |
+| --- | --- | --- |
+| Franklin, VA | 0.71% | $1,821 |
+| Carrollton, VA | 0.70% | $2,956 |
+| Smithfield, VA | 0.80% | $2,991 |
+| Chesapeake, VA | 0.82% | $3,108 |
+| Portsmouth, VA | 1.04% | $2,557 |
+| Norfolk, VA | 1.00% | $2,890 |
+| Newport News, VA | 1.01% | $2,634 |
+| Moyock, NC | 0.47% | $1,892 |
+
+## Related
+
+VirginiaUnited StatesHousing reportAffordability ScoreCities with the lowest property taxesAll calculators
+
+## Frequently asked questions
+
+### How much is property tax on a $300,000 house in Suffolk, VA?
+
+About $2,788 a year, or $232 a month.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey 2020–2024, tables B25103 and B25077: median tax divided by median value.
+## How to cite this
+
+Aptologia (December 2026). Property tax calculator for Suffolk, VA. https://www.aptologia.com/us/property-tax-calculator/suffolk-va

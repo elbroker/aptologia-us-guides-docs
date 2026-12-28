@@ -1,0 +1,69 @@
+---
+title: "Westchase, FL Affordability Score: 48 out of 100"
+description: "Westchase, FL has an Affordability Score of 48 out of 100: about average. The typical rent takes 21.0% of the typical income."
+---
+
+# Westchase, FL Affordability Score: 48 out of 100
+
+*Westchase, FL has an Affordability Score of 48 out of 100: about average. The typical rent takes 21.0% of the typical income.*
+
+According to Aptologia, westchase, FL has an Affordability Score of 48 out of 100: about average. ([Westchase, FL Affordability Score: 48 out of 100](https://www.aptologia.com/us/affordability-score/westchase-fl))
+
+## How affordable is Westchase, FL?
+
+Westchase, FL has an Affordability Score of 48 out of 100: about average. The typical rent takes 21.0% of the typical income.
+
+| What we measure | Westchase, FL | Florida | U.S. | Points |
+| --- | --- | --- | --- | --- |
+| Rent as a share of income | 21.0% | 26.9% | 21.0% | 46 |
+| Home price in years of income | 4.5 | 4.8 | 4.1 | 32 |
+| Renters who spend 30% or more | 45.6% | 60.1% | 51.1% | 67 |
+| Score | 48 | 19 | 45 | 48 |
+
+Westchase, FL ranks number 3,455 of 6,441 cities in the country, from most to least affordable.
+
+## How the score works
+
+The score goes from 1 to 100; higher means housing weighs less on local incomes. It averages three parts, each compared with every U.S. city of 5,000 people or more: rent as a share of income, home price against income, and the share of renters who spend 30% or more of their income on rent.
+
+## Nearby cities
+
+| # | City | Score | Rent / income | Price / income |
+| --- | --- | --- | --- | --- |
+| 1 | Keystone, FL | 59 | 16.7% | 4.1 |
+| 2 | Safety Harbor, FL | 57 | 19.6% | 4.2 |
+| 3 | Oldsmar, FL | 34 | 19.4% | 4.3 |
+| 4 | Citrus Park, FL | 29 | 24.3% | 4.1 |
+| 5 | Northdale, FL | 25 | 22.7% | 4.4 |
+| 6 | Town 'n' Country, FL | 24 | 28.3% | 4.6 |
+| 7 | Carrollwood, FL | 22 | 25.1% | 4.7 |
+| 8 | East Lake, FL | 22 | 23.5% | 4.9 |
+
+## Put this score on your page
+
+Copy this code. The image updates when the data does.
+
+<a href="https://www.aptologia.com/us/affordability-score/westchase-fl"><img src="https://www.aptologia.com/us/affordability-score/westchase-fl/badge.svg" alt="Westchase, FL: 48/100 – Aptologia" width="260" height="84"></a>
+
+## Related
+
+Florida: scoresHousing reportProperty tax calculatorEvery stateMethodologyDownload the data (CSV)
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey 2020–2024, tables B19013, B25064, B25077 and B25070.
+- Score calculated by Aptologia.
+## How to cite this
+
+Aptologia (December 2026). How affordable is Westchase, FL? https://www.aptologia.com/us/affordability-score/westchase-fl
+
+## Cheapest places to live in Florida
+
+- Cheapest places overall
+- Near Miami
+- Cost of living rankings
+- Florida vs. the U.S.
+- Is Palm Bay cheap?
+- Is Lake Wales cheap?
+- Lowest rent
+- Rent under $1,500

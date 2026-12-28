@@ -1,0 +1,58 @@
+---
+title: "Fresno, TX Affordability Score: 48 out of 100"
+description: "Fresno, TX has an Affordability Score of 48 out of 100: about average. The typical rent takes 26.7% of the typical income."
+---
+
+# Fresno, TX Affordability Score: 48 out of 100
+
+*Fresno, TX has an Affordability Score of 48 out of 100: about average. The typical rent takes 26.7% of the typical income.*
+
+According to Aptologia, fresno, TX has an Affordability Score of 48 out of 100: about average. (https://www.aptologia.com/us/affordability-score/fresno-tx)
+
+## How affordable is Fresno, TX?
+
+Fresno, TX has an Affordability Score of 48 out of 100: about average. The typical rent takes 26.7% of the typical income.
+
+| What we measure | Fresno, TX | Texas | U.S. | Points |
+| --- | --- | --- | --- | --- |
+| Rent as a share of income | 26.7% | 21.5% | 21.0% | 12 |
+| Home price in years of income | 2.7 | 3.6 | 4.1 | 85 |
+| Renters who spend 30% or more | 51.4% | 51.7% | 51.1% | 46 |
+| Score | 48 | 47 | 45 | 48 |
+
+Fresno, TX ranks number 3,457 of 6,441 cities in the country, from most to least affordable.
+
+## How the score works
+
+The score goes from 1 to 100; higher means housing weighs less on local incomes. It averages three parts, each compared with every U.S. city of 5,000 people or more: rent as a share of income, home price against income, and the share of renters who spend 30% or more of their income on rent.
+
+## Nearby cities
+
+| # | City | Score | Rent / income | Price / income |
+| --- | --- | --- | --- | --- |
+| 1 | Sienna, TX | 82 | 19.1% | 2.6 |
+| 2 | Stafford, TX | 71 | 20.8% | 2.9 |
+| 3 | Sugar Land, TX | 64 | 17.2% | 3.2 |
+| 4 | Pearland, TX | 62 | 18.8% | 3.0 |
+| 5 | Bellaire, TX | 59 | 13.1% | 4.3 |
+| 6 | Manvel, TX | 43 | 22.3% | 2.9 |
+| 7 | Missouri City, TX | 32 | 24.5% | 3.3 |
+| 8 | Four Corners, TX | 27 | 23.8% | 3.6 |
+
+## Put this score on your page
+
+Copy this code. The image updates when the data does.
+
+<a href="https://www.aptologia.com/us/affordability-score/fresno-tx"><img src="https://www.aptologia.com/us/affordability-score/fresno-tx/badge.svg" alt="Fresno, TX: 48/100 – Aptologia" width="260" height="84"></a>
+
+## Related
+
+Texas: scoresHousing reportProperty tax calculatorEvery stateMethodologyDownload the data (CSV)
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey 2020–2024, tables B19013, B25064, B25077 and B25070.
+- Score calculated by Aptologia.
+## How to cite this
+
+Aptologia (December 2026). How affordable is Fresno, TX? https://www.aptologia.com/us/affordability-score/fresno-tx

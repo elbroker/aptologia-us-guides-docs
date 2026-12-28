@@ -1,0 +1,84 @@
+---
+title: "Rent vs. Buy in Princeton, IN: $1,022 or $789 a Month"
+description: "Buying costs less month to month in Princeton, IN: $789 for the mortgage and property tax on the typical home, against a median rent of $1,022. You ne"
+---
+
+# Rent vs. Buy in Princeton, IN: $1,022 or $789 a Month
+
+*Buying costs less month to month in Princeton, IN: $789 for the mortgage and property tax on the typical home, against a median rent of $1,022. You need 20% down.*
+
+According to Aptologia, buying costs less month to month in Princeton, IN: $789 for the mortgage and property tax on the typical home, against a median rent of $1,022. (https://www.aptologia.com/us/rent-vs-buy/princeton-in)
+
+## Is it cheaper to rent or buy in Princeton, IN?
+
+Buying costs less month to month in Princeton, IN: $789 for the mortgage and property tax on the typical home, against a median rent of $1,022. You need 20% down.
+
+## What owning costs a month
+
+| Item | A month |
+| --- | --- |
+| Principal and interest | $700 |
+| Property tax | $90 |
+| Total before insurance | $789 |
+| Of which interest in the first year | $619 |
+
+Typical home of $128,700, 20% down ($25,740), 30 years at 7.21%. Insurance, repairs and HOA fees are extra.
+
+The typical owned home is usually bigger than the typical rental, so this compares what people pay, not two identical homes.
+
+## At other mortgage rates
+
+| Rate | Buying a month | Against rent |
+| --- | --- | --- |
+| 4% | $581 | −$441 |
+| 5% | $642 | −$380 |
+| 6% | $707 | −$315 |
+| 7% | $775 | −$247 |
+| 8% | $845 | −$177 |
+
+## Princeton compared
+
+| Place | Rent | Buying | Years of rent in the price |
+| --- | --- | --- | --- |
+| Princeton, IN | $1,022 | $789 | 10.5 |
+| Indiana | $1,062 | $1,321 | 17.1 |
+| United States | $1,413 | $2,068 | 19.6 |
+
+## Places near Princeton
+
+| Place | Rent | Buying | Years of rent in the price |
+| --- | --- | --- | --- |
+| Mount Carmel, IL | $804 | $588 | 9.3 |
+| Highland (Vanderburgh County), IN | $1,695 | $1,466 | 11.8 |
+| Vincennes, IN | $793 | $678 | 11.7 |
+| Evansville, IN | $975 | $874 | 12.2 |
+| Boonville, IN | $873 | $989 | 15.5 |
+| Washington, IN | $858 | $927 | 14.8 |
+| Mount Vernon, IN | $783 | $994 | 17.4 |
+| Huntingburg, IN | $887 | $878 | 13.5 |
+| Jasper, IN | $810 | $1,428 | 24.2 |
+| Henderson, KY | $771 | $1,006 | 17.3 |
+| Olney, IL | $809 | $700 | 10.3 |
+| Robinson, IL | $907 | $746 | 10.0 |
+
+## Related
+
+Income needed to buyIncome needed to rentHourly wage to rentDown paymentPrice-to-income ratioHousing reportCost of livingCheapest cities in IndianaU.S. housing data
+
+## Frequently asked questions
+
+### What is the price-to-rent ratio in Princeton, IN?
+
+10.5: the typical home costs 10.5 years of median rent.
+
+### When does buying make sense?
+
+When you plan to stay long enough to recover closing and selling costs, and you have cash left after the down payment. The longer you stay, the more of each payment goes to your own equity.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+## How to cite this
+
+Aptologia (December 2026). Is it cheaper to rent or buy in Princeton, IN? https://www.aptologia.com/us/rent-vs-buy/princeton-in

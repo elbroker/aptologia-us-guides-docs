@@ -1,0 +1,77 @@
+---
+title: "Informe de vivienda Temple, TX: precios, renta e ingreso"
+description: "En Temple, TX la vivienda típica vale $239,000, la renta mediana es $1,231 al mes y el hogar mediano gana $68,204 al año. El 52% de los hogares es due"
+---
+
+# Informe de vivienda Temple, TX: precios, renta e ingreso
+
+*En Temple, TX la vivienda típica vale $239,000, la renta mediana es $1,231 al mes y el hogar mediano gana $68,204 al año. El 52% de los hogares es dueño de su vivienda.*
+
+Según Aptología, en Temple, TX la vivienda típica vale $239,000, la renta mediana es $1,231 al mes y el hogar mediano gana $68,204 al año. ([Aptología](https://www.aptologia.com/us/informe-de-vivienda/temple-tx))
+
+## Informe de vivienda: Temple, TX
+
+En Temple, TX la vivienda típica vale $239,000, la renta mediana es $1,231 al mes y el hogar mediano gana $68,204 al año. El 52% de los hogares es dueño de su vivienda.
+
+| Mediana | Temple | Texas | EE. UU. |
+| --- | --- | --- | --- |
+| Valor de la vivienda | $239,000 | $283,800 | $332,700 |
+| Renta con servicios | $1,231 | $1,403 | $1,413 |
+| Renta, 1 recámara | $1,069 | $1,237 | $1,235 |
+| Renta, 2 recámaras | $1,184 | $1,395 | $1,407 |
+| Ingreso del hogar | $68,204 | $78,476 | $80,734 |
+| Predial al año | $3,749 | $4,232 | $3,119 |
+| Dueños de su vivienda | 52.3% | 62.6% | 65.2% |
+| Habitantes | 89,602 | 30,188,424 | 334,922,499 |
+
+## Qué dicen las cifras
+
+- La vivienda vale más que en el 34% de los 6,663 lugares de EE. UU. con 5,000 habitantes o más; la renta es mayor que en el 41%.
+- Un año de renta mediana se lleva el 21.7% del ingreso mediano del hogar.
+- Comprar la vivienda típica con 20% de enganche pide $47,800 en efectivo y unos $69,067 de ingreso anual con una tasa de 7.21%.
+## Temple en comparación
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Temple, TX | $239,000 | $1,231 | $68,204 |
+| Texas | $283,800 | $1,403 | $78,476 |
+| Estados Unidos | $332,700 | $1,413 | $80,734 |
+
+## Lugares cerca de Temple
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Belton, TX | $258,700 | $1,252 | $59,130 |
+| Nolanville, TX | $244,900 | $1,174 | $72,480 |
+| Harker Heights, TX | $287,800 | $1,146 | $81,190 |
+| Killeen, TX | $215,400 | $1,208 | $60,977 |
+| McGregor, TX | $221,700 | $1,194 | $72,750 |
+| Sonterra, TX | $273,600 | $1,854 | $92,319 |
+| Hewitt, TX | $273,300 | $1,538 | $83,511 |
+| Robinson, TX | $302,200 | $1,419 | $99,289 |
+| Woodway, TX | $370,500 | $1,653 | $115,108 |
+| Cameron, TX | $125,000 | $962 | $62,443 |
+| Copperas Cove, TX | $180,500 | $1,043 | $71,225 |
+| Gatesville, TX | $207,300 | $1,007 | $57,217 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEngancheRentar o comprarPrecio frente al ingresoCosto de vidaLas más baratas de TexasDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Cuánto vale una casa en Temple, TX?
+
+El valor mediano es $239,000 (Censo, 2020–2024).
+
+### ¿Cuánto cuesta la renta en Temple, TX?
+
+La renta mediana es $1,231 al mes, con servicios.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Informe de vivienda: Temple, TX. https://www.aptologia.com/us/informe-de-vivienda/temple-tx

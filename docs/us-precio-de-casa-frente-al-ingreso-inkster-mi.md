@@ -1,0 +1,73 @@
+---
+title: "Inkster, MI: una casa cuesta 2.0 años de ingreso"
+description: "La vivienda típica en Inkster, MI cuesta 2.0 veces el ingreso anual del hogar mediano: $80,400 frente a $39,252. En el país son 4.1."
+---
+
+# Inkster, MI: una casa cuesta 2.0 años de ingreso
+
+*La vivienda típica en Inkster, MI cuesta 2.0 veces el ingreso anual del hogar mediano: $80,400 frente a $39,252. En el país son 4.1.*
+
+Según Aptología, la vivienda típica en Inkster, MI cuesta 2.0 veces el ingreso anual del hogar mediano: $80,400 frente a $39,252. (https://www.aptologia.com/us/precio-de-casa-frente-al-ingreso/inkster-mi)
+
+## Cuántos años de ingreso cuesta una casa en Inkster, MI
+
+La vivienda típica en Inkster, MI cuesta 2.0 veces el ingreso anual del hogar mediano: $80,400 frente a $39,252. En el país son 4.1.
+
+Ocupa el puesto 219 entre 6,595 lugares de EE. UU. con 5,000 habitantes o más, del más al menos asequible.
+
+Un 3 significa que la casa cuesta tres años completos de ingreso antes de impuestos.
+
+## Qué ingreso haría falta para cada nivel
+
+| Años de ingreso | Ingreso necesario | Precio con el ingreso actual |
+| --- | --- | --- |
+| 3 | $26,800 | $117,756 |
+| 4 | $20,100 | $157,008 |
+| 5 | $16,080 | $196,260 |
+| 6 | $13,400 | $235,512 |
+
+## Inkster en comparación
+
+| Lugar | Valor | Ingreso | Años |
+| --- | --- | --- | --- |
+| Inkster, MI | $80,400 | $39,252 | 2.0 |
+| Michigan | $231,600 | $72,875 | 3.2 |
+| Estados Unidos | $332,700 | $80,734 | 4.1 |
+
+## Lugares cerca de Inkster
+
+| Lugar | Valor | Ingreso | Años |
+| --- | --- | --- | --- |
+| Garden City, MI | $168,800 | $67,294 | 2.5 |
+| Wayne, MI | $157,800 | $59,038 | 2.7 |
+| Westland, MI | $184,600 | $62,076 | 3.0 |
+| Dearborn Heights, MI | $185,100 | $60,391 | 3.1 |
+| Taylor, MI | $152,600 | $61,081 | 2.5 |
+| Romulus, MI | $159,500 | $69,151 | 2.3 |
+| Dearborn, MI | $218,800 | $65,324 | 3.3 |
+| Allen Park, MI | $183,700 | $81,655 | 2.2 |
+| Melvindale, MI | $125,800 | $42,185 | 3.0 |
+| Lincoln Park, MI | $131,000 | $58,616 | 2.2 |
+| Livonia, MI | $281,100 | $98,460 | 2.9 |
+| Southgate, MI | $173,600 | $66,118 | 2.6 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEngancheRentar o comprarInforme de viviendaCosto de vidaLas más baratas de MichiganDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Es asequible la vivienda en Inkster, MI?
+
+Su relación de 2.0 es 50% menos que en Estados Unidos.
+
+### ¿Cómo se calcula?
+
+Valor mediano de la vivienda dividido por el ingreso mediano del hogar: $80,400 ÷ $39,252 = 2.0.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Cuántos años de ingreso cuesta una casa en Inkster, MI. https://www.aptologia.com/us/precio-de-casa-frente-al-ingreso/inkster-mi

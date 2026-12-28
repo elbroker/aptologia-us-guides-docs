@@ -1,0 +1,102 @@
+---
+title: "Costo de vida: Eugene, OR vs. Salem, OR, renta, casas e impuestos"
+description: "Rentar en Eugene cuesta 4% más que en Salem: la renta mediana pedida es de $1,479 al mes, frente a $1,425. Una casa típica vale $460,400 en Eugene y $"
+---
+
+# Costo de vida: Eugene, OR vs. Salem, OR, renta, casas e impuestos
+
+*Rentar en Eugene cuesta 4% más que en Salem: la renta mediana pedida es de $1,479 al mes, frente a $1,425. Una casa típica vale $460,400 en Eugene y $416,900 en Salem.*
+
+Según Aptología, rentar en Eugene cuesta 4% más que en Salem: la renta mediana pedida es de $1,479 al mes, frente a $1,425. ([Costo de vida: Eugene, OR vs. Salem, OR, renta, casas e impuestos](https://www.aptologia.com/us/comparar/eugene-or-vs-salem-or))
+
+Estados Unidos · Comparar ciudades
+
+## Eugene o Salem: comparación
+
+Rentar en Eugene cuesta 4% más que en Salem: la renta mediana pedida es de $1,479 al mes, frente a $1,425. Una casa típica vale $460,400 en Eugene y $416,900 en Salem.
+
+1,665 en renta en Eugene, OR hoy · mediana $1,450/mes
+
+- Apartamento de 1 recámara · $1,050/mes
+- Apartamento de 3 recámaras · $1,090/mes
+- Apartamento de 1 recámara · $1,095/mes
+Ver todas en Eugene, OR →
+
+2,071 en renta en Salem, OR hoy · mediana $1,395/mes
+
+- Apartamento de 1 recámara · $1,050/mes
+- Apartamento de 2 recámaras · $1,050/mes
+- Apartamento de 1 recámara · $1,050/mes
+Ver todas en Salem, OR →
+
+|  | Eugene | Salem |
+| --- | --- | --- |
+| Habitantes (2025) | 178,618 | 181,779 |
+| Cambio desde 2020 | +0.0% | +3.3% |
+| Renta mediana pedida | $1,479 | $1,425 |
+| Renta típica que se paga | $1,402 | $1,400 |
+| Renta que se paga, 2 recámaras | $1,448 | $1,415 |
+| Valor de la casa | $460,400 | $416,900 |
+| Ingreso del hogar | $66,562 | $75,487 |
+| Predial al año | $4,503 | $4,007 |
+| Predial sobre el valor de la casa | 0.98% | 0.96% |
+| Viven en casa propia | 48% | 56% |
+| Viaje al trabajo, ida | 18 min | 22 min |
+| Edad mediana | 35.2 | 36.0 |
+
+La renta pedida es la de hoy en 1,310 viviendas de Eugene y 1,562 de Salem. La renta típica es la que pagan todos los inquilinos, también los que llegaron hace años, en 2020–2024.
+
+## Cuánto hay que ganar en cada ciudad
+
+| Ingreso al año | Eugene | Salem |
+| --- | --- | --- |
+| Para rentar | $59,200 | $57,000 |
+| Para comprar una casa típica | $115,900 | $104,700 |
+
+Para rentar: el 30% del ingreso va a la renta. Para comprar: 20% de enganche, préstamo a 30 años al 6.5%, predial incluido, y el 28% del ingreso para la cuota. El seguro va aparte.
+
+## Viviendas en las dos ciudades
+
+- Rentar en Eugene
+- Casas en venta en Eugene
+- Rentar en Salem
+- Casas en venta en Salem
+Buscar mi apartamentoTe buscamos apartamento en Salem y confirmamos que siga disponible.
+
+## Mudarse entre estas ciudades
+
+- Mudarse de Eugene, OR a Salem, OR
+- Mudarse de Salem, OR a Eugene, OR
+## Más de cada ciudad
+
+- Costo de vida en Eugene
+- Impuesto predial en Eugene
+- Población de Eugene
+- Costo de vida en Salem
+- Impuesto predial en Salem
+- Población de Salem
+## Preguntas
+
+### ¿Dónde es más barato rentar, en Eugene o en Salem?
+
+Rentar en Eugene cuesta 4% más que en Salem: la renta mediana pedida es de $1,479 al mes, frente a $1,425.
+
+### ¿Cuál es más grande, Eugene o Salem?
+
+Salem, con 181,779 habitantes en 2025. Eugene tiene 178,618.
+
+### ¿A qué distancia está Eugene de Salem?
+
+Unas 60 millas en línea recta.
+
+## Otras comparaciones
+
+- Eugene vs. Gresham
+- Eugene vs. Hillsboro
+- Eugene vs. Portland
+- Gresham vs. Salem
+- Hillsboro vs. Salem
+- Portland vs. Salem
+La renta pedida es del 18 de diciembre de 2026. La población es del 1 de julio de 2025. Las demás cifras son oficiales y cubren 2020–2024.
+
+- View in English

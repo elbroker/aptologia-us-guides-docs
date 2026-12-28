@@ -1,0 +1,116 @@
+---
+title: "Costo de vida: Elkhart, IN vs. Lansing, MI, renta, casas e impuestos"
+description: "Rentar en Lansing cuesta 5% más que en Elkhart: la renta mediana pedida es de $1,150 al mes, frente a $1,100. Una casa típica vale $139,500 en Elkhart"
+---
+
+# Costo de vida: Elkhart, IN vs. Lansing, MI, renta, casas e impuestos
+
+*Rentar en Lansing cuesta 5% más que en Elkhart: la renta mediana pedida es de $1,150 al mes, frente a $1,100. Una casa típica vale $139,500 en Elkhart y $128,700 en Lansing.*
+
+Según Aptología, rentar en Lansing cuesta 5% más que en Elkhart: la renta mediana pedida es de $1,150 al mes, frente a $1,100. ([Aptología](https://www.aptologia.com/us/comparar/elkhart-in-vs-lansing-mi))
+
+Estados Unidos · Comparar ciudades
+
+## Elkhart o Lansing: comparación
+
+Rentar en Lansing cuesta 5% más que en Elkhart: la renta mediana pedida es de $1,150 al mes, frente a $1,100. Una casa típica vale $139,500 en Elkhart y $128,700 en Lansing.
+
+272 en renta en Elkhart, IN hoy · mediana $1,100/mes
+
+- Apartamento de 1 recámara · $850/mes
+- Apartamento de 2 recámaras · $875/mes
+- Apartamento de 2 recámaras · $875/mes
+Ver todas en Elkhart, IN →
+
+615 en renta en Lansing, MI hoy · mediana $1,195/mes
+
+- Apartamento de 2 recámaras · $925/mes
+- Apartamento de 1 recámara · $950/mes
+- Apartamento de 2 recámaras · $950/mes
+Ver todas en Lansing, MI →
+
+|  | Elkhart | Lansing |
+| --- | --- | --- |
+| Habitantes (2025) | 54,092 | 113,884 |
+| Cambio desde 2020 | +0.4% | +1.2% |
+| Renta mediana pedida | $1,100 | $1,150 |
+| Renta típica que se paga | $998 | $993 |
+| Renta que se paga, 2 recámaras | $983 | $1,068 |
+| Valor de la casa | $139,500 | $128,700 |
+| Ingreso del hogar | $51,028 | $54,382 |
+| Predial al año | $1,198 | $2,716 |
+| Predial sobre el valor de la casa | 0.86% | 2.11% |
+| Viven en casa propia | 53% | 54% |
+| Viaje al trabajo, ida | 18 min | 19 min |
+| Edad mediana | 35.0 | 33.7 |
+
+La renta pedida es la de hoy en 139 viviendas de Elkhart y 407 de Lansing. La renta típica es la que pagan todos los inquilinos, también los que llegaron hace años, en 2020–2024.
+
+## Cuánto hay que ganar en cada ciudad
+
+| Ingreso al año | Elkhart | Lansing |
+| --- | --- | --- |
+| Para rentar | $44,000 | $46,000 |
+| Para comprar una casa típica | $34,500 | $37,600 |
+
+Para rentar: el 30% del ingreso va a la renta. Para comprar: 20% de enganche, préstamo a 30 años al 6.5%, predial incluido, y el 28% del ingreso para la cuota. El seguro va aparte.
+
+## Viviendas en las dos ciudades
+
+- Rentar en Elkhart
+- Casas en venta en Elkhart
+- Rentar en Lansing
+- Casas en venta en Lansing
+Buscar mi apartamentoTe buscamos apartamento en Elkhart y confirmamos que siga disponible.
+
+## Más de cada ciudad
+
+- Costo de vida en Elkhart
+- Impuesto predial en Elkhart
+- Población de Elkhart
+- Costo de vida en Lansing
+- Impuesto predial en Lansing
+- Población de Lansing
+## Preguntas
+
+### ¿Dónde es más barato rentar, en Elkhart o en Lansing?
+
+Rentar en Lansing cuesta 5% más que en Elkhart: la renta mediana pedida es de $1,150 al mes, frente a $1,100.
+
+### ¿En qué ciudad es más bajo el impuesto predial?
+
+En Elkhart. Los dueños pagan cerca del 0.86% del valor de la casa al año, frente al 2.11% en Lansing.
+
+### ¿Cuál es más grande, Elkhart o Lansing?
+
+Lansing, con 113,884 habitantes en 2025. Elkhart tiene 54,092.
+
+### ¿A qué distancia está Elkhart de Lansing?
+
+Unas 101 millas en línea recta.
+
+## Otras comparaciones
+
+- Elkhart vs. Evanston
+- Elkhart vs. Joliet
+- Elkhart vs. Naperville
+- Elkhart vs. Palatine
+- Elkhart vs. Peoria
+- Elkhart vs. Rockford
+- Elkhart vs. Schaumburg
+- Elkhart vs. Skokie
+- Elkhart vs. Springfield
+- Elkhart vs. Waukegan
+- Ann Arbor vs. Lansing
+- Detroit vs. Lansing
+- Grand Rapids vs. Lansing
+- Lansing vs. Sterling Heights
+- Lansing vs. Warren
+- Fort Wayne vs. Lansing
+- Indianapolis vs. Lansing
+- Carmel vs. Lansing
+- Fishers vs. Lansing
+- Bloomington vs. Lansing
+La renta pedida es del 18 de diciembre de 2026. La población es del 1 de julio de 2025. Las demás cifras son oficiales y cubren 2020–2024.
+
+- View in English

@@ -1,0 +1,113 @@
+---
+title: "Costo de vida: Arlington Heights, IL vs. Elkhart, IN, renta, casas e impuestos"
+description: "Rentar en Arlington Heights cuesta 82% más que en Elkhart: la renta mediana pedida es de $2,000 al mes, frente a $1,100. Una casa típica vale $414,500"
+---
+
+# Costo de vida: Arlington Heights, IL vs. Elkhart, IN, renta, casas e impuestos
+
+*Rentar en Arlington Heights cuesta 82% más que en Elkhart: la renta mediana pedida es de $2,000 al mes, frente a $1,100. Una casa típica vale $414,500 en Arlington Heights y $139,500 en Elkhart.*
+
+Según Aptología, rentar en Arlington Heights cuesta 82% más que en Elkhart: la renta mediana pedida es de $2,000 al mes, frente a $1,100. ([Aptología](https://www.aptologia.com/us/comparar/arlington-heights-il-vs-elkhart-in))
+
+Estados Unidos · Comparar ciudades
+
+## Arlington Heights o Elkhart: comparación
+
+Rentar en Arlington Heights cuesta 82% más que en Elkhart: la renta mediana pedida es de $2,000 al mes, frente a $1,100. Una casa típica vale $414,500 en Arlington Heights y $139,500 en Elkhart.
+
+198 en renta en Arlington Heights, IL hoy · mediana $2,046/mes
+
+- Apartamento de 1 recámara · $1,600/mes
+- Apartamento de 2 recámaras · $1,600/mes
+- Apartamento de 1 recámara · $1,699/mes
+Ver todas en Arlington Heights, IL →
+
+272 en renta en Elkhart, IN hoy · mediana $1,100/mes
+
+- Apartamento de 1 recámara · $850/mes
+- Apartamento de 2 recámaras · $875/mes
+- Apartamento de 2 recámaras · $875/mes
+Ver todas en Elkhart, IN →
+
+|  | Arlington Heights | Elkhart |
+| --- | --- | --- |
+| Habitantes (2025) | 76,216 | 54,092 |
+| Cambio desde 2020 | −1.5% | +0.4% |
+| Renta mediana pedida | $2,000 | $1,100 |
+| Renta típica que se paga | $1,760 | $998 |
+| Renta que se paga, 2 recámaras | $1,816 | $983 |
+| Valor de la casa | $414,500 | $139,500 |
+| Ingreso del hogar | $116,723 | $51,028 |
+| Predial al año | $8,759 | $1,198 |
+| Predial sobre el valor de la casa | 2.11% | 0.86% |
+| Viven en casa propia | 74% | 53% |
+| Viaje al trabajo, ida | 28 min | 18 min |
+| Edad mediana | 42.6 | 35.0 |
+
+La renta pedida es la de hoy en 114 viviendas de Arlington Heights y 139 de Elkhart. La renta típica es la que pagan todos los inquilinos, también los que llegaron hace años, en 2020–2024.
+
+## Cuánto hay que ganar en cada ciudad
+
+| Ingreso al año | Arlington Heights | Elkhart |
+| --- | --- | --- |
+| Para rentar | $80,000 | $44,000 |
+| Para comprar una casa típica | $121,100 | $34,500 |
+
+Para rentar: el 30% del ingreso va a la renta. Para comprar: 20% de enganche, préstamo a 30 años al 6.5%, predial incluido, y el 28% del ingreso para la cuota. El seguro va aparte.
+
+## Viviendas en las dos ciudades
+
+- Rentar en Arlington Heights
+- Casas en venta en Arlington Heights
+- Rentar en Elkhart
+- Casas en venta en Elkhart
+Buscar mi apartamentoTe buscamos apartamento en Elkhart y confirmamos que siga disponible.
+
+## Más de cada ciudad
+
+- Costo de vida en Arlington Heights
+- Impuesto predial en Arlington Heights
+- Población de Arlington Heights
+- Costo de vida en Elkhart
+- Impuesto predial en Elkhart
+- Población de Elkhart
+## Preguntas
+
+### ¿Dónde es más barato rentar, en Arlington Heights o en Elkhart?
+
+Rentar en Arlington Heights cuesta 82% más que en Elkhart: la renta mediana pedida es de $2,000 al mes, frente a $1,100.
+
+### ¿En qué ciudad es más bajo el impuesto predial?
+
+En Elkhart. Los dueños pagan cerca del 0.86% del valor de la casa al año, frente al 2.11% en Arlington Heights.
+
+### ¿Cuál es más grande, Arlington Heights o Elkhart?
+
+Arlington Heights, con 76,216 habitantes en 2025. Elkhart tiene 54,092.
+
+### ¿A qué distancia está Arlington Heights de Elkhart?
+
+Unas 108 millas en línea recta.
+
+## Otras comparaciones
+
+- Arlington Heights vs. Aurora
+- Arlington Heights vs. Bloomington
+- Arlington Heights vs. Champaign
+- Arlington Heights vs. Chicago
+- Arlington Heights vs. Elgin
+- Arlington Heights vs. Evanston
+- Arlington Heights vs. Joliet
+- Arlington Heights vs. Naperville
+- Arlington Heights vs. Peoria
+- Arlington Heights vs. Rockford
+- Aurora vs. Elkhart
+- Bloomington vs. Elkhart
+- Champaign vs. Elkhart
+- Chicago vs. Elkhart
+- Decatur vs. Elkhart
+- Des Plaines vs. Elkhart
+- Elgin vs. Elkhart
+La renta pedida es del 18 de diciembre de 2026. La población es del 1 de julio de 2025. Las demás cifras son oficiales y cubren 2020–2024.
+
+- View in English

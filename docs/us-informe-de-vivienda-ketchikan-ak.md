@@ -1,0 +1,60 @@
+---
+title: "Informe de vivienda Ketchikan, AK: precios, renta e ingreso"
+description: "En Ketchikan, AK la vivienda típica vale $352,400, la renta mediana es $1,417 al mes y el hogar mediano gana $85,275 al año. El 61% de los hogares es "
+---
+
+# Informe de vivienda Ketchikan, AK: precios, renta e ingreso
+
+*En Ketchikan, AK la vivienda típica vale $352,400, la renta mediana es $1,417 al mes y el hogar mediano gana $85,275 al año. El 61% de los hogares es dueño de su vivienda.*
+
+Según Aptología, en Ketchikan, AK la vivienda típica vale $352,400, la renta mediana es $1,417 al mes y el hogar mediano gana $85,275 al año. ([Aptología](https://www.aptologia.com/us/informe-de-vivienda/ketchikan-ak))
+
+## Informe de vivienda: Ketchikan, AK
+
+En Ketchikan, AK la vivienda típica vale $352,400, la renta mediana es $1,417 al mes y el hogar mediano gana $85,275 al año. El 61% de los hogares es dueño de su vivienda.
+
+| Mediana | Ketchikan | Alaska | EE. UU. |
+| --- | --- | --- | --- |
+| Valor de la vivienda | $352,400 | $352,900 | $332,700 |
+| Renta con servicios | $1,417 | $1,419 | $1,413 |
+| Renta, 1 recámara | $1,061 | $1,071 | $1,235 |
+| Renta, 2 recámaras | $1,534 | $1,434 | $1,407 |
+| Ingreso del hogar | $85,275 | $92,788 | $80,734 |
+| Predial al año | $2,546 | $3,901 | $3,119 |
+| Dueños de su vivienda | 61.4% | 66.8% | 65.2% |
+| Habitantes | 8,078 | 735,706 | 334,922,499 |
+
+## Qué dicen las cifras
+
+- La vivienda vale más que en el 56% de los 6,663 lugares de EE. UU. con 5,000 habitantes o más; la renta es mayor que en el 53%.
+- Un año de renta mediana se lleva el 19.9% del ingreso mediano del hogar.
+- Comprar la vivienda típica con 20% de enganche pide $70,480 en efectivo y unos $91,188 de ingreso anual con una tasa de 7.21%.
+## Ketchikan en comparación
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Ketchikan, AK | $352,400 | $1,417 | $85,275 |
+| Alaska | $352,900 | $1,419 | $92,788 |
+| Estados Unidos | $332,700 | $1,413 | $80,734 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEngancheRentar o comprarPrecio frente al ingresoCosto de vidaLas más baratas de AlaskaDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Cuánto vale una casa en Ketchikan, AK?
+
+El valor mediano es $352,400 (Censo, 2020–2024).
+
+### ¿Cuánto cuesta la renta en Ketchikan, AK?
+
+La renta mediana es $1,417 al mes, con servicios.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Informe de vivienda: Ketchikan, AK. https://www.aptologia.com/us/informe-de-vivienda/ketchikan-ak

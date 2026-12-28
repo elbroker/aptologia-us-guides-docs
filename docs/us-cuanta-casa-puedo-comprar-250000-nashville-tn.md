@@ -1,0 +1,74 @@
+---
+title: "$250,000 al año en Nashville, TN: qué renta y qué casa pagas"
+description: "Con $250,000 al año en Nashville, TN puedes pagar hasta $6,250 de renta; la mediana es $1,586. Podrías comprar una casa de unos $983,071, y la típica "
+---
+
+# $250,000 al año en Nashville, TN: qué renta y qué casa pagas
+
+*Con $250,000 al año en Nashville, TN puedes pagar hasta $6,250 de renta; la mediana es $1,586. Podrías comprar una casa de unos $983,071, y la típica vale $413,600.*
+
+Según Aptología, con $250,000 al año en Nashville, TN puedes pagar hasta $6,250 de renta; la mediana es $1,586. ([Aptología](https://www.aptologia.com/us/cuanta-casa-puedo-comprar/250000/nashville-tn))
+
+## ¿Se puede vivir en Nashville, TN con $250,000 al año?
+
+Con $250,000 al año en Nashville, TN puedes pagar hasta $6,250 de renta; la mediana es $1,586. Podrías comprar una casa de unos $983,071, y la típica vale $413,600.
+
+## Rentar
+
+| Tamaño | Renta mediana | Parte de tu ingreso |
+| --- | --- | --- |
+| 1 recámara | $1,419 | 7% |
+| 2 recámaras | $1,570 | 8% |
+| Todos los tamaños | $1,586 | 8% |
+
+## Comprar
+
+| Con 20% de enganche |  |
+| --- | --- |
+| Pago que aguantas (28%) | $5,833 |
+| Pago de la vivienda típica | $2,454 |
+| Casa que te alcanza | $983,071 |
+| Ingreso para la vivienda típica | $105,181 |
+
+La vivienda típica cabe en este sueldo con $82,720 de enganche.
+
+$250,000 al año son $120.19 por hora a tiempo completo. El hogar mediano en Nashville, TN gana $77,371.
+
+## Otros sueldos aquí
+
+| Sueldo | Renta al 30% | Casa que te alcanza |
+| --- | --- | --- |
+| $40,000 | $1,000 | $157,291 |
+| $50,000 | $1,250 | $196,614 |
+| $60,000 | $1,500 | $235,937 |
+| $70,000 | $1,750 | $275,260 |
+| $75,000 | $1,875 | $294,921 |
+| $80,000 | $2,000 | $314,583 |
+| $90,000 | $2,250 | $353,905 |
+| $100,000 | $2,500 | $393,228 |
+| $120,000 | $3,000 | $471,874 |
+| $150,000 | $3,750 | $589,842 |
+| $200,000 | $5,000 | $786,457 |
+| $250,000 | $6,250 | $983,071 |
+
+## $250,000 en ciudades grandes cercanas
+
+Murfreesboro, TNClarksville, TNHuntsville, ALChattanooga, TNEvansville, INLouisville, KYBirmingham, ALKnoxville, TNLexington, KYTuscaloosa, AL
+
+## Relacionado
+
+Ingreso para rentarSalario por hora para rentarIngreso para comprarRentar o comprarInforme de vivienda$250,000 en todo el paísPago de hipoteca por montoCalculadora con tus númerosDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Es buen sueldo $250,000 en Nashville, TN?
+
+Alcanza para la renta mediana de $1,586 sin pasar del 30% del ingreso, y para la vivienda típica con 20% de enganche.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Se puede vivir en Nashville, TN con $250,000 al año? https://www.aptologia.com/us/cuanta-casa-puedo-comprar/250000/nashville-tn

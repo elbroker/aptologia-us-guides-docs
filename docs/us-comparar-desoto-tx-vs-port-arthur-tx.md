@@ -1,0 +1,116 @@
+---
+title: "Costo de vida: DeSoto, TX vs. Port Arthur, TX, renta, casas e impuestos"
+description: "Rentar en DeSoto cuesta 65% más que en Port Arthur: la renta mediana pedida es de $1,995 al mes, frente a $1,206. Una casa típica vale $319,400 en DeS"
+---
+
+# Costo de vida: DeSoto, TX vs. Port Arthur, TX, renta, casas e impuestos
+
+*Rentar en DeSoto cuesta 65% más que en Port Arthur: la renta mediana pedida es de $1,995 al mes, frente a $1,206. Una casa típica vale $319,400 en DeSoto y $107,400 en Port Arthur.*
+
+Según Aptología, rentar en DeSoto cuesta 65% más que en Port Arthur: la renta mediana pedida es de $1,995 al mes, frente a $1,206. (https://www.aptologia.com/us/comparar/desoto-tx-vs-port-arthur-tx)
+
+Estados Unidos · Comparar ciudades
+
+## DeSoto o Port Arthur: comparación
+
+Rentar en DeSoto cuesta 65% más que en Port Arthur: la renta mediana pedida es de $1,995 al mes, frente a $1,206. Una casa típica vale $319,400 en DeSoto y $107,400 en Port Arthur.
+
+245 en renta en DeSoto, TX hoy · mediana $2,000/mes
+
+- Apartamento de 3 recámaras · $1,299/mes
+- Apartamento de 2 recámaras · $1,320/mes
+- Apartamento de 1 recámara · $1,337/mes
+Ver todas en DeSoto, TX →
+
+159 en renta en Port Arthur, TX hoy · mediana $1,207/mes
+
+- Apartamento de 1 recámara · $775/mes
+- Apartamento de 2 recámaras · $850/mes
+- Casa de 2 recámaras · $850/mes
+Ver todas en Port Arthur, TX →
+
+|  | DeSoto | Port Arthur |
+| --- | --- | --- |
+| Habitantes (2025) | 56,681 | 55,804 |
+| Cambio desde 2020 | +1.2% | −0.4% |
+| Renta mediana pedida | $1,995 | $1,206 |
+| Renta típica que se paga | $1,666 | $1,021 |
+| Renta que se paga, 2 recámaras | $1,700 | $1,035 |
+| Valor de la casa | $319,400 | $107,400 |
+| Ingreso del hogar | $82,782 | $46,354 |
+| Predial al año | $5,316 | $1,521 |
+| Predial sobre el valor de la casa | 1.66% | 1.42% |
+| Viven en casa propia | 70% | 58% |
+| Viaje al trabajo, ida | 31 min | 23 min |
+| Edad mediana | 41.9 | 35.5 |
+
+La renta pedida es la de hoy en 197 viviendas de DeSoto y 122 de Port Arthur. La renta típica es la que pagan todos los inquilinos, también los que llegaron hace años, en 2020–2024.
+
+## Cuánto hay que ganar en cada ciudad
+
+| Ingreso al año | DeSoto | Port Arthur |
+| --- | --- | --- |
+| Para rentar | $79,800 | $48,200 |
+| Para comprar una casa típica | $88,200 | $28,700 |
+
+Para rentar: el 30% del ingreso va a la renta. Para comprar: 20% de enganche, préstamo a 30 años al 6.5%, predial incluido, y el 28% del ingreso para la cuota. El seguro va aparte.
+
+## Viviendas en las dos ciudades
+
+- Rentar en DeSoto
+- Casas en venta en DeSoto
+- Rentar en Port Arthur
+- Casas en venta en Port Arthur
+Buscar mi apartamentoTe buscamos apartamento en Port Arthur y confirmamos que siga disponible.
+
+## Más de cada ciudad
+
+- Costo de vida en DeSoto
+- Impuesto predial en DeSoto
+- Población de DeSoto
+- Costo de vida en Port Arthur
+- Impuesto predial en Port Arthur
+- Población de Port Arthur
+## Preguntas
+
+### ¿Dónde es más barato rentar, en DeSoto o en Port Arthur?
+
+Rentar en DeSoto cuesta 65% más que en Port Arthur: la renta mediana pedida es de $1,995 al mes, frente a $1,206.
+
+### ¿En qué ciudad es más bajo el impuesto predial?
+
+En Port Arthur. Los dueños pagan cerca del 1.42% del valor de la casa al año, frente al 1.66% en DeSoto.
+
+### ¿Cuál es más grande, DeSoto o Port Arthur?
+
+DeSoto, con 56,681 habitantes en 2025. Port Arthur tiene 55,804.
+
+### ¿A qué distancia está DeSoto de Port Arthur?
+
+Unas 256 millas en línea recta.
+
+## Otras comparaciones
+
+- DeSoto vs. Fayetteville
+- DeSoto vs. Fort Smith
+- DeSoto vs. Little Rock
+- DeSoto vs. Rogers
+- DeSoto vs. Springdale
+- DeSoto vs. Lake Charles
+- DeSoto vs. Shreveport
+- DeSoto vs. Edmond
+- DeSoto vs. Lawton
+- DeSoto vs. Midwest City
+- Port Arthur vs. Shreveport
+- Allen vs. Port Arthur
+- Arlington vs. Port Arthur
+- Austin vs. Port Arthur
+- Baytown vs. Port Arthur
+- Beaumont vs. Port Arthur
+- Bryan vs. Port Arthur
+- Burleson vs. Port Arthur
+- Carrollton vs. Port Arthur
+- Cedar Park vs. Port Arthur
+La renta pedida es del 18 de diciembre de 2026. La población es del 1 de julio de 2025. Las demás cifras son oficiales y cubren 2020–2024.
+
+- View in English

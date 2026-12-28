@@ -1,0 +1,116 @@
+---
+title: "Costo de vida: Des Moines, IA vs. San Antonio, TX, renta, casas e impuestos"
+description: "Rentar en San Antonio cuesta 42% más que en Des Moines: la renta mediana pedida es de $1,380 al mes, frente a $975. Una casa típica vale $235,700 en S"
+---
+
+# Costo de vida: Des Moines, IA vs. San Antonio, TX, renta, casas e impuestos
+
+*Rentar en San Antonio cuesta 42% más que en Des Moines: la renta mediana pedida es de $1,380 al mes, frente a $975. Una casa típica vale $235,700 en San Antonio y $194,700 en Des Moines.*
+
+Según Aptología, rentar en San Antonio cuesta 42% más que en Des Moines: la renta mediana pedida es de $1,380 al mes, frente a $975. (https://www.aptologia.com/us/comparar/des-moines-ia-vs-san-antonio-tx)
+
+Estados Unidos · Comparar ciudades
+
+## Des Moines o San Antonio: comparación
+
+Rentar en San Antonio cuesta 42% más que en Des Moines: la renta mediana pedida es de $1,380 al mes, frente a $975. Una casa típica vale $235,700 en San Antonio y $194,700 en Des Moines.
+
+1,822 en renta en Des Moines, IA hoy · mediana $950/mes
+
+- Apartamento de 1 recámara · $765/mes
+- Casa de 1 recámara · $795/mes
+- Apartamento de 2 recámaras · $797/mes
+Ver todas en Des Moines, IA →
+
+17,207 en renta en San Antonio, TX hoy · mediana $1,395/mes
+
+- Apartamento de 1 recámara · $919/mes
+- Apartamento de 2 recámaras · $949/mes
+- Apartamento de 2 recámaras · $959/mes
+Ver todas en San Antonio, TX →
+
+|  | Des Moines | San Antonio |
+| --- | --- | --- |
+| Habitantes (2025) | 212,086 | 1,548,422 |
+| Cambio desde 2020 | −0.7% | +7.7% |
+| Renta mediana pedida | $975 | $1,380 |
+| Renta típica que se paga | $1,090 | $1,324 |
+| Renta que se paga, 2 recámaras | $1,134 | $1,385 |
+| Valor de la casa | $194,700 | $235,700 |
+| Ingreso del hogar | $65,932 | $65,056 |
+| Predial al año | $3,496 | $4,122 |
+| Predial sobre el valor de la casa | 1.80% | 1.75% |
+| Viven en casa propia | 61% | 52% |
+| Viaje al trabajo, ida | 19 min | 24 min |
+| Edad mediana | 34.6 | 34.9 |
+
+La renta pedida es la de hoy en 1,466 viviendas de Des Moines y 12,059 de San Antonio. La renta típica es la que pagan todos los inquilinos, también los que llegaron hace años, en 2020–2024.
+
+## Cuánto hay que ganar en cada ciudad
+
+| Ingreso al año | Des Moines | San Antonio |
+| --- | --- | --- |
+| Para rentar | $39,000 | $55,200 |
+| Para comprar una casa típica | $54,700 | $65,800 |
+
+Para rentar: el 30% del ingreso va a la renta. Para comprar: 20% de enganche, préstamo a 30 años al 6.5%, predial incluido, y el 28% del ingreso para la cuota. El seguro va aparte.
+
+## Viviendas en las dos ciudades
+
+- Rentar en Des Moines
+- Casas en venta en Des Moines
+- Rentar en San Antonio
+- Casas en venta en San Antonio
+Buscar mi apartamentoTe buscamos apartamento en Des Moines y confirmamos que siga disponible.
+
+## Mudarse entre estas ciudades
+
+- Mudarse de Des Moines, IA a San Antonio, TX
+- Mudarse de San Antonio, TX a Des Moines, IA
+## Más de cada ciudad
+
+- Costo de vida en Des Moines
+- Impuesto predial en Des Moines
+- Población de Des Moines
+- Costo de vida en San Antonio
+- Impuesto predial en San Antonio
+- Población de San Antonio
+## Preguntas
+
+### ¿Dónde es más barato rentar, en Des Moines o en San Antonio?
+
+Rentar en San Antonio cuesta 42% más que en Des Moines: la renta mediana pedida es de $1,380 al mes, frente a $975.
+
+### ¿Cuál es más grande, Des Moines o San Antonio?
+
+San Antonio, con 1,548,422 habitantes en 2025. Des Moines tiene 212,086.
+
+### ¿A qué distancia está Des Moines de San Antonio?
+
+Unas 881 millas en línea recta.
+
+## Otras comparaciones
+
+- Cedar Rapids vs. Des Moines
+- Chicago vs. Des Moines
+- Cincinnati vs. Des Moines
+- Cleveland vs. Des Moines
+- Columbus vs. Des Moines
+- Des Moines vs. Detroit
+- Des Moines vs. Fort Wayne
+- Des Moines vs. Indianapolis
+- Des Moines vs. Kansas City
+- Des Moines vs. Lincoln
+- Abilene vs. San Antonio
+- Allen vs. San Antonio
+- Amarillo vs. San Antonio
+- Arlington vs. San Antonio
+- Atlanta vs. San Antonio
+- Austin vs. San Antonio
+- Baltimore vs. San Antonio
+- Baton Rouge vs. San Antonio
+- Beaumont vs. San Antonio
+- Brownsville vs. San Antonio
+La renta pedida es del 18 de diciembre de 2026. La población es del 1 de julio de 2025. Las demás cifras son oficiales y cubren 2020–2024.
+
+- View in English

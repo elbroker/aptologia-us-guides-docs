@@ -1,0 +1,77 @@
+---
+title: "Informe de vivienda Summit Park, UT: precios, renta e ingreso"
+description: "En Summit Park, UT la vivienda típica vale $1,146,800, la renta mediana es $2,257 al mes y el hogar mediano gana $185,900 al año. El 84% de los hogare"
+---
+
+# Informe de vivienda Summit Park, UT: precios, renta e ingreso
+
+*En Summit Park, UT la vivienda típica vale $1,146,800, la renta mediana es $2,257 al mes y el hogar mediano gana $185,900 al año. El 84% de los hogares es dueño de su vivienda.*
+
+Según Aptología, en Summit Park, UT la vivienda típica vale $1,146,800, la renta mediana es $2,257 al mes y el hogar mediano gana $185,900 al año. ([Informe de vivienda Summit Park, UT: precios, renta e ingreso](https://www.aptologia.com/us/informe-de-vivienda/summit-park-ut))
+
+## Informe de vivienda: Summit Park, UT
+
+En Summit Park, UT la vivienda típica vale $1,146,800, la renta mediana es $2,257 al mes y el hogar mediano gana $185,900 al año. El 84% de los hogares es dueño de su vivienda.
+
+| Mediana | Summit Park | Utah | EE. UU. |
+| --- | --- | --- | --- |
+| Valor de la vivienda | $1,146,800 | $489,400 | $332,700 |
+| Renta con servicios | $2,257 | $1,496 | $1,413 |
+| Renta, 1 recámara | $2,071 | $1,239 | $1,235 |
+| Renta, 2 recámaras | $1,841 | $1,423 | $1,407 |
+| Ingreso del hogar | $185,900 | $95,166 | $80,734 |
+| Predial al año | $4,204 | $2,525 | $3,119 |
+| Dueños de su vivienda | 83.9% | 70.2% | 65.2% |
+| Habitantes | 8,537 | 3,392,331 | 334,922,499 |
+
+## Qué dicen las cifras
+
+- La vivienda vale más que en el 97% de los 6,663 lugares de EE. UU. con 5,000 habitantes o más; la renta es mayor que en el 90%.
+- Un año de renta mediana se lleva el 14.6% del ingreso mediano del hogar.
+- Comprar la vivienda típica con 20% de enganche pide $229,360 en efectivo y unos $282,172 de ingreso anual con una tasa de 7.21%.
+## Summit Park en comparación
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Summit Park, UT | $1,146,800 | $2,257 | $185,900 |
+| Utah | $489,400 | $1,496 | $95,166 |
+| Estados Unidos | $332,700 | $1,413 | $80,734 |
+
+## Lugares cerca de Summit Park
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Snyderville, UT | $1,104,200 | $2,875 | $143,517 |
+| Park City, UT | $1,757,800 | $1,943 | $133,558 |
+| Millcreek, UT | $627,200 | $1,492 | $98,045 |
+| Holladay, UT | $763,400 | $1,704 | $117,043 |
+| Cottonwood Heights, UT | $694,100 | $1,730 | $119,422 |
+| Midway, UT | $892,800 | $3,399 | $157,065 |
+| South Salt Lake, UT | $410,200 | $1,451 | $72,152 |
+| Bountiful, UT | $532,200 | $1,565 | $104,785 |
+| Murray, UT | $507,500 | $1,500 | $90,746 |
+| Heber, UT | $654,200 | $1,870 | $110,339 |
+| Midvale, UT | $436,600 | $1,597 | $75,084 |
+| Sandy, UT | $614,100 | $1,777 | $112,176 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEngancheRentar o comprarPrecio frente al ingresoCosto de vidaLas más baratas de UtahDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Cuánto vale una casa en Summit Park, UT?
+
+El valor mediano es $1,146,800 (Censo, 2020–2024).
+
+### ¿Cuánto cuesta la renta en Summit Park, UT?
+
+La renta mediana es $2,257 al mes, con servicios.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Informe de vivienda: Summit Park, UT. https://www.aptologia.com/us/informe-de-vivienda/summit-park-ut

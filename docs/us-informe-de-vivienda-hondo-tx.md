@@ -1,0 +1,77 @@
+---
+title: "Informe de vivienda Hondo, TX: precios, renta e ingreso"
+description: "En Hondo, TX la vivienda típica vale $228,400, la renta mediana es $1,460 al mes y el hogar mediano gana $62,032 al año. El 64% de los hogares es dueñ"
+---
+
+# Informe de vivienda Hondo, TX: precios, renta e ingreso
+
+*En Hondo, TX la vivienda típica vale $228,400, la renta mediana es $1,460 al mes y el hogar mediano gana $62,032 al año. El 64% de los hogares es dueño de su vivienda.*
+
+Según Aptología, en Hondo, TX la vivienda típica vale $228,400, la renta mediana es $1,460 al mes y el hogar mediano gana $62,032 al año. ([Informe de vivienda Hondo, TX: precios, renta e ingreso](https://www.aptologia.com/us/informe-de-vivienda/hondo-tx))
+
+## Informe de vivienda: Hondo, TX
+
+En Hondo, TX la vivienda típica vale $228,400, la renta mediana es $1,460 al mes y el hogar mediano gana $62,032 al año. El 64% de los hogares es dueño de su vivienda.
+
+| Mediana | Hondo | Texas | EE. UU. |
+| --- | --- | --- | --- |
+| Valor de la vivienda | $228,400 | $283,800 | $332,700 |
+| Renta con servicios | $1,460 | $1,403 | $1,413 |
+| Renta, 1 recámara | $507 | $1,237 | $1,235 |
+| Renta, 2 recámaras | $1,308 | $1,395 | $1,407 |
+| Ingreso del hogar | $62,032 | $78,476 | $80,734 |
+| Predial al año | $2,713 | $4,232 | $3,119 |
+| Dueños de su vivienda | 64.0% | 62.6% | 65.2% |
+| Habitantes | 8,713 | 30,188,424 | 334,922,499 |
+
+## Qué dicen las cifras
+
+- La vivienda vale más que en el 31% de los 6,663 lugares de EE. UU. con 5,000 habitantes o más; la renta es mayor que en el 56%.
+- Un año de renta mediana se lleva el 28.2% del ingreso mediano del hogar.
+- Comprar la vivienda típica con 20% de enganche pide $45,680 en efectivo y unos $62,897 de ingreso anual con una tasa de 7.21%.
+## Hondo en comparación
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Hondo, TX | $228,400 | $1,460 | $62,032 |
+| Texas | $283,800 | $1,403 | $78,476 |
+| Estados Unidos | $332,700 | $1,413 | $80,734 |
+
+## Lugares cerca de Hondo
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Lakehills, TX | $259,000 | $1,046 | $90,110 |
+| Pearsall, TX | $106,700 | $948 | $49,198 |
+| Helotes, TX | $399,000 | $2,500 | $132,675 |
+| Leon Valley, TX | $253,200 | $1,187 | $59,481 |
+| Scenic Oaks, TX | $563,100 | $1,835 | $174,962 |
+| Uvalde, TX | $136,800 | $994 | $51,141 |
+| San Antonio, TX | $235,700 | $1,324 | $65,056 |
+| Boerne, TX | $457,900 | $1,589 | $84,541 |
+| Fair Oaks Ranch, TX | $657,600 | $2,108 | $174,327 |
+| Alamo Heights, TX | $779,400 | $1,727 | $183,088 |
+| Terrell Hills, TX | $838,400 | $1,078 | $186,400 |
+| Sandy Oaks, TX | $120,300 | $1,309 | $50,806 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEngancheRentar o comprarPrecio frente al ingresoCosto de vidaLas más baratas de TexasDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Cuánto vale una casa en Hondo, TX?
+
+El valor mediano es $228,400 (Censo, 2020–2024).
+
+### ¿Cuánto cuesta la renta en Hondo, TX?
+
+La renta mediana es $1,460 al mes, con servicios.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Informe de vivienda: Hondo, TX. https://www.aptologia.com/us/informe-de-vivienda/hondo-tx

@@ -1,0 +1,77 @@
+---
+title: "Informe de vivienda Woodbury (Nassau County), NY: precios, renta e ingreso"
+description: "En Woodbury (Nassau County), NY la vivienda típica vale $1,003,400, la renta mediana es $3,321 al mes y el hogar mediano gana $191,321 al año. El 87% "
+---
+
+# Informe de vivienda Woodbury (Nassau County), NY: precios, renta e ingreso
+
+*En Woodbury (Nassau County), NY la vivienda típica vale $1,003,400, la renta mediana es $3,321 al mes y el hogar mediano gana $191,321 al año. El 87% de los hogares es dueño de su vivienda.*
+
+Según Aptología, en Woodbury (Nassau County), NY la vivienda típica vale $1,003,400, la renta mediana es $3,321 al mes y el hogar mediano gana $191,321 al año. (https://www.aptologia.com/us/informe-de-vivienda/woodbury-nassau-county-ny)
+
+## Informe de vivienda: Woodbury (Nassau County), NY
+
+En Woodbury (Nassau County), NY la vivienda típica vale $1,003,400, la renta mediana es $3,321 al mes y el hogar mediano gana $191,321 al año. El 87% de los hogares es dueño de su vivienda.
+
+| Mediana | Woodbury (Nassau County) | Nueva York | EE. UU. |
+| --- | --- | --- | --- |
+| Valor de la vivienda | $1,003,400 | $423,800 | $332,700 |
+| Renta con servicios | $3,321 | $1,621 | $1,413 |
+| Renta, 1 recámara | $3,230 | $1,533 | $1,235 |
+| Renta, 2 recámaras | $3,500+ | $1,620 | $1,407 |
+| Ingreso del hogar | $191,321 | $85,974 | $80,734 |
+| Predial al año | $10,000+ | $6,582 | $3,119 |
+| Dueños de su vivienda | 87.2% | 54.3% | 65.2% |
+| Habitantes | 9,348 | 19,852,366 | 334,922,499 |
+
+## Qué dicen las cifras
+
+- La vivienda vale más que en el 96% de los 6,663 lugares de EE. UU. con 5,000 habitantes o más; la renta es mayor que en el 98%.
+- Un año de renta mediana se lleva el 20.8% del ingreso mediano del hogar.
+- Comprar la vivienda típica con 20% de enganche pide $200,680 en efectivo y unos $269,466 de ingreso anual con una tasa de 7.21%.
+## Woodbury (Nassau County) en comparación
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Woodbury (Nassau County), NY | $1,003,400 | $3,321 | $191,321 |
+| Nueva York | $423,800 | $1,621 | $85,974 |
+| Estados Unidos | $332,700 | $1,413 | $80,734 |
+
+## Lugares cerca de Woodbury (Nassau County)
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Syosset, NY | $874,300 | $3,036 | $187,273 |
+| West Hills, NY | $741,900 | $2,939 | $185,745 |
+| Plainview, NY | $796,300 | $3,392 | $189,906 |
+| Huntington Station, NY | $578,000 | $2,052 | $135,477 |
+| Melville, NY | $788,900 | $3,500+ | $159,922 |
+| South Huntington, NY | $636,800 | $1,908 | $147,569 |
+| Jericho, NY | $948,400 | $2,661 | $167,935 |
+| Oyster Bay, NY | $695,500 | $2,225 | $111,264 |
+| Bethpage, NY | $605,900 | $2,014 | $122,257 |
+| Hicksville, NY | $634,100 | $3,113 | $144,471 |
+| Huntington, NY | $767,000 | $2,529 | $168,095 |
+| New Cassel, NY | $509,100 | $2,134 | $155,443 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEngancheRentar o comprarPrecio frente al ingresoCosto de vidaLas más baratas de Nueva YorkDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Cuánto vale una casa en Woodbury (Nassau County), NY?
+
+El valor mediano es $1,003,400 (Censo, 2020–2024).
+
+### ¿Cuánto cuesta la renta en Woodbury (Nassau County), NY?
+
+La renta mediana es $3,321 al mes, con servicios.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Informe de vivienda: Woodbury (Nassau County), NY. https://www.aptologia.com/us/informe-de-vivienda/woodbury-nassau-county-ny

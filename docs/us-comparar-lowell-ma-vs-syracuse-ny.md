@@ -1,0 +1,116 @@
+---
+title: "Costo de vida: Lowell, MA vs. Syracuse, NY, renta, casas e impuestos"
+description: "Rentar en Lowell cuesta 34% más que en Syracuse: la renta mediana pedida es de $2,150 al mes, frente a $1,600. Una casa típica vale $429,200 en Lowell"
+---
+
+# Costo de vida: Lowell, MA vs. Syracuse, NY, renta, casas e impuestos
+
+*Rentar en Lowell cuesta 34% más que en Syracuse: la renta mediana pedida es de $2,150 al mes, frente a $1,600. Una casa típica vale $429,200 en Lowell y $138,400 en Syracuse.*
+
+Según Aptología, rentar en Lowell cuesta 34% más que en Syracuse: la renta mediana pedida es de $2,150 al mes, frente a $1,600. ([Costo de vida: Lowell, MA vs. Syracuse, NY, renta, casas e impuestos](https://www.aptologia.com/us/comparar/lowell-ma-vs-syracuse-ny))
+
+Estados Unidos · Comparar ciudades
+
+## Lowell o Syracuse: comparación
+
+Rentar en Lowell cuesta 34% más que en Syracuse: la renta mediana pedida es de $2,150 al mes, frente a $1,600. Una casa típica vale $429,200 en Lowell y $138,400 en Syracuse.
+
+859 en renta en Lowell, MA hoy · mediana $2,150/mes
+
+- Apartamento de 1 recámara · $1,650/mes
+- Apartamento de estudio · $1,700/mes
+- Apartamento de 1 recámara · $1,725/mes
+Ver todas en Lowell, MA →
+
+1,218 en renta en Syracuse, NY hoy · mediana $1,595/mes
+
+- Apartamento de 1 recámara · $1,050/mes
+- Apartamento de 2 recámaras · $1,095/mes
+- Apartamento de 2 recámaras · $1,100/mes
+Ver todas en Syracuse, NY →
+
+|  | Lowell | Syracuse |
+| --- | --- | --- |
+| Habitantes (2025) | 119,971 | 144,896 |
+| Cambio desde 2020 | +3.6% | −2.2% |
+| Renta mediana pedida | $2,150 | $1,600 |
+| Renta típica que se paga | $1,625 | $1,039 |
+| Renta que se paga, 2 recámaras | $1,647 | $1,066 |
+| Valor de la casa | $429,200 | $138,400 |
+| Ingreso del hogar | $78,658 | $47,819 |
+| Predial al año | $4,499 | $3,210 |
+| Predial sobre el valor de la casa | 1.05% | 2.32% |
+| Viven en casa propia | 43% | 42% |
+| Viaje al trabajo, ida | 28 min | 18 min |
+| Edad mediana | 35.6 | 31.8 |
+
+La renta pedida es la de hoy en 417 viviendas de Lowell y 757 de Syracuse. La renta típica es la que pagan todos los inquilinos, también los que llegaron hace años, en 2020–2024.
+
+## Cuánto hay que ganar en cada ciudad
+
+| Ingreso al año | Lowell | Syracuse |
+| --- | --- | --- |
+| Para rentar | $86,000 | $64,000 |
+| Para comprar una casa típica | $109,100 | $41,500 |
+
+Para rentar: el 30% del ingreso va a la renta. Para comprar: 20% de enganche, préstamo a 30 años al 6.5%, predial incluido, y el 28% del ingreso para la cuota. El seguro va aparte.
+
+## Viviendas en las dos ciudades
+
+- Rentar en Lowell
+- Casas en venta en Lowell
+- Rentar en Syracuse
+- Casas en venta en Syracuse
+Buscar mi apartamentoTe buscamos apartamento en Syracuse y confirmamos que siga disponible.
+
+## Más de cada ciudad
+
+- Costo de vida en Lowell
+- Impuesto predial en Lowell
+- Población de Lowell
+- Costo de vida en Syracuse
+- Impuesto predial en Syracuse
+- Población de Syracuse
+## Preguntas
+
+### ¿Dónde es más barato rentar, en Lowell o en Syracuse?
+
+Rentar en Lowell cuesta 34% más que en Syracuse: la renta mediana pedida es de $2,150 al mes, frente a $1,600.
+
+### ¿En qué ciudad es más bajo el impuesto predial?
+
+En Lowell. Los dueños pagan cerca del 1.05% del valor de la casa al año, frente al 2.32% en Syracuse.
+
+### ¿Cuál es más grande, Lowell o Syracuse?
+
+Syracuse, con 144,896 habitantes en 2025. Lowell tiene 119,971.
+
+### ¿A qué distancia está Lowell de Syracuse?
+
+Unas 246 millas en línea recta.
+
+## Otras comparaciones
+
+- Boston vs. Lowell
+- Cambridge vs. Lowell
+- Lowell vs. Springfield
+- Lowell vs. Worcester
+- Lowell vs. New Haven
+- Lowell vs. Stamford
+- Lowell vs. Newark
+- Lowell vs. Paterson
+- Lowell vs. Yonkers
+- Lowell vs. Philadelphia
+- Amherst vs. Syracuse
+- Buffalo vs. Syracuse
+- Nueva York vs. Syracuse
+- North Hempstead vs. Syracuse
+- Ramapo vs. Syracuse
+- Rochester vs. Syracuse
+- Syracuse vs. Yonkers
+- Boston vs. Syracuse
+- Springfield vs. Syracuse
+- Cambridge vs. Syracuse
+La renta pedida es del 18 de diciembre de 2026. La población es del 1 de julio de 2025. Las demás cifras son oficiales y cubren 2020–2024.
+
+- View in English

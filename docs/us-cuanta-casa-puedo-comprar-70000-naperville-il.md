@@ -1,0 +1,76 @@
+---
+title: "$70,000 al año en Naperville, IL: qué renta y qué casa pagas"
+description: "Con $70,000 al año en Naperville, IL puedes pagar hasta $1,750 de renta; la mediana es $1,885. Podrías comprar una casa de unos $234,057, y la típica "
+---
+
+# $70,000 al año en Naperville, IL: qué renta y qué casa pagas
+
+*Con $70,000 al año en Naperville, IL puedes pagar hasta $1,750 de renta; la mediana es $1,885. Podrías comprar una casa de unos $234,057, y la típica vale $540,200.*
+
+Según Aptología, con $70,000 al año en Naperville, IL puedes pagar hasta $1,750 de renta; la mediana es $1,885. (https://www.aptologia.com/us/cuanta-casa-puedo-comprar/70000/naperville-il)
+
+## ¿Se puede vivir en Naperville, IL con $70,000 al año?
+
+Con $70,000 al año en Naperville, IL puedes pagar hasta $1,750 de renta; la mediana es $1,885. Podrías comprar una casa de unos $234,057, y la típica vale $540,200.
+
+## Rentar
+
+| Tamaño | Renta mediana | Parte de tu ingreso |
+| --- | --- | --- |
+| 1 recámara | $1,643 | 28% |
+| 2 recámaras | $1,935 | 33% |
+| Todos los tamaños | $1,885 | 32% |
+
+## Comprar
+
+| Con 20% de enganche |  |
+| --- | --- |
+| Pago que aguantas (28%) | $1,633 |
+| Pago de la vivienda típica | $3,770 |
+| Casa que te alcanza | $234,057 |
+| Ingreso para la vivienda típica | $161,559 |
+
+Para comprar la vivienda típica con este sueldo haría falta cerca del 78% de enganche ($422,460).
+
+El Censo no publica la mediana exacta del predial cuando pasa de $10,000 al año. Usamos $10,000, así que el costo real es mayor.
+
+$70,000 al año son $33.65 por hora a tiempo completo. El hogar mediano en Naperville, IL gana $155,105.
+
+## Otros sueldos aquí
+
+| Sueldo | Renta al 30% | Casa que te alcanza |
+| --- | --- | --- |
+| $40,000 | $1,000 | $133,747 |
+| $50,000 | $1,250 | $167,183 |
+| $60,000 | $1,500 | $200,620 |
+| $70,000 | $1,750 | $234,057 |
+| $75,000 | $1,875 | $250,775 |
+| $80,000 | $2,000 | $267,494 |
+| $90,000 | $2,250 | $300,930 |
+| $100,000 | $2,500 | $334,367 |
+| $120,000 | $3,000 | $401,240 |
+| $150,000 | $3,750 | $501,550 |
+| $200,000 | $5,000 | $668,734 |
+| $250,000 | $6,250 | $835,917 |
+
+## $70,000 en ciudades grandes cercanas
+
+Aurora, ILJoliet, ILElgin, ILChicago, ILRockford, ILMilwaukee, WIPeoria, ILMadison, WISouth Bend, INDavenport, IA
+
+## Relacionado
+
+Ingreso para rentarSalario por hora para rentarIngreso para comprarRentar o comprarInforme de vivienda$70,000 en todo el paísPago de hipoteca por montoCalculadora con tus númerosDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Es buen sueldo $70,000 en Naperville, IL?
+
+No para la renta mediana con un solo sueldo: $1,885 se llevarían el 32% del ingreso.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Se puede vivir en Naperville, IL con $70,000 al año? https://www.aptologia.com/us/cuanta-casa-puedo-comprar/70000/naperville-il

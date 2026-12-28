@@ -1,0 +1,116 @@
+---
+title: "Costo de vida: Lehi, UT vs. Murray, UT, renta, casas e impuestos"
+description: "Rentar en Lehi cuesta 31% más que en Murray: la renta mediana pedida es de $1,900 al mes, frente a $1,449. Una casa típica vale $612,100 en Lehi y $50"
+---
+
+# Costo de vida: Lehi, UT vs. Murray, UT, renta, casas e impuestos
+
+*Rentar en Lehi cuesta 31% más que en Murray: la renta mediana pedida es de $1,900 al mes, frente a $1,449. Una casa típica vale $612,100 en Lehi y $507,500 en Murray.*
+
+Según Aptología, rentar en Lehi cuesta 31% más que en Murray: la renta mediana pedida es de $1,900 al mes, frente a $1,449. (https://www.aptologia.com/us/comparar/lehi-ut-vs-murray-ut)
+
+Estados Unidos · Comparar ciudades
+
+## Lehi o Murray: comparación
+
+Rentar en Lehi cuesta 31% más que en Murray: la renta mediana pedida es de $1,900 al mes, frente a $1,449. Una casa típica vale $612,100 en Lehi y $507,500 en Murray.
+
+363 en renta en Lehi, UT hoy · mediana $1,900/mes
+
+- Apartamento de 1 recámara · $1,145/mes
+- Apartamento de 2 recámaras · $1,275/mes
+- Apartamento de 2 recámaras · $1,345/mes
+Ver todas en Lehi, UT →
+
+393 en renta en Murray, UT hoy · mediana $1,470/mes
+
+- Apartamento de 2 recámaras · $1,168/mes
+- Apartamento de 2 recámaras · $1,195/mes
+- Apartamento de 1 recámara · $1,199/mes
+Ver todas en Murray, UT →
+
+|  | Lehi | Murray |
+| --- | --- | --- |
+| Habitantes (2025) | 95,313 | 53,297 |
+| Cambio desde 2020 | +24.0% | +5.3% |
+| Renta mediana pedida | $1,900 | $1,449 |
+| Renta típica que se paga | $1,964 | $1,500 |
+| Renta que se paga, 2 recámaras | $1,747 | $1,476 |
+| Valor de la casa | $612,100 | $507,500 |
+| Ingreso del hogar | $131,299 | $90,746 |
+| Predial al año | $2,441 | $2,422 |
+| Predial sobre el valor de la casa | 0.40% | 0.48% |
+| Viven en casa propia | 75% | 65% |
+| Viaje al trabajo, ida | 24 min | 21 min |
+| Edad mediana | 26.9 | 38.7 |
+
+La renta pedida es la de hoy en 237 viviendas de Lehi y 317 de Murray. La renta típica es la que pagan todos los inquilinos, también los que llegaron hace años, en 2020–2024.
+
+## Cuánto hay que ganar en cada ciudad
+
+| Ingreso al año | Lehi | Murray |
+| --- | --- | --- |
+| Para rentar | $76,000 | $58,000 |
+| Para comprar una casa típica | $141,400 | $118,600 |
+
+Para rentar: el 30% del ingreso va a la renta. Para comprar: 20% de enganche, préstamo a 30 años al 6.5%, predial incluido, y el 28% del ingreso para la cuota. El seguro va aparte.
+
+## Viviendas en las dos ciudades
+
+- Rentar en Lehi
+- Casas en venta en Lehi
+- Rentar en Murray
+- Casas en venta en Murray
+Buscar mi apartamentoTe buscamos apartamento en Murray y confirmamos que siga disponible.
+
+## Más de cada ciudad
+
+- Costo de vida en Lehi
+- Impuesto predial en Lehi
+- Población de Lehi
+- Costo de vida en Murray
+- Impuesto predial en Murray
+- Población de Murray
+## Preguntas
+
+### ¿Dónde es más barato rentar, en Lehi o en Murray?
+
+Rentar en Lehi cuesta 31% más que en Murray: la renta mediana pedida es de $1,900 al mes, frente a $1,449.
+
+### ¿En qué ciudad es más bajo el impuesto predial?
+
+En Lehi. Los dueños pagan cerca del 0.40% del valor de la casa al año, frente al 0.48% en Murray.
+
+### ¿Cuál es más grande, Lehi o Murray?
+
+Lehi, con 95,313 habitantes en 2025. Murray tiene 53,297.
+
+### ¿A qué distancia está Lehi de Murray?
+
+Unas 16 millas en línea recta.
+
+## Otras comparaciones
+
+- Lehi vs. Provo
+- Lehi vs. St. George
+- Lehi vs. Salt Lake City
+- Lehi vs. West Jordan
+- Lehi vs. West Valley City
+- Lehi vs. Orem
+- Lehi vs. Sandy
+- Lehi vs. Ogden
+- Lehi vs. South Jordan
+- Layton vs. Lehi
+- Murray vs. Pocatello
+- Murray vs. Twin Falls
+- Eagle Mountain vs. Murray
+- Herriman vs. Murray
+- Layton vs. Murray
+- Logan vs. Murray
+- Millcreek vs. Murray
+- Murray vs. Ogden
+- Murray vs. Orem
+- Murray vs. Provo
+La renta pedida es del 18 de diciembre de 2026. La población es del 1 de julio de 2025. Las demás cifras son oficiales y cubren 2020–2024.
+
+- View in English

@@ -1,0 +1,77 @@
+---
+title: "Informe de vivienda Escanaba, MI: precios, renta e ingreso"
+description: "En Escanaba, MI la vivienda típica vale $125,200, la renta mediana es $657 al mes y el hogar mediano gana $45,369 al año. El 64% de los hogares es due"
+---
+
+# Informe de vivienda Escanaba, MI: precios, renta e ingreso
+
+*En Escanaba, MI la vivienda típica vale $125,200, la renta mediana es $657 al mes y el hogar mediano gana $45,369 al año. El 64% de los hogares es dueño de su vivienda.*
+
+Según Aptología, en Escanaba, MI la vivienda típica vale $125,200, la renta mediana es $657 al mes y el hogar mediano gana $45,369 al año. (https://www.aptologia.com/us/informe-de-vivienda/escanaba-mi)
+
+## Informe de vivienda: Escanaba, MI
+
+En Escanaba, MI la vivienda típica vale $125,200, la renta mediana es $657 al mes y el hogar mediano gana $45,369 al año. El 64% de los hogares es dueño de su vivienda.
+
+| Mediana | Escanaba | Michigan | EE. UU. |
+| --- | --- | --- | --- |
+| Valor de la vivienda | $125,200 | $231,600 | $332,700 |
+| Renta con servicios | $657 | $1,129 | $1,413 |
+| Renta, 1 recámara | $402 | $923 | $1,235 |
+| Renta, 2 recámaras | $759 | $1,162 | $1,407 |
+| Ingreso del hogar | $45,369 | $72,875 | $80,734 |
+| Predial al año | $1,843 | $2,904 | $3,119 |
+| Dueños de su vivienda | 63.9% | 73.2% | 65.2% |
+| Habitantes | 12,354 | 10,077,761 | 334,922,499 |
+
+## Qué dicen las cifras
+
+- La vivienda vale más que en el 7% de los 6,663 lugares de EE. UU. con 5,000 habitantes o más; la renta es mayor que en el 1%.
+- Un año de renta mediana se lleva el 17.4% del ingreso mediano del hogar.
+- Comprar la vivienda típica con 20% de enganche pide $25,040 en efectivo y unos $35,749 de ingreso anual con una tasa de 7.21%.
+## Escanaba en comparación
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Escanaba, MI | $125,200 | $657 | $45,369 |
+| Michigan | $231,600 | $1,129 | $72,875 |
+| Estados Unidos | $332,700 | $1,413 | $80,734 |
+
+## Lugares cerca de Escanaba
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Gladstone, MI | $118,600 | $910 | $54,970 |
+| Iron Mountain, MI | $141,600 | $744 | $59,405 |
+| Kingsford, MI | $132,100 | $917 | $61,635 |
+| Menominee, MI | $104,400 | $735 | $49,432 |
+| Marinette, WI | $120,200 | $807 | $58,638 |
+| Ishpeming, MI | $111,900 | $733 | $52,754 |
+| Marquette, MI | $274,700 | $1,011 | $55,613 |
+| Sturgeon Bay, WI | $236,300 | $1,097 | $59,926 |
+| Suamico, WI | $366,900 | $1,188 | $118,337 |
+| Howard, WI | $315,700 | $1,102 | $85,477 |
+| Green Bay, WI | $207,200 | $932 | $66,206 |
+| Bellevue, WI | $299,100 | $1,154 | $84,672 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEngancheRentar o comprarPrecio frente al ingresoCosto de vidaLas más baratas de MichiganDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Cuánto vale una casa en Escanaba, MI?
+
+El valor mediano es $125,200 (Censo, 2020–2024).
+
+### ¿Cuánto cuesta la renta en Escanaba, MI?
+
+La renta mediana es $657 al mes, con servicios.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Informe de vivienda: Escanaba, MI. https://www.aptologia.com/us/informe-de-vivienda/escanaba-mi

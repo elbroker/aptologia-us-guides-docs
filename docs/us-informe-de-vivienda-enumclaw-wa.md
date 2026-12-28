@@ -1,0 +1,77 @@
+---
+title: "Informe de vivienda Enumclaw, WA: precios, renta e ingreso"
+description: "En Enumclaw, WA la vivienda típica vale $524,600, la renta mediana es $1,954 al mes y el hogar mediano gana $121,250 al año. El 74% de los hogares es "
+---
+
+# Informe de vivienda Enumclaw, WA: precios, renta e ingreso
+
+*En Enumclaw, WA la vivienda típica vale $524,600, la renta mediana es $1,954 al mes y el hogar mediano gana $121,250 al año. El 74% de los hogares es dueño de su vivienda.*
+
+Según Aptología, en Enumclaw, WA la vivienda típica vale $524,600, la renta mediana es $1,954 al mes y el hogar mediano gana $121,250 al año. ([Aptología](https://www.aptologia.com/us/informe-de-vivienda/enumclaw-wa))
+
+## Informe de vivienda: Enumclaw, WA
+
+En Enumclaw, WA la vivienda típica vale $524,600, la renta mediana es $1,954 al mes y el hogar mediano gana $121,250 al año. El 74% de los hogares es dueño de su vivienda.
+
+| Mediana | Enumclaw | Washington | EE. UU. |
+| --- | --- | --- | --- |
+| Valor de la vivienda | $524,600 | $564,600 | $332,700 |
+| Renta con servicios | $1,954 | $1,760 | $1,413 |
+| Renta, 1 recámara | $1,473 | $1,568 | $1,235 |
+| Renta, 2 recámaras | $1,751 | $1,756 | $1,407 |
+| Ingreso del hogar | $121,250 | $98,141 | $80,734 |
+| Predial al año | $3,933 | $4,556 | $3,119 |
+| Dueños de su vivienda | 74.3% | 63.8% | 65.2% |
+| Habitantes | 12,798 | 7,816,116 | 334,922,499 |
+
+## Qué dicen las cifras
+
+- La vivienda vale más que en el 78% de los 6,663 lugares de EE. UU. con 5,000 habitantes o más; la renta es mayor que en el 81%.
+- Un año de renta mediana se lleva el 19.3% del ingreso mediano del hogar.
+- Comprar la vivienda típica con 20% de enganche pide $104,920 en efectivo y unos $136,257 de ingreso anual con una tasa de 7.21%.
+## Enumclaw en comparación
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Enumclaw, WA | $524,600 | $1,954 | $121,250 |
+| Washington | $564,600 | $1,760 | $98,141 |
+| Estados Unidos | $332,700 | $1,413 | $80,734 |
+
+## Lugares cerca de Enumclaw
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Buckley, WA | $574,100 | $1,992 | $124,583 |
+| Black Diamond, WA | $779,100 | $1,453 | $141,383 |
+| Bonney Lake, WA | $607,900 | $2,256 | $136,845 |
+| Prairie Ridge, WA | $462,000 | $1,965 | $114,356 |
+| Lake Tapps, WA | $742,400 | $2,091 | $148,005 |
+| Lake Morton-Berrydale, WA | $714,200 | $2,017 | $129,833 |
+| Tehaleh, WA | $741,700 | $3,365 | $155,646 |
+| Maple Valley, WA | $724,700 | $2,304 | $152,885 |
+| Sumner, WA | $519,900 | $1,974 | $98,191 |
+| Auburn, WA | $547,900 | $1,786 | $97,884 |
+| Orting, WA | $493,100 | $2,284 | $132,877 |
+| Pacific, WA | $489,100 | $1,692 | $115,625 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEngancheRentar o comprarPrecio frente al ingresoCosto de vidaLas más baratas de WashingtonDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Cuánto vale una casa en Enumclaw, WA?
+
+El valor mediano es $524,600 (Censo, 2020–2024).
+
+### ¿Cuánto cuesta la renta en Enumclaw, WA?
+
+La renta mediana es $1,954 al mes, con servicios.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Informe de vivienda: Enumclaw, WA. https://www.aptologia.com/us/informe-de-vivienda/enumclaw-wa

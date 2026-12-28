@@ -1,0 +1,84 @@
+---
+title: "Rent vs. Buy in Addis, LA: $1,273 or $1,465 a Month"
+description: "Renting is cheaper month to month in Addis, LA: the median rent is $1,273, against $1,465 for the mortgage and property tax on the typical home, $192 "
+---
+
+# Rent vs. Buy in Addis, LA: $1,273 or $1,465 a Month
+
+*Renting is cheaper month to month in Addis, LA: the median rent is $1,273, against $1,465 for the mortgage and property tax on the typical home, $192 more.*
+
+According to Aptologia, renting is cheaper month to month in Addis, LA: the median rent is $1,273, against $1,465 for the mortgage and property tax on the typical home, $192 more. ([Aptologia](https://www.aptologia.com/us/rent-vs-buy/addis-la))
+
+## Is it cheaper to rent or buy in Addis, LA?
+
+Renting is cheaper month to month in Addis, LA: the median rent is $1,273, against $1,465 for the mortgage and property tax on the typical home, $192 more.
+
+## What owning costs a month
+
+| Item | A month |
+| --- | --- |
+| Principal and interest | $1,345 |
+| Property tax | $120 |
+| Total before insurance | $1,465 |
+| Of which interest in the first year | $1,189 |
+
+Typical home of $247,400, 20% down ($49,480), 30 years at 7.21%. Insurance, repairs and HOA fees are extra.
+
+The typical owned home is usually bigger than the typical rental, so this compares what people pay, not two identical homes.
+
+## At other mortgage rates
+
+| Rate | Buying a month | Against rent |
+| --- | --- | --- |
+| 4% | $1,065 | −$208 |
+| 5% | $1,183 | −$90 |
+| 6% | $1,307 | +$34 |
+| 7% | $1,437 | +$164 |
+| 8% | $1,573 | +$300 |
+
+## Addis compared
+
+| Place | Rent | Buying | Years of rent in the price |
+| --- | --- | --- | --- |
+| Addis, LA | $1,273 | $1,465 | 16.2 |
+| Louisiana | $1,064 | $1,275 | 17.0 |
+| United States | $1,413 | $2,068 | 19.6 |
+
+## Places near Addis
+
+| Place | Rent | Buying | Years of rent in the price |
+| --- | --- | --- | --- |
+| Plaquemine, LA | $880 | $984 | 16.7 |
+| Gardere, LA | $1,157 | $1,458 | 17.5 |
+| Baton Rouge, LA | $1,067 | $1,397 | 18.3 |
+| Oak Hills Place, LA | $1,422 | $2,662 | 25.7 |
+| Village St. George, LA | $1,451 | $1,517 | 14.5 |
+| Inniswold, LA | $1,550 | $2,107 | 18.8 |
+| St. Gabriel, LA | $1,017 | $1,483 | 19.6 |
+| Old Jefferson, LA | $1,357 | $1,425 | 14.7 |
+| Shenandoah, LA | $1,201 | $1,978 | 23.0 |
+| Baker, LA | $993 | $917 | 13.3 |
+| Prairieville, LA | $1,324 | $1,894 | 20.0 |
+| Central, LA | $1,309 | $1,725 | 18.4 |
+
+## Related
+
+Income needed to buyIncome needed to rentHourly wage to rentDown paymentPrice-to-income ratioHousing reportCost of livingCheapest cities in LouisianaU.S. housing data
+
+## Frequently asked questions
+
+### What is the price-to-rent ratio in Addis, LA?
+
+16.2: the typical home costs 16.2 years of median rent.
+
+### When does buying make sense?
+
+When you plan to stay long enough to recover closing and selling costs, and you have cash left after the down payment. The longer you stay, the more of each payment goes to your own equity.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+## How to cite this
+
+Aptologia (December 2026). Is it cheaper to rent or buy in Addis, LA? https://www.aptologia.com/us/rent-vs-buy/addis-la

@@ -1,0 +1,69 @@
+---
+title: "Informe de vivienda Chena Ridge, AK: precios, renta e ingreso"
+description: "En Chena Ridge, AK la vivienda típica vale $395,500, la renta mediana es $1,110 al mes y el hogar mediano gana $133,775 al año. El 76% de los hogares "
+---
+
+# Informe de vivienda Chena Ridge, AK: precios, renta e ingreso
+
+*En Chena Ridge, AK la vivienda típica vale $395,500, la renta mediana es $1,110 al mes y el hogar mediano gana $133,775 al año. El 76% de los hogares es dueño de su vivienda.*
+
+Según Aptología, en Chena Ridge, AK la vivienda típica vale $395,500, la renta mediana es $1,110 al mes y el hogar mediano gana $133,775 al año. ([Informe de vivienda Chena Ridge, AK: precios, renta e ingreso](https://www.aptologia.com/us/informe-de-vivienda/chena-ridge-ak))
+
+## Informe de vivienda: Chena Ridge, AK
+
+En Chena Ridge, AK la vivienda típica vale $395,500, la renta mediana es $1,110 al mes y el hogar mediano gana $133,775 al año. El 76% de los hogares es dueño de su vivienda.
+
+| Mediana | Chena Ridge | Alaska | EE. UU. |
+| --- | --- | --- | --- |
+| Valor de la vivienda | $395,500 | $352,900 | $332,700 |
+| Renta con servicios | $1,110 | $1,419 | $1,413 |
+| Renta, 1 recámara | $1,266 | $1,071 | $1,235 |
+| Renta, 2 recámaras | $1,151 | $1,434 | $1,407 |
+| Ingreso del hogar | $133,775 | $92,788 | $80,734 |
+| Predial al año | $4,850 | $3,901 | $3,119 |
+| Dueños de su vivienda | 75.7% | 66.8% | 65.2% |
+| Habitantes | 5,881 | 735,706 | 334,922,499 |
+
+## Qué dicen las cifras
+
+- La vivienda vale más que en el 64% de los 6,663 lugares de EE. UU. con 5,000 habitantes o más; la renta es mayor que en el 32%.
+- Un año de renta mediana se lleva el 10.0% del ingreso mediano del hogar.
+- Comprar la vivienda típica con 20% de enganche pide $79,100 en efectivo y unos $109,457 de ingreso anual con una tasa de 7.21%.
+## Chena Ridge en comparación
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Chena Ridge, AK | $395,500 | $1,110 | $133,775 |
+| Alaska | $352,900 | $1,419 | $92,788 |
+| Estados Unidos | $332,700 | $1,413 | $80,734 |
+
+## Lugares cerca de Chena Ridge
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| College, AK | $297,500 | $1,454 | $83,895 |
+| Fairbanks, AK | $268,400 | $1,496 | $73,534 |
+| Badger, AK | $310,600 | $1,629 | $97,183 |
+| Steele Creek, AK | $348,400 | $1,223 | $121,364 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEngancheRentar o comprarPrecio frente al ingresoCosto de vidaLas más baratas de AlaskaDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Cuánto vale una casa en Chena Ridge, AK?
+
+El valor mediano es $395,500 (Censo, 2020–2024).
+
+### ¿Cuánto cuesta la renta en Chena Ridge, AK?
+
+La renta mediana es $1,110 al mes, con servicios.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Informe de vivienda: Chena Ridge, AK. https://www.aptologia.com/us/informe-de-vivienda/chena-ridge-ak

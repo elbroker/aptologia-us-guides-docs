@@ -1,0 +1,77 @@
+---
+title: "Informe de vivienda Floral City, FL: precios, renta e ingreso"
+description: "En Floral City, FL la vivienda típica vale $232,000, la renta mediana es $617 al mes y el hogar mediano gana $62,025 al año. El 92% de los hogares es "
+---
+
+# Informe de vivienda Floral City, FL: precios, renta e ingreso
+
+*En Floral City, FL la vivienda típica vale $232,000, la renta mediana es $617 al mes y el hogar mediano gana $62,025 al año. El 92% de los hogares es dueño de su vivienda.*
+
+Según Aptología, en Floral City, FL la vivienda típica vale $232,000, la renta mediana es $617 al mes y el hogar mediano gana $62,025 al año. ([Informe de vivienda Floral City, FL: precios, renta e ingreso](https://www.aptologia.com/us/informe-de-vivienda/floral-city-fl))
+
+## Informe de vivienda: Floral City, FL
+
+En Floral City, FL la vivienda típica vale $232,000, la renta mediana es $617 al mes y el hogar mediano gana $62,025 al año. El 92% de los hogares es dueño de su vivienda.
+
+| Mediana | Floral City | Florida | EE. UU. |
+| --- | --- | --- | --- |
+| Valor de la vivienda | $232,000 | $359,000 | $332,700 |
+| Renta con servicios | $617 | $1,669 | $1,413 |
+| Renta, 1 recámara | – | $1,430 | $1,235 |
+| Renta, 2 recámaras | – | $1,664 | $1,407 |
+| Ingreso del hogar | $62,025 | $74,568 | $80,734 |
+| Predial al año | $1,454 | $2,730 | $3,119 |
+| Dueños de su vivienda | 91.9% | 67.6% | 65.2% |
+| Habitantes | 5,437 | 22,416,077 | 334,922,499 |
+
+## Qué dicen las cifras
+
+- La vivienda vale más que en el 32% de los 6,663 lugares de EE. UU. con 5,000 habitantes o más; la renta es mayor que en el 0%.
+- Un año de renta mediana se lleva el 11.9% del ingreso mediano del hogar.
+- Comprar la vivienda típica con 20% de enganche pide $46,400 en efectivo y unos $59,239 de ingreso anual con una tasa de 7.21%.
+## Floral City en comparación
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Floral City, FL | $232,000 | $617 | $62,025 |
+| Florida | $359,000 | $1,669 | $74,568 |
+| Estados Unidos | $332,700 | $1,413 | $80,734 |
+
+## Lugares cerca de Floral City
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Inverness Highlands South, FL | $216,800 | $1,289 | $60,750 |
+| Inverness, FL | $203,000 | $975 | $43,523 |
+| Sugarmill Woods, FL | $332,600 | $1,276 | $71,426 |
+| Lecanto, FL | $316,900 | $1,304 | $56,215 |
+| Citrus Hills, FL | $436,600 | $1,527 | $85,837 |
+| Brooksville, FL | $141,000 | $1,137 | $54,926 |
+| Homosassa Springs, FL | $158,200 | $939 | $48,049 |
+| South Brooksville, FL | $245,300 | $1,260 | $61,196 |
+| Beverly Hills, FL | $164,500 | $1,199 | $46,488 |
+| Hernando, FL | $209,700 | $964 | $43,076 |
+| Pine Ridge, FL | $384,800 | $1,530 | $71,014 |
+| North Weeki Wachee, FL | $328,700 | $1,746 | $64,891 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEngancheRentar o comprarPrecio frente al ingresoCosto de vidaLas más baratas de FloridaDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Cuánto vale una casa en Floral City, FL?
+
+El valor mediano es $232,000 (Censo, 2020–2024).
+
+### ¿Cuánto cuesta la renta en Floral City, FL?
+
+La renta mediana es $617 al mes, con servicios.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Informe de vivienda: Floral City, FL. https://www.aptologia.com/us/informe-de-vivienda/floral-city-fl

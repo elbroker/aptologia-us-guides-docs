@@ -1,0 +1,77 @@
+---
+title: "Informe de vivienda Connell, WA: precios, renta e ingreso"
+description: "En Connell, WA la vivienda típica vale $313,600, la renta mediana es $1,011 al mes y el hogar mediano gana $77,721 al año. El 73% de los hogares es du"
+---
+
+# Informe de vivienda Connell, WA: precios, renta e ingreso
+
+*En Connell, WA la vivienda típica vale $313,600, la renta mediana es $1,011 al mes y el hogar mediano gana $77,721 al año. El 73% de los hogares es dueño de su vivienda.*
+
+Según Aptología, en Connell, WA la vivienda típica vale $313,600, la renta mediana es $1,011 al mes y el hogar mediano gana $77,721 al año. (https://www.aptologia.com/us/informe-de-vivienda/connell-wa)
+
+## Informe de vivienda: Connell, WA
+
+En Connell, WA la vivienda típica vale $313,600, la renta mediana es $1,011 al mes y el hogar mediano gana $77,721 al año. El 73% de los hogares es dueño de su vivienda.
+
+| Mediana | Connell | Washington | EE. UU. |
+| --- | --- | --- | --- |
+| Valor de la vivienda | $313,600 | $564,600 | $332,700 |
+| Renta con servicios | $1,011 | $1,760 | $1,413 |
+| Renta, 1 recámara | – | $1,568 | $1,235 |
+| Renta, 2 recámaras | – | $1,756 | $1,407 |
+| Ingreso del hogar | $77,721 | $98,141 | $80,734 |
+| Predial al año | $1,731 | $4,556 | $3,119 |
+| Dueños de su vivienda | 73.4% | 63.8% | 65.2% |
+| Habitantes | 5,054 | 7,816,116 | 334,922,499 |
+
+## Qué dicen las cifras
+
+- La vivienda vale más que en el 49% de los 6,663 lugares de EE. UU. con 5,000 habitantes o más; la renta es mayor que en el 24%.
+- Un año de renta mediana se lleva el 15.6% del ingreso mediano del hogar.
+- Comprar la vivienda típica con 20% de enganche pide $62,720 en efectivo y unos $79,238 de ingreso anual con una tasa de 7.21%.
+## Connell en comparación
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Connell, WA | $313,600 | $1,011 | $77,721 |
+| Washington | $564,600 | $1,760 | $98,141 |
+| Estados Unidos | $332,700 | $1,413 | $80,734 |
+
+## Lugares cerca de Connell
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Othello, WA | $290,700 | $882 | $65,849 |
+| Pasco, WA | $376,300 | $1,227 | $85,586 |
+| Richland, WA | $436,700 | $1,468 | $95,813 |
+| Finley, WA | $382,500 | $1,099 | $92,231 |
+| West Richland, WA | $448,300 | $1,590 | $119,892 |
+| Kennewick, WA | $370,700 | $1,240 | $73,576 |
+| Moses Lake, WA | $310,000 | $1,216 | $74,752 |
+| Walla Walla, WA | $393,600 | $1,323 | $66,748 |
+| College Place, WA | $366,600 | $1,186 | $61,914 |
+| Prosser, WA | $314,000 | $944 | $76,985 |
+| Milton-Freewater, OR | $240,000 | $877 | $52,183 |
+| Ephrata, WA | $252,000 | $1,106 | $69,551 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEngancheRentar o comprarPrecio frente al ingresoCosto de vidaLas más baratas de WashingtonDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Cuánto vale una casa en Connell, WA?
+
+El valor mediano es $313,600 (Censo, 2020–2024).
+
+### ¿Cuánto cuesta la renta en Connell, WA?
+
+La renta mediana es $1,011 al mes, con servicios.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Informe de vivienda: Connell, WA. https://www.aptologia.com/us/informe-de-vivienda/connell-wa

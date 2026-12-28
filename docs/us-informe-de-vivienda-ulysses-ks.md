@@ -1,0 +1,77 @@
+---
+title: "Informe de vivienda Ulysses, KS: precios, renta e ingreso"
+description: "En Ulysses, KS la vivienda típica vale $97,400, la renta mediana es $717 al mes y el hogar mediano gana $63,857 al año. El 73% de los hogares es dueño"
+---
+
+# Informe de vivienda Ulysses, KS: precios, renta e ingreso
+
+*En Ulysses, KS la vivienda típica vale $97,400, la renta mediana es $717 al mes y el hogar mediano gana $63,857 al año. El 73% de los hogares es dueño de su vivienda.*
+
+Según Aptología, en Ulysses, KS la vivienda típica vale $97,400, la renta mediana es $717 al mes y el hogar mediano gana $63,857 al año. ([Aptología](https://www.aptologia.com/us/informe-de-vivienda/ulysses-ks))
+
+## Informe de vivienda: Ulysses, KS
+
+En Ulysses, KS la vivienda típica vale $97,400, la renta mediana es $717 al mes y el hogar mediano gana $63,857 al año. El 73% de los hogares es dueño de su vivienda.
+
+| Mediana | Ulysses | Kansas | EE. UU. |
+| --- | --- | --- | --- |
+| Valor de la vivienda | $97,400 | $217,200 | $332,700 |
+| Renta con servicios | $717 | $1,060 | $1,413 |
+| Renta, 1 recámara | – | $874 | $1,235 |
+| Renta, 2 recámaras | $724 | $1,042 | $1,407 |
+| Ingreso del hogar | $63,857 | $74,275 | $80,734 |
+| Predial al año | $1,714 | $2,798 | $3,119 |
+| Dueños de su vivienda | 73.2% | 67.2% | 65.2% |
+| Habitantes | 5,476 | 2,947,197 | 334,922,499 |
+
+## Qué dicen las cifras
+
+- La vivienda vale más que en el 2% de los 6,663 lugares de EE. UU. con 5,000 habitantes o más; la renta es mayor que en el 2%.
+- Un año de renta mediana se lleva el 13.5% del ingreso mediano del hogar.
+- Comprar la vivienda típica con 20% de enganche pide $19,480 en efectivo y unos $28,812 de ingreso anual con una tasa de 7.21%.
+## Ulysses en comparación
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Ulysses, KS | $97,400 | $717 | $63,857 |
+| Kansas | $217,200 | $1,060 | $74,275 |
+| Estados Unidos | $332,700 | $1,413 | $80,734 |
+
+## Lugares cerca de Ulysses
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Garden City, KS | $192,000 | $1,052 | $72,865 |
+| Liberal, KS | $137,100 | $900 | $63,706 |
+| Guymon, OK | $182,000 | $887 | $60,075 |
+| Dodge City, KS | $151,700 | $1,045 | $68,721 |
+| Lamar, CO | $152,900 | $858 | $53,188 |
+| Perryton, TX | $126,500 | $1,005 | $69,514 |
+| Dalhart, TX | $161,600 | $1,069 | $71,630 |
+| La Junta, CO | $194,800 | $642 | $52,315 |
+| Dumas, TX | $156,300 | $1,028 | $63,788 |
+| Colby, KS | $163,000 | $750 | $63,494 |
+| Borger, TX | $103,400 | $910 | $61,583 |
+| Woodward, OK | $157,800 | $839 | $54,463 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEngancheRentar o comprarPrecio frente al ingresoCosto de vidaLas más baratas de KansasDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Cuánto vale una casa en Ulysses, KS?
+
+El valor mediano es $97,400 (Censo, 2020–2024).
+
+### ¿Cuánto cuesta la renta en Ulysses, KS?
+
+La renta mediana es $717 al mes, con servicios.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Informe de vivienda: Ulysses, KS. https://www.aptologia.com/us/informe-de-vivienda/ulysses-ks

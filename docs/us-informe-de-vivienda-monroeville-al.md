@@ -1,0 +1,77 @@
+---
+title: "Informe de vivienda Monroeville, AL: precios, renta e ingreso"
+description: "En Monroeville, AL la vivienda típica vale $122,900, la renta mediana es $577 al mes y el hogar mediano gana $32,513 al año. El 57% de los hogares es "
+---
+
+# Informe de vivienda Monroeville, AL: precios, renta e ingreso
+
+*En Monroeville, AL la vivienda típica vale $122,900, la renta mediana es $577 al mes y el hogar mediano gana $32,513 al año. El 57% de los hogares es dueño de su vivienda.*
+
+Según Aptología, en Monroeville, AL la vivienda típica vale $122,900, la renta mediana es $577 al mes y el hogar mediano gana $32,513 al año. ([Informe de vivienda Monroeville, AL: precios, renta e ingreso](https://www.aptologia.com/us/informe-de-vivienda/monroeville-al))
+
+## Informe de vivienda: Monroeville, AL
+
+En Monroeville, AL la vivienda típica vale $122,900, la renta mediana es $577 al mes y el hogar mediano gana $32,513 al año. El 57% de los hogares es dueño de su vivienda.
+
+| Mediana | Monroeville | Alabama | EE. UU. |
+| --- | --- | --- | --- |
+| Valor de la vivienda | $122,900 | $209,900 | $332,700 |
+| Renta con servicios | $577 | $1,007 | $1,413 |
+| Renta, 1 recámara | $340 | $850 | $1,235 |
+| Renta, 2 recámaras | $574 | $960 | $1,407 |
+| Ingreso del hogar | $32,513 | $63,999 | $80,734 |
+| Predial al año | $522 | $788 | $3,119 |
+| Dueños de su vivienda | 56.7% | 70.2% | 65.2% |
+| Habitantes | 5,802 | 5,086,768 | 334,922,499 |
+
+## Qué dicen las cifras
+
+- La vivienda vale más que en el 6% de los 6,663 lugares de EE. UU. con 5,000 habitantes o más; la renta es mayor que en el 0%.
+- Un año de renta mediana se lleva el 21.3% del ingreso mediano del hogar.
+- Comprar la vivienda típica con 20% de enganche pide $24,580 en efectivo y unos $30,495 de ingreso anual con una tasa de 7.21%.
+## Monroeville en comparación
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Monroeville, AL | $122,900 | $577 | $32,513 |
+| Alabama | $209,900 | $1,007 | $63,999 |
+| Estados Unidos | $332,700 | $1,413 | $80,734 |
+
+## Lugares cerca de Monroeville
+
+| Lugar | Valor | Renta | Ingreso |
+| --- | --- | --- | --- |
+| Atmore, AL | $157,800 | $777 | $38,862 |
+| Brewton, AL | $150,100 | $695 | $50,721 |
+| Greenville, AL | $115,000 | $730 | $40,822 |
+| Bay Minette, AL | $173,000 | $782 | $44,523 |
+| Andalusia, AL | $153,200 | $730 | $42,611 |
+| Satsuma, AL | $219,400 | $1,300 | $101,042 |
+| Pace, FL | $293,800 | $1,282 | $80,701 |
+| Milton, FL | $233,100 | $1,455 | $76,301 |
+| Spanish Fort, AL | $343,900 | $1,390 | $99,346 |
+| Gonzalez, FL | $278,300 | $1,250 | $82,062 |
+| Selma, AL | $96,500 | $713 | $33,197 |
+| Saraland, AL | $217,600 | $1,060 | $61,509 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEngancheRentar o comprarPrecio frente al ingresoCosto de vidaLas más baratas de AlabamaDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Cuánto vale una casa en Monroeville, AL?
+
+El valor mediano es $122,900 (Censo, 2020–2024).
+
+### ¿Cuánto cuesta la renta en Monroeville, AL?
+
+La renta mediana es $577 al mes, con servicios.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Informe de vivienda: Monroeville, AL. https://www.aptologia.com/us/informe-de-vivienda/monroeville-al

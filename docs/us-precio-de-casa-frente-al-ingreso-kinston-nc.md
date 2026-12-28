@@ -1,0 +1,73 @@
+---
+title: "Kinston, NC: una casa cuesta 3.2 años de ingreso"
+description: "La vivienda típica en Kinston, NC cuesta 3.2 veces el ingreso anual del hogar mediano: $119,300 frente a $36,878. En el país son 4.1."
+---
+
+# Kinston, NC: una casa cuesta 3.2 años de ingreso
+
+*La vivienda típica en Kinston, NC cuesta 3.2 veces el ingreso anual del hogar mediano: $119,300 frente a $36,878. En el país son 4.1.*
+
+Según Aptología, la vivienda típica en Kinston, NC cuesta 3.2 veces el ingreso anual del hogar mediano: $119,300 frente a $36,878. ([Aptología](https://www.aptologia.com/us/precio-de-casa-frente-al-ingreso/kinston-nc))
+
+## Cuántos años de ingreso cuesta una casa en Kinston, NC
+
+La vivienda típica en Kinston, NC cuesta 3.2 veces el ingreso anual del hogar mediano: $119,300 frente a $36,878. En el país son 4.1.
+
+Ocupa el puesto 2,168 entre 6,595 lugares de EE. UU. con 5,000 habitantes o más, del más al menos asequible.
+
+Un 3 significa que la casa cuesta tres años completos de ingreso antes de impuestos.
+
+## Qué ingreso haría falta para cada nivel
+
+| Años de ingreso | Ingreso necesario | Precio con el ingreso actual |
+| --- | --- | --- |
+| 3 | $39,767 | $110,634 |
+| 4 | $29,825 | $147,512 |
+| 5 | $23,860 | $184,390 |
+| 6 | $19,883 | $221,268 |
+
+## Kinston en comparación
+
+| Lugar | Valor | Ingreso | Años |
+| --- | --- | --- | --- |
+| Kinston, NC | $119,300 | $36,878 | 3.2 |
+| Carolina del Norte | $288,900 | $72,388 | 4.0 |
+| Estados Unidos | $332,700 | $80,734 | 4.1 |
+
+## Lugares cerca de Kinston
+
+| Lugar | Valor | Ingreso | Años |
+| --- | --- | --- | --- |
+| Ayden, NC | $182,400 | $42,413 | 4.3 |
+| Winterville, NC | $245,100 | $83,193 | 2.9 |
+| Goldsboro, NC | $200,400 | $48,540 | 4.1 |
+| Greenville, NC | $233,500 | $49,748 | 4.7 |
+| Half Moon, NC | $182,500 | $68,946 | 2.6 |
+| New Bern, NC | $240,100 | $61,031 | 3.9 |
+| Washington, NC | $206,800 | $40,186 | 5.1 |
+| Wilson, NC | $210,700 | $52,485 | 4.0 |
+| Piney Green, NC | $227,600 | $72,177 | 3.2 |
+| Jacksonville, NC | $210,100 | $57,697 | 3.6 |
+| Selma, NC | $171,600 | $41,368 | 4.1 |
+| Tarboro, NC | $185,500 | $49,796 | 3.7 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEngancheRentar o comprarInforme de viviendaCosto de vidaLas más baratas de Carolina del NorteDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Es asequible la vivienda en Kinston, NC?
+
+Su relación de 3.2 es 21% menos que en Estados Unidos.
+
+### ¿Cómo se calcula?
+
+Valor mediano de la vivienda dividido por el ingreso mediano del hogar: $119,300 ÷ $36,878 = 3.2.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Cuántos años de ingreso cuesta una casa en Kinston, NC. https://www.aptologia.com/us/precio-de-casa-frente-al-ingreso/kinston-nc

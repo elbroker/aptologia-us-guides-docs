@@ -1,0 +1,73 @@
+---
+title: "Brainerd, MN: una casa cuesta 3.4 años de ingreso"
+description: "La vivienda típica en Brainerd, MN cuesta 3.4 veces el ingreso anual del hogar mediano: $192,500 frente a $56,111. En el país son 4.1."
+---
+
+# Brainerd, MN: una casa cuesta 3.4 años de ingreso
+
+*La vivienda típica en Brainerd, MN cuesta 3.4 veces el ingreso anual del hogar mediano: $192,500 frente a $56,111. En el país son 4.1.*
+
+Según Aptología, la vivienda típica en Brainerd, MN cuesta 3.4 veces el ingreso anual del hogar mediano: $192,500 frente a $56,111. ([Aptología](https://www.aptologia.com/us/precio-de-casa-frente-al-ingreso/brainerd-mn))
+
+## Cuántos años de ingreso cuesta una casa en Brainerd, MN
+
+La vivienda típica en Brainerd, MN cuesta 3.4 veces el ingreso anual del hogar mediano: $192,500 frente a $56,111. En el país son 4.1.
+
+Ocupa el puesto 2,579 entre 6,595 lugares de EE. UU. con 5,000 habitantes o más, del más al menos asequible.
+
+Un 3 significa que la casa cuesta tres años completos de ingreso antes de impuestos.
+
+## Qué ingreso haría falta para cada nivel
+
+| Años de ingreso | Ingreso necesario | Precio con el ingreso actual |
+| --- | --- | --- |
+| 3 | $64,167 | $168,333 |
+| 4 | $48,125 | $224,444 |
+| 5 | $38,500 | $280,555 |
+| 6 | $32,083 | $336,666 |
+
+## Brainerd en comparación
+
+| Lugar | Valor | Ingreso | Años |
+| --- | --- | --- | --- |
+| Brainerd, MN | $192,500 | $56,111 | 3.4 |
+| Minnesota | $329,300 | $89,062 | 3.7 |
+| Estados Unidos | $332,700 | $80,734 | 4.1 |
+
+## Lugares cerca de Brainerd
+
+| Lugar | Valor | Ingreso | Años |
+| --- | --- | --- | --- |
+| Baxter, MN | $324,100 | $70,688 | 4.6 |
+| Little Falls, MN | $202,600 | $47,863 | 4.2 |
+| Sartell, MN | $297,300 | $84,131 | 3.5 |
+| Sauk Rapids, MN | $256,100 | $71,841 | 3.6 |
+| St. Joseph, MN | $237,700 | $74,946 | 3.2 |
+| St. Cloud, MN | $225,000 | $61,374 | 3.7 |
+| Waite Park, MN | $219,400 | $59,285 | 3.7 |
+| Princeton, MN | $218,700 | $62,219 | 3.5 |
+| Alexandria, MN | $275,300 | $61,374 | 4.5 |
+| Becker, MN | $271,300 | $86,094 | 3.2 |
+| Zimmerman, MN | $323,600 | $85,645 | 3.8 |
+| Grand Rapids, MN | $213,800 | $61,029 | 3.5 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEngancheRentar o comprarInforme de viviendaCosto de vidaLas más baratas de MinnesotaDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Es asequible la vivienda en Brainerd, MN?
+
+Su relación de 3.4 es 17% menos que en Estados Unidos.
+
+### ¿Cómo se calcula?
+
+Valor mediano de la vivienda dividido por el ingreso mediano del hogar: $192,500 ÷ $56,111 = 3.4.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). Cuántos años de ingreso cuesta una casa en Brainerd, MN. https://www.aptologia.com/us/precio-de-casa-frente-al-ingreso/brainerd-mn
